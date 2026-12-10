@@ -1,0 +1,81 @@
+---
+layout: layouts/base.njk
+---
+
+<div class="work-page">
+  
+  <div class="work-text">
+    <p class="project-year">{{ year }}</p>
+    
+    {# Shows if this work is part of a larger project #}
+    {% if project %}
+      <p class="project-parent">
+        {# KEPT | url HERE SO THE LINK WORKS IN THE /test/ FOLDER #}
+        Part of <a href="{{ '/works/' | url }}{{ project }}/">{{ project | replace("-", " ") | capitalize }}</a>
+      </p>
+    {% endif %}
+
+    {% if author %}
+      <p class="project-author">By {{ author }}</p>
+    {% endif %}
+    
+    {% if publication %}
+      {# ADDED | safe HERE SO ITALICS WORK #}
+      <p class="project-publication">{{ publication | safe }}</p>
+    {% endif %}
+    
+    {% if kinds %}
+      <p class="project-kinds">{{ kinds | join(", ") }}</p>
+    {% endif %}
+    
+    <p class="project-description">{{ description }}</p>
+    
+    <div class="project-body collapsed" id="project-body">
+      {{ content | safe }}
+    </div>
+
+    <button class="plus-btn" id="plus-btn">+</button>
+  </div>
+
+  <div class="work-images">
+    {% for image in images %}
+      {# NO | url HERE SO THE IMAGE PLUGIN FINDS THE FILES CORRECTLY #}
+      <img src="{{ image }}" alt="{{ title }}" class="zoomable" sizes="(min-width: 768px) 450px, 85vw">
+    {% endfor %}
+  </div>
+
+</div>
+
+<script>
+  const btn = document.getElementById('plus-btn');
+  const body = document.getElementById('project-body');
+
+  if (btn) {
+    btn.addEventListener('click', () => {
+      body.classList.remove('collapsed');
+      btn.style.display = 'none';
+    });
+  }
+</script>
+
+{# JSON-LD: VisualArtwork for this work #}
+{% if tags and "work" in tags %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VisualArtwork",
+  "name": "{{ title }}",
+  "dateCreated": "{{ year }}",
+  "description": "{{ description }}",
+  "artMedium": "{{ materials }}",
+  "width": "{{ size }}",
+  "url": "https://altgarabra.org{{ page.url }}",
+  "image": "{% if images and images.length > 0 %}https://altgarabra.org{{ images[0] }}{% endif %}",
+  "creator": {
+    "@type": "Organization",
+    "name": "Alt Går Bra",
+    "url": "https://altgarabra.org"
+  }
+}
+</script>
+{% endif %}

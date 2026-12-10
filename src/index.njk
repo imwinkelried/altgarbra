@@ -1,0 +1,174 @@
+---
+layout: layouts/base.njk
+title: Home
+isHome: true
+---
+
+<section class="hero-1">
+  <img src="/images/hero-01.jpg" alt="Alt Går Bra" class="hero-bg" sizes="100vw">
+  
+  <div class="hero-top">
+    <h1>Alt Går Bra</h1>
+    <h2>Contemporary art collective duo</h2>
+  </div>
+  
+  <div class="hero-bottom">
+    <p>Alt Går Bra is a collective duo working across exhibitions, publishing, writing, talks, performances, and video.</p>
+  </div>
+</section>
+
+<section class="hero-2">
+  <div class="hero-2-image">
+    <img src="/images/hero-02.jpg" alt="Alt Går Bra duo" sizes="(min-width: 768px) 50vw, 100vw">
+  </div>
+  
+  <div class="hero-2-text">
+    <h2>Introduction</h2>
+    <p>Short dummy text for the introduction section. This explains a bit about who you are before the user decides to read the full bio. It gives context to the practice and the works below.</p>
+    
+    <a href="{{ '/about/' | url }}" class="curtain-link full-bio-link">
+      <span class="plus-sign">+</span> Full bios
+    </a>
+  </div>
+</section>
+
+<!-- SELECTED WORKS -->
+<h2 class="section-title">Selected Works</h2>
+
+<div id="works-grid" class="featured-grid">
+  {% for item in collections.work %}
+    <a href="{{ item.url | url }}" class="curtain-link featured-card {% if loop.index > 3 %}hidden{% endif %}">
+      {% if item.data.images and item.data.images.length > 0 %}
+        <img src="{{ item.data.images[0] }}" alt="{{ item.data.title }}" class="thumbnail" sizes="(min-width: 600px) 240px, 85vw">
+      {% endif %}
+      
+      <h3>{{ item.data.title }}</h3>
+      
+      {# Year for Works #}
+      {% if item.data.year %}
+        <p class="card-year">{{ item.data.year }}</p>
+      {% endif %}
+      
+      <p>{{ item.data.description }}</p>
+    </a>
+  {% endfor %}
+</div>
+<button class="plus-btn reveal-btn" data-target="works-grid">+</button>
+
+<!-- FEATURED TEXTS -->
+<h2 class="section-title">Featured Texts</h2>
+
+<div id="texts-grid" class="featured-grid">
+  {% for text in collections.text %}
+    <a href="{{ text.url | url }}" class="curtain-link featured-card {% if loop.index > 3 %}hidden{% endif %}">
+      
+      {# Wrapper for the image and the author overlay #}
+      <div class="thumbnail-wrapper">
+        {% if text.data.images and text.data.images.length > 0 %}
+          <img src="{{ text.data.images[0] }}" alt="{{ text.data.title }}" class="thumbnail" sizes="(min-width: 600px) 240px, 85vw">
+        {% endif %}
+        
+        {# The author text sitting on top of the image #}
+        {% if text.data.author %}
+          <span class="author-overlay">{{ text.data.author }}</span>
+        {% endif %}
+      </div>
+      
+      <h3>{{ text.data.title }}</h3>
+      
+      {# Publication and Year for Texts #}
+      {% if text.data.publication or text.data.year %}
+        <p class="card-meta">
+          {{ text.data.publication | safe }}{% if text.data.publication and text.data.year %}, {% endif %}{{ text.data.year }}
+        </p>
+      {% endif %}
+      
+      <p>{{ text.data.description }}</p>
+    </a>
+  {% endfor %}
+</div>
+<button class="plus-btn reveal-btn" data-target="texts-grid">+</button>
+
+<!-- The Curtain -->
+<div id="curtain" style="display: none;">
+  <button id="close-curtain">✕</button>
+  <div id="curtain-content">
+    <p>Loading...</p>
+  </div>
+</div>
+
+<!-- The Script -->
+<script>
+  // --- 1. The Curtain Logic ---
+  const curtain = document.getElementById('curtain');
+  const curtainContent = document.getElementById('curtain-content');
+  const closeBtn = document.getElementById('close-curtain');
+  const links = document.querySelectorAll('.curtain-link');
+
+  curtainContent.addEventListener('click', (e) => {
+    if (e.target && e.target.id === 'plus-btn') {
+      const body = document.getElementById('project-body');
+      if (body) body.classList.remove('collapsed');
+      e.target.style.display = 'none';
+    }
+  });
+
+  links.forEach(link => {
+    link.addEventListener('click', async (e) => {
+      e.preventDefault(); 
+      const url = link.href;
+
+      try {
+        const response = await fetch(url);
+        const html = await response.text();
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(html, 'text/html');
+        const mainContent = doc.querySelector('main').innerHTML;
+
+        curtainContent.innerHTML = mainContent;
+        curtain.style.display = 'block';
+        document.body.classList.add('no-scroll'); 
+        history.pushState({ curtainOpen: true }, '', url);
+        
+      } catch (error) {
+        console.error('Failed to load project', error);
+        window.location.href = url; 
+      }
+    });
+  });
+
+  closeBtn.addEventListener('click', () => {
+    curtain.style.display = 'none';
+    curtainContent.innerHTML = ''; 
+    document.body.classList.remove('no-scroll'); 
+    history.pushState(null, '', '{{ "/" | url }}'); 
+  });
+
+  window.addEventListener('popstate', () => {
+    if (curtain.style.display === 'block') {
+      curtain.style.display = 'none';
+      curtainContent.innerHTML = '';
+      document.body.classList.remove('no-scroll'); 
+    }
+  });
+
+  // --- 2. The "Show More" (+) Logic ---
+  const revealBtns = document.querySelectorAll('.reveal-btn');
+  
+  revealBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const gridId = btn.getAttribute('data-target');
+      const grid = document.getElementById(gridId);
+      
+      const hiddenCards = grid.querySelectorAll('.featured-card.hidden');
+      
+      for (let i = 0; i < 3 && i < hiddenCards.length; i++) {
+        hiddenCards[i].classList.remove('hidden');
+      }
+      
+      if (grid.querySelectorAll('.featured-card.hidden').length === 0) {
+        btn.style.display = 'none';
+      }
+    });
+  });
+</script>

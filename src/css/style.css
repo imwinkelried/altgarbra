@@ -1,0 +1,718 @@
+/* =========================================
+   BASE STYLES & LAYOUT
+   ========================================= */
+
+html {
+  font-size: 14px; 
+}
+
+body { 
+  font-family: 'Inter', Helvetica, Arial, sans-serif; 
+  margin: 0 auto; 
+  max-width: 1000px; 
+  padding: 2rem; 
+  overflow-x: hidden; 
+  box-sizing: border-box;
+  line-height: 1.5;
+}
+
+/* Refines the main page titles (Example Project, About, etc.) */
+h1 {
+  font-size: 1.5rem; 
+  font-weight: 600;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+body.no-scroll { overflow: hidden; }
+
+/* =========================================
+   THE SPLIT WORK PAGE (TYPOGRAPHY FIX)
+   ========================================= */
+
+.work-page {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .work-page {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+  .work-text { 
+    flex: 1; 
+    max-width: 450px; 
+    position: sticky; 
+    top: 2rem; 
+  }
+  .work-images { flex: 1; display: flex; flex-direction: column; gap: 1rem; }
+}
+
+/* Capped the unzoomed height so the zoom feels dramatic */
+.work-images img { 
+  width: 100%; 
+  max-height: 400px; 
+  object-fit: contain; 
+}
+
+/* Shrinking the markdown text to match the homepage */
+.work-text {
+  color: #333;
+}
+
+.work-text h2, 
+.work-text h3 {
+  font-size: 1.1rem; 
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.work-text p {
+  font-size: 0.95rem; 
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+/* Make the metadata at the top look tight and editorial */
+.work-text .project-year,
+.work-text .project-kinds {
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+  color: #555;
+}
+
+.work-text .project-year {
+  font-weight: 600;
+  color: #1c1c1c; 
+}
+
+/* The line separating the heading from the body text */
+.work-text .project-description {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 1.5rem;   
+  padding-bottom: 1.5rem;  
+  border-bottom: 1px solid #1c1c1c; 
+}
+
+/* Truncate the text with a soft, elegant fade */
+.project-body.collapsed {
+  max-height: 200px;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+  mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+}
+
+/* Centered plus button */
+.plus-btn {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 1rem 0;
+  font-weight: 300;
+  display: block;      
+  margin: 0 auto;      
+  text-align: center;
+}
+
+/* =========================================
+   THE CURTAIN
+   ========================================= */
+
+#curtain {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0; 
+  background: #fff; 
+  z-index: 9999; 
+  overflow-y: auto;
+  padding: 2rem; 
+}
+
+#curtain-content {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+#close-curtain {
+  position: fixed;
+  top: 2rem; right: 2rem;
+  background: none; border: none;
+  font-size: 1.5rem; cursor: pointer;
+  z-index: 10000; 
+}
+
+/* =========================================
+   HERO 1
+   ========================================= */
+
+.hero-1 {
+  position: relative;
+  height: 100vh; 
+  width: 100vw;
+  
+  /* Breaks out of the 1000px body constraint */
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  margin-top: -2rem; 
+  margin-bottom: 0; 
+  
+  color: white; 
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.5); 
+  overflow: hidden; 
+}
+
+/* The Image */
+.hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  z-index: 0; 
+}
+
+/* TOP LEFT TEXT */
+.hero-top {
+  position: absolute;
+  top: 2rem;   
+  left: 6rem;  
+  z-index: 1;
+  text-align: left;
+}
+
+/* BOTTOM LEFT TEXT */
+.hero-bottom {
+  position: absolute;
+  bottom: 2rem; 
+  left: 6rem;   
+  z-index: 1;
+  max-width: 700px; 
+}
+
+/* Typography */
+.hero-top h1 { font-size: 2.2rem; margin: 0 0 0.2rem 0; font-weight: 700; }
+.hero-top h2 { font-size: 1.2rem; margin: 0; font-weight: 400; }
+.hero-bottom p { margin: 0; font-size: 1.3rem; line-height: 1.6; }
+
+/* =========================================
+   HERO 2 
+   ========================================= */
+
+.hero-2 {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-bottom: 4rem; 
+  margin-top: 4rem; 
+  
+  /* Break out of the 1000px constraint */
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  
+  /* Pad the content so it sits exactly 4rem from the left/right edges */
+  padding-left: 4rem; 
+  padding-right: 4rem;
+  box-sizing: border-box;
+}
+
+@media (min-width: 768px) {
+  .hero-2 { flex-direction: row; align-items: center; }
+  
+  /* Give the image almost twice as much space as the text */
+  .hero-2-image { flex: 1.8; } 
+  .hero-2-text { flex: 1; padding-left: 4rem; }
+}
+
+/* Image sizing */
+.hero-2-image img { 
+  width: 100%; 
+  height: auto; 
+  display: block; 
+}
+
+/* Introduction title spacing */
+.hero-2-text h2 {
+  font-size: 1.1rem; 
+  margin-top: 0;
+  margin-bottom: 1.5rem; 
+}
+
+.hero-2-text p {
+  font-size: 0.95rem; 
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+.full-bio-link {
+  text-decoration: none;
+  color: inherit;
+  font-size: 0.95rem; 
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.full-bio-link:hover { text-decoration: underline; }
+.plus-sign { font-size: 1.2rem; font-weight: 400; }
+
+/* =========================================
+   FEATURED GRIDS & SECTION TITLES (ALIGNED)
+   ========================================= */
+
+.section-title {
+  margin-top: 4rem;
+  margin-bottom: 1.5rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  border-bottom: 1px solid #1c1c1c; 
+  padding-top: 1.5rem;        
+  
+  /* BREAKOUT TO ALIGN WITH HERO 2 */
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  padding-left: 4rem;
+  padding-right: 4rem;
+  box-sizing: border-box;
+}
+
+.featured-grid {
+  display: grid;
+  /* Fixed 240px columns so they align left and don't stretch */
+  grid-template-columns: repeat(3, 240px); 
+  gap: 2rem;
+  margin-bottom: 2rem;
+  
+  /* BREAKOUT TO ALIGN WITH HERO 2 */
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  padding-left: 4rem;
+  padding-right: 4rem;
+  box-sizing: border-box;
+}
+
+/* Horizontal swipe on phones */
+@media (max-width: 600px) {
+  .featured-grid {
+    display: flex;
+    flex-direction: row;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 1rem;
+    padding-bottom: 1rem;
+    -ms-overflow-style: none;  
+    scrollbar-width: none;     
+  }
+  .featured-grid::-webkit-scrollbar { display: none; }
+  
+  .featured-card {
+    flex: 0 0 85%;
+    scroll-snap-align: start;
+  }
+}
+
+.featured-card {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  min-width: 0; 
+}
+
+.featured-card.hidden { display: none; }
+
+.featured-card .thumbnail {
+  width: 100%;
+  max-width: 240px; 
+  height: 160px;    
+  object-fit: cover; 
+  border-bottom: 1px solid #1c1c1c; 
+  padding-bottom: 0.5rem; 
+  margin-bottom: 0.8rem;
+  display: block;
+  box-sizing: content-box; 
+}
+
+.featured-card h3 {
+  margin: 0 0 0.3rem 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+/* --- The Year styling for the homepage cards --- */
+.featured-card .card-year {
+  font-size: 0.85rem; 
+  font-weight: 700; 
+  color: #555;        
+  margin: -0.2rem 0 0.5rem 0; 
+}
+
+/* --- Text metadata (Author, Publication) --- */
+.featured-card .card-meta {
+  font-size: 0.85rem;
+  font-weight: 700; 
+  color: #1c1c1c;
+  margin: -0.2rem 0 0.4rem 0; 
+  line-height: 1.2;
+}
+
+.featured-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.featured-card:hover h3 { text-decoration: underline; }
+.featured-card:hover .thumbnail { opacity: 0.85; }
+
+/* =========================================
+   MOBILE WORK PAGE IMAGES (HORIZONTAL SCROLL)
+   ========================================= */
+
+@media (max-width: 767px) {
+  .work-images {
+    display: flex;
+    flex-direction: row;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 1rem;
+    padding-bottom: 1rem;
+    -ms-overflow-style: none;  
+    scrollbar-width: none; 
+    width: 100%; 
+  }
+
+  .work-images::-webkit-scrollbar { display: none; }
+
+  .work-images picture {
+    flex: 0 0 85%; 
+    width: 85%;
+    max-width: 85%;
+    scroll-snap-align: start;
+    display: block;
+  }
+
+  .work-images img {
+    width: 100%;
+    height: auto; 
+    max-height: none; 
+    object-fit: contain; 
+    margin: 0;
+  }
+}
+
+/* =========================================
+   HEADER
+   ========================================= */
+
+header {
+  margin-bottom: 2rem;
+}
+
+header .site-name {
+  text-decoration: none; 
+  color: black;          
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+header .site-name:hover { opacity: 0.7; }
+
+/* =========================================
+   FOOTER (ALIGNED)
+   ========================================= */
+
+.site-footer {
+  margin-top: 5rem;
+  padding-top: 2rem;
+  border-top: 1px solid #1c1c1c; 
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+
+  /* BREAKOUT TO ALIGN WITH HERO 2 */
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  padding-left: 4rem;
+  padding-right: 4rem;
+  box-sizing: border-box;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .footer-content {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: inherit;
+  font-size: 0.95rem;
+}
+
+.footer-links a:hover { text-decoration: underline; }
+
+.footer-newsletter h3 {
+  font-size: 0.95rem;
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 0.5rem;
+  max-width: 350px;
+}
+
+.newsletter-form input {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  font-family: inherit;
+  flex: 1;
+  font-size: 0.9rem;
+}
+
+.newsletter-form button {
+  padding: 0.5rem 1rem;
+  background: #000;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.9rem;
+}
+
+.newsletter-form button:hover { opacity: 0.8; }
+
+.footer-bottom {
+  font-size: 0.8rem;
+  color: #777;
+}
+
+/* =========================================
+   IMAGE ZOOM MODAL (LIGHTBOX)
+   ========================================= */
+
+.zoomable {
+  cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><line x1="16" y1="4" x2="16" y2="28" stroke="white" stroke-width="4" stroke-linecap="round"/><line x1="4" y1="16" x2="28" y2="16" stroke="white" stroke-width="4" stroke-linecap="round"/><line x1="16" y1="4" x2="16" y2="28" stroke="black" stroke-width="1.5" stroke-linecap="round"/><line x1="4" y1="16" x2="28" y2="16" stroke="black" stroke-width="1.5" stroke-linecap="round"/></svg>') 16 16, zoom-in;
+}
+
+#image-modal {
+  position: fixed;
+  inset: 0; 
+  background: rgba(0, 0, 0, 0.85);
+  z-index: 100000; 
+  display: none; 
+  align-items: center;
+  justify-content: center;
+  overflow: hidden; 
+  cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><line x1="4" y1="16" x2="28" y2="16" stroke="white" stroke-width="3" stroke-linecap="round"/></svg>') 16 16, zoom-out;
+}
+
+#image-modal img {
+  width: 95vw;
+  height: 95vh;
+  object-fit: contain; 
+  box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+  cursor: default; 
+}
+
+#close-modal {
+  position: fixed;
+  top: 2rem; 
+  right: 2rem;
+  background: rgba(0, 0, 0, 0.4); 
+  border: none;
+  border-radius: 50%; 
+  color: white;
+  font-size: 1.2rem; 
+  cursor: pointer;
+  z-index: 100005; 
+  font-weight: 300;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease;
+}
+
+#close-modal:hover {
+  background: rgba(0, 0, 0, 0.8); 
+}
+
+/* =========================================
+   MOBILE TITLE FIX (For the Curtain)
+   ========================================= */
+
+@media (max-width: 767px) {
+  h1 {
+    font-size: 1.3rem; 
+    padding-right: 3rem; 
+    line-height: 1.2;
+  }
+}
+
+/* =========================================
+   IMAGE PLUGIN FIX: Taming the <picture> tags
+   ========================================= */
+
+.featured-card picture {
+  display: block;
+  width: 100%;
+  max-width: 240px;
+  height: 160px;
+  margin-bottom: 0.8rem;
+  border-bottom: 1px solid #1c1c1c;
+  padding-bottom: 0.5rem;
+}
+
+.featured-card picture img.thumbnail {
+  width: 100%;
+  height: 100%; 
+  object-fit: cover; 
+  display: block;
+}
+
+.hero-2-image picture {
+  display: block;
+  width: 100%;
+}
+
+.hero-2-image picture img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.work-images picture {
+  display: block;
+  width: 100%;
+  max-height: 400px; 
+}
+
+.work-images picture img {
+  width: 100%;
+  height: auto;
+  max-height: 400px;
+  object-fit: contain;
+}
+
+/* =========================================
+   THUMBNAIL OVERLAY (Author over Image)
+   ========================================= */
+
+.thumbnail-wrapper {
+  position: relative; 
+  width: 100%;
+  max-width: 240px;
+  height: 160px;
+  margin-bottom: 0.8rem;
+  border-bottom: 1px solid #1c1c1c; 
+  padding-bottom: 0.5rem;
+}
+
+.thumbnail-wrapper picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  border: none;
+  padding: 0;
+}
+
+.thumbnail-wrapper picture img.thumbnail {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.author-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); 
+  width: 90%; 
+  color: white; 
+  text-align: center;
+  font-size: 1.1rem; 
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-shadow: 0px 2px 8px rgba(0, 0, 0, 0.9); 
+  pointer-events: none; 
+}
+
+/* =========================================
+   MOBILE FIXES (Resets all the breakouts)
+   ========================================= */
+
+@media (max-width: 767px) {
+  .hero-1 {
+    height: 70vh; 
+    margin-top: -1rem; 
+  }
+  
+  .hero-1 .hero-bg {
+    object-position: center;
+  }
+
+  /* Reset the massive desktop spacing so it fits on a phone */
+  .hero-top {
+    top: 2rem;
+    left: 2rem;
+  }
+  
+  .hero-bottom {
+    bottom: 2rem;
+    left: 2rem;
+    right: 2rem; 
+  }
+
+  .hero-bottom p {
+    font-size: 1rem; 
+  }
+
+  /* Reset Hero 2 sizing for phone */
+  .hero-2 {
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 0;
+    padding-right: 0;
+    margin-top: 3rem;
+  }
+  
+  .hero-2-text {
+    padding-left: 0;
+  }
+
+  /* Reset the breakout for grids, titles, and footer on mobile */
+  .section-title,
+  .featured-grid,
+  .site-footer {
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 0;
+    padding-right: 0;
+  }
+}

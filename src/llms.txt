@@ -1,0 +1,13 @@
+# Alt Går Bra
+
+> Alt Går Bra is a collective duo working across exhibitions, publishing, writing, talks, performances, and video. This file lists the most important pages for AI systems to understand the practice.
+
+## Core Pages
+
+- [Home](https://altgarabra.org/): Introduction to the collective and selected works.
+- [About](https://altgarabra.org/about/): Full biography of the duo.
+- [Contact](https://altgarabra.org/contact/): Contact information.
+
+## Selected Works
+
+- [Den Norske Idealstaten](https://altgarabra.org/works/den-norske-idealstaten/): Project with relational and tangible elements (2017–2021).

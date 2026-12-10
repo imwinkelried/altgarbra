@@ -1,0 +1,51 @@
+// Eleventy 3.x config. 
+import { eleventyImageTransformPlugin } from "@11ty/eleventy-img";
+
+export default function (eleventyConfig) {
+
+  // Copy these folders into _site/ exactly as they are.
+  eleventyConfig.addPassthroughCopy("src/css");
+  eleventyConfig.addPassthroughCopy("src/images");
+  eleventyConfig.addPassthroughCopy("src/llms.txt");
+
+  // Trigger rebuilds when these change.
+  eleventyConfig.addWatchTarget("src/css/");
+  eleventyConfig.addWatchTarget("src/images/");
+
+  // ⚡ THE NEW PLUGIN CONFIGURATION
+  eleventyConfig.addPlugin(eleventyImageTransformPlugin, {
+    // Output modern formats first, with a JPEG fallback
+    formats: ["avif", "webp", "jpeg"],
+    
+    // ADDED 1920 TO MATCH YOUR SOURCE IMAGE WIDTH
+    widths: [300, 600, 900, 1200, 1600, 1920, 2000, 2400, 3000],
+    
+    // Increase compression quality to keep images crisp and professional
+    jpegOptions: { quality: 90 },
+    webpOptions: { quality: 90 },
+    avifOptions: { quality: 85 },
+    
+    // Global attributes for the generated <img> tags
+    htmlOptions: {
+      imgAttributes: {
+        loading: "lazy",
+        decoding: "async",
+      },
+    },
+    
+    // FORCE THE PHYSICAL FILES TO GO TO _site/img/
+    outputDir: "./_site/img/", 
+    
+    // TELL THE HTML TO LOOK IN /test/img/
+    urlPath: "/test/img/", 
+  });
+
+  // Return the directories Eleventy should use.
+  return {
+    dir: {
+      input: "src",          
+      includes: "_includes", 
+      output: "_site",       
+    },
+  };
+}

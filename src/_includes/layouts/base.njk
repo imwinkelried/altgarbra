@@ -1,0 +1,126 @@
+{# ============================================================ #}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>{% if title %}{{ title }} — {% endif %}Alt Går Bra</title>
+
+  {# 1. META DESCRIPTION (For Google) #}
+  <meta name="description" content="{% if description %}{{ description }}{% else %}Alt Går Bra is a collective duo working across exhibitions, publishing, writing, talks, performances, and video.{% endif %}">
+
+  {# 2. OPEN GRAPH (For social sharing previews) #}
+  <meta property="og:title" content="{% if title %}{{ title }}{% else %}Alt Går Bra{% endif %}">
+  <meta property="og:description" content="{% if description %}{{ description }}{% else %}Alt Går Bra is a collective duo working across exhibitions, publishing, writing, talks, performances, and video.{% endif %}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://altgarabra.org{{ page.url }}">
+  
+  {# If the page has images, use the first one. Otherwise, use a default. #}
+  <meta property="og:image" content="{% if images and images.length > 0 %}https://altgarabra.org{{ images[0] }}{% else %}https://altgarabra.org/images/example-01.jpg{% endif %}">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  
+  {# ADDED | url HERE #}
+  <link rel="stylesheet" href="{{ '/css/style.css' | url }}">
+
+  <link rel="canonical" href="https://altgarabra.org{{ page.url }}">
+
+    {# JSON-LD: Organization / Collective #}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Alt Går Bra",
+    "url": "https://altgarabra.org",
+    "description": "Alt Går Bra is a collective duo working across exhibitions, publishing, writing, talks, performances, and video.",
+    "knowsAbout": "Contemporary Art",
+    "sameAs": [
+      "https://www.instagram.com/altgarabra"
+    ]
+  }
+  </script>
+</head>
+<body>
+  
+  {% if not isHome %}
+  <header>
+    {# ADDED | url HERE #}
+    <a href="{{ '/' | url }}" class="site-name">Alt Går Bra</a>
+  </header>
+  {% endif %}
+
+  <main>
+    {% if not isHome %}
+      <h1>{{ title }}</h1>
+    {% endif %}
+
+    {{ content | safe }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-links">
+        {# ADDED | url HERE #}
+        <a href="{{ '/contact/' | url }}">Contact</a>
+      </div>
+      
+      <div class="footer-newsletter">
+        <h3>Subscribe to our newsletter</h3>
+        <form action="#" method="POST" class="newsletter-form">
+          <input type="email" placeholder="Your email address" required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; Alt Går Bra</p>
+    </div>
+  </footer>
+
+  <!-- Image Zoom Modal -->
+  <div id="image-modal">
+    <button id="close-modal">✕</button>
+    <img id="modal-img" src="" alt="Zoomed image">
+  </div>
+
+  <script>
+    document.addEventListener('click', (e) => {
+      const modal = document.getElementById('image-modal');
+      const modalImg = document.getElementById('modal-img');
+      const closeBtn = document.getElementById('close-modal');
+
+      if (e.target && e.target.classList.contains('zoomable')) {
+        // 1. Try to find the largest image in the srcset
+        let highestResSrc = e.target.src; // Default fallback
+        
+        if (e.target.srcset) {
+          // Split the srcset string, extract the URLs, and grab the last one (which is the largest)
+          const sources = e.target.srcset.split(',').map(s => s.trim().split(' '));
+          sources.sort((a, b) => parseInt(b[1]) - parseInt(a[1])); // Sort by width descending
+          if (sources.length > 0) {
+            highestResSrc = sources[0][0]; // Grab the URL of the biggest image
+          }
+        }
+
+        modalImg.src = highestResSrc;
+        modal.style.display = 'grid'; 
+      }
+      
+      if (e.target === modal || e.target === closeBtn) {
+        modal.style.display = 'none';
+      }
+    });
+
+    // ADDED | url HERE: Makes sure the URL resets correctly when closing the curtain
+    const closeCurtainBtn = document.getElementById('close-curtain');
+    if (closeCurtainBtn) {
+       const originalPushState = history.pushState;
+       // This is just a safeguard, the main close logic is in index.njk
+    }
+  </script>
+</body>
+</html>
