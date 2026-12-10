@@ -1,5 +1,6 @@
 // Eleventy 3.x config. 
 import { eleventyImageTransformPlugin } from "@11ty/eleventy-img";
+import markdownItFootnote from "markdown-it-footnote"; // NEW
 
 export default function (eleventyConfig) {
 
@@ -11,6 +12,9 @@ export default function (eleventyConfig) {
   // Trigger rebuilds when these change.
   eleventyConfig.addWatchTarget("src/css/");
   eleventyConfig.addWatchTarget("src/images/");
+
+  // NEW: Enable footnotes in Markdown
+  eleventyConfig.amendLibrary("md", (mdLib) => mdLib.use(markdownItFootnote));
 
   // ⚡ THE NEW PLUGIN CONFIGURATION
   eleventyConfig.addPlugin(eleventyImageTransformPlugin, {

@@ -274,29 +274,22 @@ body.no-scroll { overflow: hidden; }
   border-bottom: 1px solid #1c1c1c; 
   padding-top: 1.5rem;        
   
-  /* BREAKOUT TO ALIGN WITH HERO 2 */
-  width: 100vw;
-  margin-left: calc(50% - 50vw);
-  margin-right: calc(50% - 50vw);
-  padding-left: 4rem;
-  padding-right: 4rem;
-  box-sizing: border-box;
+  /* FIX: Aligns the left side exactly with Hero 2, and stops at the grid edge */
+  width: calc(100vw - 8rem); 
+  max-width: calc(3 * 240px + 2 * 2rem); /* Exactly 3 columns + gaps */
+  margin-left: calc(50% - 50vw + 4rem); 
 }
 
 .featured-grid {
   display: grid;
-  /* Fixed 240px columns so they align left and don't stretch */
   grid-template-columns: repeat(3, 240px); 
   gap: 2rem;
   margin-bottom: 2rem;
   
-  /* BREAKOUT TO ALIGN WITH HERO 2 */
-  width: 100vw;
-  margin-left: calc(50% - 50vw);
-  margin-right: calc(50% - 50vw);
-  padding-left: 4rem;
-  padding-right: 4rem;
-  box-sizing: border-box;
+  /* FIX: Aligns exactly with the title and Hero 2 */
+  width: calc(100vw - 8rem);
+  max-width: calc(3 * 240px + 2 * 2rem);
+  margin-left: calc(50% - 50vw + 4rem);
 }
 
 /* Horizontal swipe on phones */
@@ -438,13 +431,10 @@ header .site-name:hover { opacity: 0.7; }
   flex-direction: column;
   gap: 2rem;
 
-  /* BREAKOUT TO ALIGN WITH HERO 2 */
-  width: 100vw;
-  margin-left: calc(50% - 50vw);
-  margin-right: calc(50% - 50vw);
-  padding-left: 4rem;
-  padding-right: 4rem;
-  box-sizing: border-box;
+  /* FIX: Aligns exactly with the title and Hero 2 */
+  width: calc(100vw - 8rem);
+  max-width: calc(3 * 240px + 2 * 2rem);
+  margin-left: calc(50% - 50vw + 4rem);
 }
 
 .footer-content {
@@ -714,5 +704,147 @@ header .site-name:hover { opacity: 0.7; }
     margin-right: 0;
     padding-left: 0;
     padding-right: 0;
+    max-width: none; /* ADD THIS LINE */
   }
+}
+
+/* =========================================
+   LIGHTBOX NAVIGATION ARROWS
+   ========================================= */
+
+.nav-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.4);
+  border: none;
+  border-radius: 50%;
+  color: white;
+  font-size: 2rem;
+  font-weight: 300;
+  width: 60px;
+  height: 60px;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 100005;
+  transition: background 0.2s ease, transform 0.2s ease;
+  padding-bottom: 5px;
+}
+
+.nav-arrow:hover {
+  background: rgba(0, 0, 0, 0.8);
+  transform: translateY(-50%) scale(1.1);
+}
+
+#prev-modal {
+  left: 2rem;
+}
+
+#next-modal {
+  right: 2rem;
+}
+
+@media (max-width: 767px) {
+  .nav-arrow {
+    width: 48px;
+    height: 48px;
+    font-size: 1.5rem;
+  }
+  #prev-modal { left: 1rem; }
+  #next-modal { right: 1rem; }
+}
+
+/* =========================================
+   LANGUAGE TOGGLE
+   ========================================= */
+
+.lang-toggle {
+  background: none;
+  border: none;
+  color: #555;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+  margin-left: 0.5rem;
+  padding: 0.2rem 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-family: inherit;
+  vertical-align: middle;
+  transition: all 0.2s ease;
+}
+
+.lang-toggle:hover {
+  background: #000;
+  color: #fff;
+  border-color: #000;
+}
+
+/* =========================================
+   MARKDOWN FOOTNOTES
+   ========================================= */
+
+.footnotes {
+  margin-top: 4rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #1c1c1c;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.footnotes-sep {
+  display: none; /* Hides the default markdown separator */
+}
+
+.footnotes-list {
+  padding-left: 1.2rem;
+}
+
+.footnotes-list li {
+  margin-bottom: 0.5rem;
+}
+
+/* Style the tiny number links in the text */
+.footnote-ref {
+  font-size: 0.75rem;
+  vertical-align: super;
+  text-decoration: none;
+  color: #1c1c1c;
+  font-weight: 700;
+  margin-left: 0.1rem;
+}
+
+.footnote-backref {
+  text-decoration: none;
+  color: #777;
+  margin-left: 0.2rem;
+}
+
+/* =========================================
+   IMAGE CAPTIONS / CREDITS
+   ========================================= */
+
+.image-wrapper {
+  margin: 0 0 1.5rem 0;
+  padding: 0;
+}
+
+.image-credit {
+  font-size: 0.75rem;
+  color: #777;
+  margin-top: 0.5rem;
+  font-style: normal;
+  text-align: right; /* Puts the credit on the right side under the image */
+  line-height: 1.4;
+}
+
+/* =========================================
+   TEXT CARD SPACING (BLANK LINE)
+   ========================================= */
+
+.featured-card .card-publication {
+  margin-top: 1rem !important; /* Creates the blank line */
 }

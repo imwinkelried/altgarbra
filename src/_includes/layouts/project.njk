@@ -7,21 +7,18 @@ layout: layouts/base.njk
   <div class="work-text">
     <p class="project-year">{{ year }}</p>
     
-    {# Shows if this work is part of a larger project #}
     {% if project %}
       <p class="project-parent">
-        {# KEPT | url HERE SO THE LINK WORKS IN THE /test/ FOLDER #}
         Part of <a href="{{ '/works/' | url }}{{ project }}/">{{ project | replace("-", " ") | capitalize }}</a>
       </p>
     {% endif %}
 
     {% if author %}
-      <p class="project-author">By {{ author }}</p>
+      <p class="project-author" data-fr="By {{ author }}" data-en="By {{ author_en | default(author) }}">By {{ author }}</p>
     {% endif %}
     
     {% if publication %}
-      {# ADDED | safe HERE SO ITALICS WORK #}
-      <p class="project-publication">{{ publication | safe }}</p>
+      <p class="project-publication" data-fr="{{ publication }}" data-en="{{ publication_en | default(publication) }}">{{ publication | safe }}</p>
     {% endif %}
     
     {% if kinds %}
@@ -39,8 +36,18 @@ layout: layouts/base.njk
 
   <div class="work-images">
     {% for image in images %}
-      {# NO | url HERE SO THE IMAGE PLUGIN FINDS THE FILES CORRECTLY #}
-      <img src="{{ image }}" alt="{{ title }}" class="zoomable" sizes="(min-width: 768px) 450px, 85vw">
+      <figure class="image-wrapper">
+        {% if image.src %}
+          {# It's an object with a src and potentially a credit #}
+          <img src="{{ image.src }}" alt="{{ title }}" class="zoomable" sizes="(min-width: 768px) 450px, 85vw">
+          {% if image.credit %}
+            <figcaption class="image-credit">{{ image.credit | safe }}</figcaption>
+          {% endif %}
+        {% else %}
+          {# It's just a plain string (backwards compatible) #}
+          <img src="{{ image }}" alt="{{ title }}" class="zoomable" sizes="(min-width: 768px) 450px, 85vw">
+        {% endif %}
+      </figure>
     {% endfor %}
   </div>
 

@@ -74,7 +74,28 @@ isHome: true
         {% endif %}
       </div>
       
-      <h3>{{ text.data.title }}</h3>
+               {# Bilingual Title Logic #}
+      <h3>
+        {{ text.data.title }}
+        {% if text.data.languages %}
+          <span class="lang-label">({{ text.data.languages }})</span>
+        {% endif %}
+      </h3>
+      
+      {# Author Name #}
+      {% if text.data.author %}
+        <p class="card-meta">{{ text.data.author }}</p>
+      {% endif %}
+      
+      {# Publication & Year (Pushed down with a new class) #}
+      {% if text.data.publication or text.data.year %}
+        <p class="card-meta card-publication">
+          {{ text.data.publication | safe }}{% if text.data.publication and text.data.year %}, {% endif %}{{ text.data.year }}
+        </p>
+      {% endif %}
+      
+      {# Description / Editors #}
+      <p>{{ text.data.description }}</p>
       
       {# Publication and Year for Texts #}
       {% if text.data.publication or text.data.year %}

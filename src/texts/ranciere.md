@@ -1,14 +1,29 @@
 ---
-title: Un art populaire ? 
+title: "Un art populaire ?"
+title_en: "A Popular Art?"
+languages: FR / EN
 year: 2025
 author: Jacques Rancière
-publication: <i>Alt Går Bra / Tout Va Bien</i>
-description: Eds. Nicolas Surlapierre, Frédérique Toudoire-Surlapierre, and Alessandra Ballotti, Silvana Editoriale, 2025.
+author_en: Jacques Rancière
+publication: "<i>Alt Går Bra / Tout Va Bien</i>"
+publication_en: "<i>Alt Går Bra / Tout Va Bien</i>"
+description: Eds. Nicolas Surlapierre, Frédérique Toudoire-Surlapierre, Alessandra Ballotti, Silvana Editoriale, 2025.
 images:
   - /images/ranciere.jpg
 ---
 
+<!-- NOTES
+Images: 
+To add a credit, use src: and credit: on separate lines. Leave blank if you want no credits
+Footnotes:
+paste [^1]. ex: en contienne plusieurs.[^1]
+Scroll to the very bottom of your Markdown file (right before the closing </div> for the French text), and define the footnote using [^1]. ex: [^1]: This is where the text of your footnote
+ -->
+
+<div class="lang-content" lang="fr">
+
 ## Un art populaire ? 
+
 Il arrive qu’une question en contienne plusieurs. C’est exemplairement le cas pour celle que pose le collectif Alt Går Bra dans son travail de recherche et d’exposition consacré aux peintres de Stranda. Ces hommes d’un village perdu de l’Ouest norvégien dont aucun n’était un artiste de métier ont su pendant une vingtaine d’années après la seconde guerre mondiale produire et diffuser des centaines de milliers de peintures de paysage qui ont trouvé leur place dans tous les foyers de leur pays. Est-ce de l’art ? demandent les deux artistes du collectif en rappelant que non seulement les professionnels du monde artistique de ce temps-là, marqué par l’hégémonie de la peinture abstraite et de l’idéologie moderniste, ont stigmatisé ces œuvres mais que leurs auteurs eux-mêmes ont volontiers affirmé que cette « peinture rapide » n’était pas de l’art. Mais toute la question est de savoir ce qui est entendu par cette négation. Il y a plusieurs raisons pour lesquelles on peut juger qu’une peinture n’est pas de l’art. On peut le faire parce que son exécution est trop imparfaite et le résultat trop dépourvu de beauté. Mais ce critère de perfection intrinsèque a rarement suffi à trancher sur le caractère artistique ou non d’une production. Car l’art n’existe pas en soi. Il se définit toujours au sein d’un régime particulier d’identification qui fait jouer des critères spécifiques d’appréciation concernant la valeur du sujet représenté par une œuvre, la manière dont il est représenté, le statut de son auteur ou la destination de son œuvre. Dans le régime représentatif de l’art, le premier critère d’appréciation tenait non à la perfection de l’exécution mais à la dignité du sujet représenté et à la convenance de la forme employée pour le représenter. C’est pourquoi, au dix-huitième siècle, un artiste et critique comme Joshua Reynolds pouvait mépriser la science certes virtuose mais toute « mécanique » avec laquelle les artistes de l’école flamande peignaient des natures mortes ou des tableaux de genre, consacrés à l’ordinaire de la vie domestique ou des divertissements des gens du peuple. La révolution esthétique est venue réfuter ce critère en affirmant l’égale valeur pour l’art de tous sujets, nobles ou vulgaires. Mais cela a souvent été au prix de privilégier la spécificité du travail de l’œuvre au détriment de son sujet comme de sa destination et de déconsidérer en conséquence des œuvres vouées à représenter un sujet identifiable ou à plaire à un public délibérément ciblé. Au regard de ces deux régimes d’identification de l’art, la production des peintres de Stranda est également fautive. Du point de vue des vieux critères représentatifs, ils ont le tort de représenter à l’intention d’un public vulgaire, une nature que ne rehausse aucun drame humain significatif. Au regard des critères du régime esthétique, ils ont le tort d’être faits à des fins commerciales et de manière industrielle, en effaçant en même temps les traits de la peinture et les accidents du paysage pour mieux permettre à chacun d’y reconnaître « la nature » telle qu’il l’imagine et d’en décorer son salon.
 
 Mais ces critères ne suffisent pas encore à épuiser la question. Car les artistes formés dans les écoles des beaux-arts peignent, eux aussi, des tableaux pour gagner de l’argent, et il arrive que certains trouvent la formule pour le faire à la va-vite. Mais justement les peintres de Stranda n’ont reçu l’enseignement d’aucune école d’art. On est donc tout prêts à leur pardonner l’insuffisance de leur facture à condition que celle-ci soit en quelque sorte une marque d’identité, que s’y révèle l’authenticité d’un art populaire. La question « est-ce de l’art ? » se spécifie donc dans leur cas sous la forme : « est-ce de l’art populaire ? », de l’art tel qu’on peut l’attendre de gens qui n’ont pas appris à l’école, qui ne savent pas ce que c’est que l’art ? La question de savoir si c’est bien de l’art se noue ainsi à la question de savoir si c’est bien le peuple qui s’y exprime, un peuple dont on attend un art particulier, l’art de ceux qui n’ont pas appris le mensonge de l’art.
@@ -28,3 +43,13 @@ Tout semble alors opposer ces habiles fabricants et marchands de paysages aux r�
 L’art contemporain aime jouer avec l’indécision des frontières entre ce qui est de l’art et ce qui n’en est pas. Ce jeu a peu d’intérêt quand il vise simplement à faire de la distinction une affaire de décision individuelle ou institutionnelle, déclarant souverainement que « ceci est de l’art ». Il prend une tout autre valeur quand il se transforme en enquête qui touche, plus profondément, au partage du sensible au sein duquel se définissent les propriétés de l’art et celles du peuple, parce que c’est là que se définit ce que des individus ou des collectivités peuvent ou ne peuvent pas en fonction de la place qu’ils occupent et des capacités ou des incapacités qui y sont attachées. C’est ce travail que les artistes d’Alt Går Bra ont mené, loin de toute dérision « postmoderne » et de toute pesanteur sociologique. Leur enquête artistique sur un cas singulier d’art qui n’est « pas de l’art » est aussi une enquête sur la capacité de produire l’inattendu qui appartient à toutes et tous et peut se manifester sous les formes les plus variées. En cela leur manière de réexposer, en l’ancrant dans son histoire, une peinture méprisée avant d’être oubliée a valeur d’exemple.
 
 Jacques Rancière
+
+</div>
+
+<div class="lang-content" lang="en" style="display: none;">
+
+## A Popular Art?
+
+[Paste the English translation of the text here...]
+
+</div>

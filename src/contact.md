@@ -5,6 +5,6 @@ title: Contact
 
 For enquiries, collaborations, or press:
 
-**hello@altgarabra.example**
+**altgarbra@gmail.com**
 
 Replace this with your real contact details.
