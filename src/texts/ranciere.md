@@ -1,5 +1,6 @@
 ---
 title: "Un art populaire ?"
+order: 1
 title_en: "A Popular Art?"
 languages: FR / EN
 year: 2025
@@ -50,6 +51,16 @@ Jacques Rancière
 
 ## A Popular Art?
 
-[Paste the English translation of the text here...]
+**Un art populaire ?**  
+
+ Quelques années auparavant,  le marxiste Clement Greenberg  avait dénoncé  dans *Partisan Review* le développement  d’un art commercialisé,  fait tout spécialement pour  un peuple qui avait maintenant  du temps  grâce à la mécanisation et souhaitait   avoir lui aussi des loisirs culturels et de l’art dans sa maison. Ce besoin nouveau  suscitait  pour se satisfaire  «  un art et une littérature populaires et commerciaux , faits de chromos, de couvertures de magazines d’illustration, d’images publicitaires , de littérature superficielle et sentimentale, de musique de rue , de claquettes , de films hollywoodiens , etc., etc.»[^1].  Du point de vue de cette logique moderniste, les peintres de Stranda  ne font qu’imiter cet art à bas prix spécialement fait pour les gens comme eux. 
+
+* Mais  l’ image d’un  peuple étranger par nature aux raffinements de l’art tout comme celle d’un peuple dégénéré par la culture à   
+* bas-prix que lui offre le monde industriel oublient une tout autre histoire qui a été , bien plus que l’idéologie  dite moderniste , au  
+*  cœur de la modernité artistique : celle d’un peuple source d’art parce qu’expression des puissances profondes de la vie.   Au 
+
+dix-huitième siècle déjà l’*Histoire de l’art dans l’antiquité* de Winckelmann avait imposé cette idée : la grandeur de l’art antique était l’expression  d’un peuple libre. Or un peuple libre, ce n’est  pas seulement  un peuple non asservi à une puissance étrangère mais  un peuple qui ne sépare pas l’art des autres formes de l’existence collective : politique, religieuse ou autre.  L’âge romantique avait creusé l’idée en rêvant d’un  art ressourcé  dans les formes de vie du peuple profond et les savoirs  artisanaux depuis   le rêve d’une poésie populaire 
+
+[^1]:  Clement Greenberg, « Avant-Garde and Kitsch » , in J. O’Brian ed. *The collected Essays and Criticism*, vol.I, University of Chicago Press, 1986, p.11. 
 
 </div>

@@ -846,5 +846,62 @@ header .site-name:hover { opacity: 0.7; }
    ========================================= */
 
 .featured-card .card-publication {
-  margin-top: 1rem !important; /* Creates the blank line */
+  margin-top: 0.5rem !important; /* Smaller space between Author and Publication */
+  margin-bottom: 0 !important;   /* Removes the gap below the publication line */
+}
+
+/* Removes the gap between the publication and the editors description */
+.featured-card .card-publication + p {
+  margin-top: 0 !important;
+}
+
+/* =========================================
+   FOOTNOTE LINK COLORS
+   ========================================= */
+
+.footnote-ref,
+.footnote-backref {
+  color: #1c1c1c !important; /* Matches your black text */
+  text-decoration: none !important;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s ease;
+}
+
+.footnote-ref:hover,
+.footnote-backref:hover {
+  border-bottom: 1px solid #1c1c1c; /* Subtle underline on hover */
+}
+
+.footnotes-list a {
+  color: #555 !important; /* Matches your grey footnote text */
+  text-decoration: none !important;
+}
+
+/* =========================================
+   HERO 2 INTRO FADE (Show ~5 lines)
+   ========================================= */
+
+.hero-intro.collapsed {
+  max-height: 160px; /* Adjust this to show more or fewer lines */
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to bottom, black 40%, transparent 100%);
+  mask-image: linear-gradient(to bottom, black 40%, transparent 100%);
+  margin-bottom: 0;
+}
+
+/* Remove the default bottom margin from the last paragraph inside the intro */
+.hero-intro.collapsed p:last-child {
+  margin-bottom: 0;
+}
+
+/* =========================================
+   COLLECTION CARDS FADE EFFECT
+   ========================================= */
+
+.card-description {
+  max-height: 80px; /* Adjust this number to show more or fewer lines */
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to bottom, black 40%, transparent 100%);
+  mask-image: linear-gradient(to bottom, black 40%, transparent 100%);
+  margin-bottom: 0; /* Keeps the card neat */
 }

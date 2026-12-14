@@ -1,5 +1,6 @@
 ---
 title: Den Norske Idealstaten Project
+order: 1
 year: 2017-2022
 materials: Mixed media, text, video
 size: Dimensions variable

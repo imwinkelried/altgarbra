@@ -86,8 +86,8 @@
       const nextLang = isCurrentlyEn ? 'fr' : 'en';
       
       // Toggle all elements with data-fr and data-en (Title, Author, etc.)
-      document.querySelectorAll('[data-fr]').forEach(el => {
-        el.textContent = el.dataset[nextLang];
+            document.querySelectorAll('[data-fr]').forEach(el => {
+        el.innerHTML = el.dataset[nextLang]; // <--- USE innerHTML
       });
       
       // Toggle the button text
