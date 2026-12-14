@@ -37,11 +37,7 @@ export default function (eleventyConfig) {
       },
     },
     
-    // FORCE THE PHYSICAL FILES TO GO TO _site/img/
-    outputDir: "./_site/img/", 
-    
-    // TELL THE HTML TO LOOK IN /test/img/
-    urlPath: "/test/img/", 
+   
   });
 
   // Return the directories Eleventy should use.
