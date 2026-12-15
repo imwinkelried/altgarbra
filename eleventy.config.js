@@ -36,8 +36,11 @@ export default function (eleventyConfig) {
         decoding: "async",
       },
     },
-    
-   
+  });
+
+  // Expose dev server on local Wi-Fi so both desks can preview live.
+  eleventyConfig.setServerOptions({
+    showAllHosts: true,
   });
 
   // Return the directories Eleventy should use.
