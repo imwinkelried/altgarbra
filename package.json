@@ -6,7 +6,7 @@
   "scripts": {
     "build": "eleventy",
     "start": "eleventy --serve",
-    "deploy": "eleventy --pathprefix=/test/ && scp -r _site/* agb@altgarbra.org:/mnt/agb_website_volume/website/test/"
+    "deploy": "eleventy --pathprefix=/test/ && scp -r _site/* agb@altgarbra.org:/mnt/agb_website_volume/website/test/ && ssh agb@altgarbra.org \"chmod -R a+rX /mnt/agb_website_volume/website/test/\""
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.0.0",
