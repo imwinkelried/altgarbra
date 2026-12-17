@@ -1,0 +1,49 @@
+{# ============================================================
+   HEROES — this file is yours to edit.
+
+   To change an image: replace the filename inside src="..."
+   The new image file must be placed in src/images/ first.
+
+   Example:  src="/images/hero1-03.jpg"
+        →    src="/images/hero1-04.jpg"
+
+   You can also edit the subtitle ("Art collective duo"),
+   the bottom paragraph, and the "About" heading.
+
+   Save the file. Run `npm run start` to preview at localhost:8080.
+   ============================================================ #}
+
+<section class="hero-1">
+  <img src="/images/hero1-03.jpg" alt="Alt Går Bra" class="hero-bg" sizes="100vw">
+  
+  <div class="hero-top">
+    <h1>Alt Går Bra</h1>
+    <h2>Art collective duo</h2>
+  </div>
+  
+  <div class="hero-bottom">
+    <p>Alt Går Bra is a contemporary art collective duo working across exhibitions, public and relational art, discursivity, publishing, writing.</p>
+  </div>
+</section>
+
+<section class="hero-2">
+  <div class="hero-2-image">
+    <img src="/images/hero2-04.jpg" alt="Alt Går Bra duo" sizes="(min-width: 768px) 50vw, 100vw">
+  </div>
+  
+  <div class="hero-2-text">
+    <h2>About</h2>
+    
+    <div class="hero-intro collapsed">
+      {% for page in collections.all %}
+        {% if page.fileSlug == "about" %}
+          {{ page.templateContent | safe }}
+        {% endif %}
+      {% endfor %}
+    </div>
+    
+    <a href="{{ '/about/' | url }}" class="curtain-link full-bio-link">
+      <span class="plus-sign">+</span> Full bios
+    </a>
+  </div>
+</section>

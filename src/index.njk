@@ -4,42 +4,7 @@ title: Home
 isHome: true
 ---
 
-<section class="hero-1">
-  <img src="/images/hero1-03.jpg" alt="Alt Går Bra" class="hero-bg" sizes="100vw">
-  
-  <div class="hero-top">
-    <h1>Alt Går Bra</h1>
-    <h2>Art collective duo</h2>
-  </div>
-  
-  <div class="hero-bottom">
-    <p>Alt Går Bra is a contemporary art collective duo working across exhibitions, public and relational art, discursivity, publishing, writing.</p>
-  </div>
-</section>
-
-<section class="hero-2">
-  <div class="hero-2-image">
-    <img src="/images/hero2-04.jpg" alt="Alt Går Bra duo" sizes="(min-width: 768px) 50vw, 100vw">
-  </div>
-  
-  <div class="hero-2-text">
-    <h2>About</h2>
-    
-    {# Wrapped in the collapsed container for the fade effect #}
-    <div class="hero-intro collapsed">
-      {% for page in collections.all %}
-        {% if page.fileSlug == "about" %}
-          {{ page.templateContent | safe }}
-        {% endif %}
-      {% endfor %}
-    </div>
-    
-    {# THE OVERLAY LINK #}
-    <a href="{{ '/about/' | url }}" class="curtain-link full-bio-link">
-      <span class="plus-sign">+</span> Full bios
-    </a>
-  </div>
-</section>
+{% include "heroes.njk" %}
 
 <!-- SELECTED WORKS -->
 <h2 class="section-title">Selected Works</h2>
