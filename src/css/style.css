@@ -106,7 +106,7 @@ body.no-scroll { overflow: hidden; }
   mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
 }
 
-/* Centered plus button */
+/* Centered plus button (inside work pages) */
 .plus-btn {
   background: none;
   border: none;
@@ -117,6 +117,11 @@ body.no-scroll { overflow: hidden; }
   display: block;      
   margin: 0 auto;      
   text-align: center;
+}
+
+/* Bigger + for the collection "show more" buttons */
+.reveal-btn {
+  font-size: 2.4rem;
 }
 
 /* =========================================
@@ -263,7 +268,7 @@ body.no-scroll { overflow: hidden; }
 .plus-sign { font-size: 1.2rem; font-weight: 400; }
 
 /* =========================================
-   FEATURED GRIDS & SECTION TITLES (ALIGNED)
+   FEATURED GRIDS & SECTION TITLES (ALIGNED) — 4 COLUMNS
    ========================================= */
 
 .section-title {
@@ -274,21 +279,22 @@ body.no-scroll { overflow: hidden; }
   border-bottom: 1px solid #1c1c1c; 
   padding-top: 1.5rem;        
   
-  /* FIX: Aligns the left side exactly with Hero 2, and stops at the grid edge */
+  /* Aligns the left side exactly with Hero 2, and stops at the grid edge */
   width: calc(100vw - 8rem); 
-  max-width: calc(3 * 240px + 2 * 2rem); /* Exactly 3 columns + gaps */
+  max-width: calc(4 * 240px + 3 * 2rem); /* Exactly 4 columns + 3 gaps */
   margin-left: calc(50% - 50vw + 4rem); 
 }
 
 .featured-grid {
   display: grid;
-  grid-template-columns: repeat(3, 240px); 
+  /* minmax lets columns shrink below 240px when the window is narrower */
+  grid-template-columns: repeat(4, minmax(0, 240px)); 
   gap: 2rem;
   margin-bottom: 2rem;
   
-  /* FIX: Aligns exactly with the title and Hero 2 */
+  /* Aligns exactly with the title and Hero 2 */
   width: calc(100vw - 8rem);
-  max-width: calc(3 * 240px + 2 * 2rem);
+  max-width: calc(4 * 240px + 3 * 2rem);
   margin-left: calc(50% - 50vw + 4rem);
 }
 
@@ -385,12 +391,24 @@ body.no-scroll { overflow: hidden; }
 
   .work-images::-webkit-scrollbar { display: none; }
 
-  .work-images picture {
-    flex: 0 0 85%; 
+  /* The flex item is the <figure class="image-wrapper"> when there is a caption,
+     or a bare <picture> when there isn't. Treat both the same. */
+  .work-images > .image-wrapper,
+  .work-images > picture {
+    flex: 0 0 85%;
     width: 85%;
     max-width: 85%;
+    margin: 0;
     scroll-snap-align: start;
     display: block;
+  }
+
+  /* Inside the figure, the picture must fill the figure */
+  .work-images > .image-wrapper picture {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    max-height: none;
   }
 
   .work-images img {
@@ -431,9 +449,9 @@ header .site-name:hover { opacity: 0.7; }
   flex-direction: column;
   gap: 2rem;
 
-  /* FIX: Aligns exactly with the title and Hero 2 */
+  /* Aligns exactly with the title and Hero 2 */
   width: calc(100vw - 8rem);
-  max-width: calc(3 * 240px + 2 * 2rem);
+  max-width: calc(4 * 240px + 3 * 2rem);
   margin-left: calc(50% - 50vw + 4rem);
 }
 

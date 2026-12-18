@@ -1,7 +1,8 @@
 ---
 title: Den Norske Idealstaten Project
-order: 1
+order: 10
 year: 2017-2022
+kind: project
 materials: Mixed media, text, video
 size: Dimensions variable
 description: A long-term project exploring national identity through relational and tangible elements.

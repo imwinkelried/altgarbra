@@ -11,65 +11,70 @@ isHome: true
 
 <div id="works-grid" class="featured-grid">
   {% for item in collections.work | sort(attribute='data.order') %}
-    <a href="{{ item.url | url }}" class="curtain-link featured-card {% if loop.index > 3 %}hidden{% endif %}">
+    <a href="{{ item.url | url }}" class="curtain-link featured-card {% if loop.index > 8 %}hidden{% endif %}">
       {% if item.data.images and item.data.images.length > 0 %}
         <img src="{{ item.data.images[0] }}" alt="{{ item.data.title }}" class="thumbnail" sizes="(min-width: 600px) 240px, 85vw">
       {% endif %}
-      
+
       <h3>{{ item.data.title }}</h3>
-      
-      {# Year for Works #}
-      {% if item.data.year %}
-        <p class="card-year">{{ item.data.year }}</p>
+
+      {% set k = item.data.kind %}
+      {% if not k %}{% set k = item.data.kinds %}{% endif %}
+      {% if k %}
+        {% set kindStr = k if (k is string) else (k | join(", ")) %}
+      {% else %}
+        {% set kindStr = "" %}
       {% endif %}
-      
-      {# ADDED card-description CLASS HERE #}
+
+      {% if item.data.year or kindStr %}
+        <p class="card-year">{% if item.data.year %}{{ item.data.year }}{% endif %}{% if item.data.year and kindStr %}, {% endif %}{% if kindStr %}{{ kindStr }}{% endif %}</p>
+      {% endif %}
+
       <p class="card-description">{{ item.data.description }}</p>
     </a>
   {% endfor %}
 </div>
+{% if collections.work | length > 8 %}
 <button class="plus-btn reveal-btn" data-target="works-grid">+</button>
+{% endif %}
 
 <!-- FEATURED TEXTS -->
 <h2 class="section-title">Featured Texts</h2>
 
 <div id="texts-grid" class="featured-grid">
   {% for text in collections.text | sort(attribute='data.order') %}
-    <a href="{{ text.url | url }}" class="curtain-link featured-card {% if loop.index > 3 %}hidden{% endif %}">
-      
-      {# Wrapper for the image (overlay removed) #}
+    <a href="{{ text.url | url }}" class="curtain-link featured-card {% if loop.index > 8 %}hidden{% endif %}">
+
       <div class="thumbnail-wrapper">
         {% if text.data.images and text.data.images.length > 0 %}
           <img src="{{ text.data.images[0] }}" alt="{{ text.data.title }}" class="thumbnail" sizes="(min-width: 600px) 240px, 85vw">
         {% endif %}
       </div>
-      
-      {# 1. Title (with language label if it exists) #}
+
       <h3>
         {{ text.data.title }}
         {% if text.data.languages %}
           <span class="lang-label">({{ text.data.languages }})</span>
         {% endif %}
       </h3>
-      
-      {# 2. Author Name #}
+
       {% if text.data.author %}
         <p class="card-meta">{{ text.data.author }}</p>
       {% endif %}
-      
-      {# 3. Publication & Year #}
+
       {% if text.data.publication or text.data.year %}
         <p class="card-meta card-publication">
           {{ text.data.publication | safe }}{% if text.data.publication and text.data.year %}, {% endif %}{{ text.data.year }}
         </p>
       {% endif %}
-      
-      {# ADDED card-description CLASS HERE #}
+
       <p class="card-description">{{ text.data.description }}</p>
     </a>
   {% endfor %}
 </div>
+{% if collections.text | length > 8 %}
 <button class="plus-btn reveal-btn" data-target="texts-grid">+</button>
+{% endif %}
 
 <!-- The Curtain -->
 <div id="curtain" style="display: none;">
@@ -81,7 +86,6 @@ isHome: true
 
 <!-- The Script -->
 <script>
-  // --- 1. The Curtain Logic (Hash Routing) ---
   const curtain = document.getElementById('curtain');
   const curtainContent = document.getElementById('curtain-content');
   const closeBtn = document.getElementById('close-curtain');
@@ -93,54 +97,49 @@ isHome: true
       const html = await response.text();
       const parser = new DOMParser();
       const doc = parser.parseFromString(html, 'text/html');
-      
-      // BULLETPROOF FIX: Grab <main>, but fallback to body if missing
       const mainElement = doc.querySelector('main');
       const mainContent = mainElement ? mainElement.innerHTML : doc.body.innerHTML;
 
       curtainContent.innerHTML = mainContent;
       curtain.style.display = 'block';
-      document.body.classList.add('no-scroll'); 
+      document.body.classList.add('no-scroll');
     } catch (error) {
       console.error('Failed to load page', error);
-      window.location.href = url; 
+      window.location.href = url;
     }
   }
 
   function closeCurtain() {
     curtain.style.display = 'none';
-    curtainContent.innerHTML = ''; 
-    document.body.classList.remove('no-scroll'); 
+    curtainContent.innerHTML = '';
+    document.body.classList.remove('no-scroll');
   }
 
-  // Intercept clicks on ALL .curtain-link elements
   links.forEach(link => {
     link.addEventListener('click', (e) => {
-      e.preventDefault(); 
+      e.preventDefault();
       const url = link.href;
-      const path = new URL(url).pathname; 
-      
+      const path = new URL(url).pathname;
       history.pushState({ curtainOpen: true }, '', '#' + path);
       loadCurtain(url);
     });
   });
 
   closeBtn.addEventListener('click', () => {
-    history.pushState(null, '', window.location.pathname + window.location.search); 
+    history.pushState(null, '', window.location.pathname + window.location.search);
     closeCurtain();
   });
 
   window.addEventListener('popstate', () => {
     const hash = window.location.hash;
     if (hash && hash.startsWith('#/')) {
-      const path = hash.substring(1); 
+      const path = hash.substring(1);
       loadCurtain(window.location.origin + path);
     } else {
       closeCurtain();
     }
   });
 
-  // Handle reloading while a project is open
   window.addEventListener('DOMContentLoaded', () => {
     const hash = window.location.hash;
     if (hash && hash.startsWith('#/')) {
@@ -149,7 +148,6 @@ isHome: true
     }
   });
 
-  // --- 2. Expand Text (+) Logic ---
   curtainContent.addEventListener('click', (e) => {
     if (e.target && e.target.id === 'plus-btn') {
       const body = document.getElementById('project-body');
@@ -158,12 +156,11 @@ isHome: true
     }
   });
 
-  // --- 3. Footnote Links Inside Curtain ---
   curtainContent.addEventListener('click', (e) => {
     const link = e.target.closest('a');
     if (link && link.getAttribute('href') && link.getAttribute('href').startsWith('#')) {
       if (!link.getAttribute('href').startsWith('#/')) {
-        e.preventDefault(); 
+        e.preventDefault();
         const targetId = link.getAttribute('href').substring(1);
         const targetElement = document.getElementById(targetId);
         if (targetElement) {
@@ -173,20 +170,19 @@ isHome: true
     }
   });
 
-  // --- 4. The "Show More" (+) Logic ---
   const revealBtns = document.querySelectorAll('.reveal-btn');
-  
+
   revealBtns.forEach(btn => {
     btn.addEventListener('click', () => {
       const gridId = btn.getAttribute('data-target');
       const grid = document.getElementById(gridId);
-      
+
       const hiddenCards = grid.querySelectorAll('.featured-card.hidden');
-      
-      for (let i = 0; i < 3 && i < hiddenCards.length; i++) {
+
+      for (let i = 0; i < 8 && i < hiddenCards.length; i++) {
         hiddenCards[i].classList.remove('hidden');
       }
-      
+
       if (grid.querySelectorAll('.featured-card.hidden').length === 0) {
         btn.style.display = 'none';
       }

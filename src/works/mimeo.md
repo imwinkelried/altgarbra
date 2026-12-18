@@ -1,9 +1,10 @@
 ---
 title: Mimeograph Project
+order: 4
 year: 2015-
 materials: ...
 size: Dimensions variable
-description: Ubiquitous throughout the 20th century, the mimeograph enabled countless poets, writers, and artists to print experimental works and publish radical literature—closely associated with political activism and clandestine publishing.Since 2014, we have been reinventing mimeograph printing and publishing in the 21st century. We scrutinized mimeograph practices in our <i>The Mimeograph, A Tool for Radical Art and Political Contestation</i>, the first book devoted to this revolutionary printing technology. At an international conference we convened at the University of Westminster, we sketched out some of the core theoretical elements of mimeograph printing. 
+description: Ubiquitous throughout the 20th century, the mimeograph enabled countless poets, writers, and artists to print experimental works and publish radical literature—closely associated with political activism and clandestine publishing.Since 2014, we have been reinventing mimeograph printing and publishing in the 21st century. 
 images:
   - /images/mimeo-01.jpg
   - src: /images/mimeo-02.jpg
@@ -20,6 +21,8 @@ Footnotes:
 paste [^1]. ex: en contienne plusieurs.[^1]
 Scroll to the very bottom of your Markdown file (right before the closing </div> for the French text), and define the footnote using [^1]. ex: [^1]: This is where the text of your footnote
  -->
+
+We scrutinized mimeograph practices in our *The Mimeograph, A Tool for Radical Art and Political Contestation*, the first book devoted to this revolutionary printing technology. At an international conference we convened at the University of Westminster, we sketched out some of the core theoretical elements of mimeograph printing. 
 
 We use the mimeograph to make experimental prints and installations, and also run a mimeograph printing and our small publishing house Alt Går Bra Press.
 

@@ -4,10 +4,10 @@
 
 ## Core Pages
 
-- [Home](https://altgarabra.org/): Introduction to the collective and selected works.
-- [About](https://altgarabra.org/about/): Full biography of the duo.
-- [Contact](https://altgarabra.org/contact/): Contact information.
+- [Home](https://altgarbra.org/): Introduction to the collective and selected works.
+- [About](https://altgarbra.org/about/): Full biography of the duo.
+- [Contact](https://altgarbra.org/contact/): Contact information.
 
 ## Selected Works
 
-- [Den Norske Idealstaten](https://altgarabra.org/works/den-norske-idealstaten/): Project with relational and tangible elements (2017–2021).
+- [Den Norske Idealstaten](https://altgarbra.org/works/den-norske-idealstaten/): Project with relational and tangible elements (2017–2021).

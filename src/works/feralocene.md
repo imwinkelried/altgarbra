@@ -1,5 +1,6 @@
 ---
 title: Solo Exhibition Feralocene
+order: 3
 year: 2025, Nordnorsk Kunstnersenter, Svolvær, Norway
 materials: ...
 size: Dimensions variable

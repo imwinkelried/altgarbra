@@ -1,9 +1,10 @@
 ---
 title: Strandamalerne Project
+order: 5
 year: 2020-2025
 materials: ...
 size: Dimensions variable
-description: Strandamalerne, Self-taught Painters from Norway. Worldwide, Norway is known for its landscapes; less familiar is the Norwegian people’s relationship to nature. Rather than focusing on museal depictions of the landscape, our project Strandamalerne, Self-taught Painters from Norway looks at visions from the margins. During the Postwar period until the 1970s, a dozen families of farmers in the rural site of Stranda in western Norway produced half a million paintings in two decades (1950-60s)—an unstudied phenomenon without ready-available sources. These self-declared artists gave a visual form to the nature that surrounded them. In their depictions, nature is home and inhabiting it is an act of balance—mountains, fjords, trees, little cabins, small fishing boats. Their iconic canvases decorated nearly every Norwegian home. We disassemble these paintings, overlooked by art and academic institutions, to investigate how those inside the landscape and outside the artworld depicted nature as home.
+description: Strandamalerne, Self-taught Painters from Norway. Worldwide, Norway is known for its landscapes; less familiar is the Norwegian people’s relationship to nature. Rather than focusing on museal depictions of the landscape, our project Strandamalerne, Self-taught Painters from Norway looks at visions from the margins. 
 images:
   - /images/stranda-01.jpg
   - src: /images/stranda-02.jpg
@@ -20,6 +21,8 @@ Footnotes:
 paste [^1]. ex: en contienne plusieurs.[^1]
 Scroll to the very bottom of your Markdown file (right before the closing </div> for the French text), and define the footnote using [^1]. ex: [^1]: This is where the text of your footnote
  -->
+
+During the Postwar period until the 1970s, a dozen families of farmers in the rural site of Stranda in western Norway produced half a million paintings in two decades (1950-60s)—an unstudied phenomenon without ready-available sources. These self-declared artists gave a visual form to the nature that surrounded them. In their depictions, nature is home and inhabiting it is an act of balance—mountains, fjords, trees, little cabins, small fishing boats. Their iconic canvases decorated nearly every Norwegian home. We disassemble these paintings, overlooked by art and academic institutions, to investigate how those inside the landscape and outside the artworld depicted nature as home.
 
 Since 2019, we have carried out research on the Strandamalere through oral history interviews, exhibitions, discursive events, performances, writing, and an embroidery contest, among others.
 

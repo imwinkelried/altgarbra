@@ -10,25 +10,24 @@
   <meta property="og:title" content="{% if title %}{{ title }}{% else %}Alt Går Bra{% endif %}">
   <meta property="og:description" content="{% if description %}{{ description }}{% else %}Alt Går Bra is a collective duo working across exhibitions, publishing, writing, talks, performances, and video.{% endif %}">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://altgarabra.org{{ page.url }}">
-  <meta property="og:image" content="{% if images and images.length > 0 %}https://altgarabra.org{{ images[0] }}{% else %}https://altgarabra.org/images/example-01.jpg{% endif %}">
-
+  <meta property="og:url" content="https://altgarbra.org{{ page.url }}">
+  <meta property="og:image" content="{% if images and images.length > 0 %}https://altgarbra.org{{ images[0].src | default(images[0]) }}{% else %}https://altgarbra.org/images/example-01.jpg{% endif %}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
   
   <link rel="stylesheet" href="{{ '/css/style.css' | url }}">
-  <link rel="canonical" href="https://altgarabra.org{{ page.url }}">
+  <link rel="canonical" href="https://altgarbra.org{{ page.url }}">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "Alt Går Bra",
-    "url": "https://altgarabra.org",
+    "url": "https://altgarbra.org",
     "description": "Alt Går Bra is a collective duo working across exhibitions, publishing, writing, talks, performances, and video.",
     "knowsAbout": "Contemporary Art",
-    "sameAs": ["https://www.instagram.com/altgarabra"]
+    "sameAs": ["https://www.instagram.com/altgarbra"]
   }
   </script>
 </head>

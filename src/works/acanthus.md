@@ -1,5 +1,6 @@
 ---
 title: Acanthus Project
+order: 2
 year: 2020-
 materials: ...
 size: Dimensions variable

@@ -3,30 +3,37 @@ layout: layouts/base.njk
 ---
 
 <div class="work-page">
-  
+
   <div class="work-text">
     <p class="project-year">{{ year }}</p>
-    
+
     {% if project %}
       <p class="project-parent">
-        Part of <a href="{{ '/works/' | url }}{{ project }}/">{{ project | replace("-", " ") | capitalize }}</a>
+        Part of
+        {% for w in collections.work %}
+          {% if w.fileSlug == project %}
+            <a href="{{ w.url | url }}">{{ w.data.title }}</a>
+          {% endif %}
+        {% endfor %}
       </p>
     {% endif %}
 
     {% if author %}
       <p class="project-author" data-fr="By {{ author }}" data-en="By {{ author_en | default(author) }}">By {{ author }}</p>
     {% endif %}
-    
+
     {% if publication %}
       <p class="project-publication" data-fr="{{ publication }}" data-en="{{ publication_en | default(publication) }}">{{ publication | safe }}</p>
     {% endif %}
-    
-    {% if kinds %}
-      <p class="project-kinds">{{ kinds | join(", ") }}</p>
+
+    {% set k = kind %}
+    {% if not k %}{% set k = kinds %}{% endif %}
+    {% if k %}
+      <p class="project-kinds">{% if k is string %}{{ k }}{% else %}{{ k | join(", ") }}{% endif %}</p>
     {% endif %}
-    
+
     <p class="project-description">{{ description }}</p>
-    
+
     <div class="project-body collapsed" id="project-body">
       {{ content | safe }}
     </div>
@@ -38,13 +45,11 @@ layout: layouts/base.njk
     {% for image in images %}
       <figure class="image-wrapper">
         {% if image.src %}
-          {# It's an object with a src and potentially a credit #}
           <img src="{{ image.src }}" alt="{{ title }}" class="zoomable" sizes="(min-width: 768px) 450px, 85vw">
           {% if image.credit %}
             <figcaption class="image-credit">{{ image.credit | safe }}</figcaption>
           {% endif %}
         {% else %}
-          {# It's just a plain string (backwards compatible) #}
           <img src="{{ image }}" alt="{{ title }}" class="zoomable" sizes="(min-width: 768px) 450px, 85vw">
         {% endif %}
       </figure>
@@ -65,7 +70,6 @@ layout: layouts/base.njk
   }
 </script>
 
-{# JSON-LD: VisualArtwork for this work #}
 {% if tags and "work" in tags %}
 <script type="application/ld+json">
 {
@@ -76,12 +80,12 @@ layout: layouts/base.njk
   "description": "{{ description }}",
   "artMedium": "{{ materials }}",
   "width": "{{ size }}",
-  "url": "https://altgarabra.org{{ page.url }}",
-  "image": "{% if images and images.length > 0 %}https://altgarabra.org{{ images[0] }}{% endif %}",
+  "url": "https://altgarbra.org{{ page.url }}",
+  "image": "{% if images and images.length > 0 %}https://altgarbra.org{{ images[0].src | default(images[0]) }}{% endif %}",
   "creator": {
     "@type": "Organization",
     "name": "Alt Går Bra",
-    "url": "https://altgarabra.org"
+    "url": "https://altgarbra.org"
   }
 }
 </script>
