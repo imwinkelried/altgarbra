@@ -923,3 +923,13 @@ header .site-name:hover { opacity: 0.7; }
   mask-image: linear-gradient(to bottom, black 40%, transparent 100%);
   margin-bottom: 0; /* Keeps the card neat */
 }
+
+/* =========================================
+   KIND LABELS — UPPERCASE
+   ========================================= */
+
+.card-kind,
+.project-kinds {
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}

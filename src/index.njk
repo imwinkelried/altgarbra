@@ -27,7 +27,9 @@ isHome: true
       {% endif %}
 
       {% if item.data.year or kindStr %}
-        <p class="card-year">{% if item.data.year %}{{ item.data.year }}{% endif %}{% if item.data.year and kindStr %}, {% endif %}{% if kindStr %}{{ kindStr }}{% endif %}</p>
+        <p class="card-year"> {% if item.data.year or kindStr %}
+        <p class="card-year">{% if item.data.year %}{{ item.data.year }}{% endif %}{% if item.data.year and kindStr %}, {% endif %}{% if kindStr %}<span class="card-kind">{{ kindStr }}</span>{% endif %}</p>
+      {% endif %}</p>
       {% endif %}
 
       <p class="card-description">{{ item.data.description }}</p>

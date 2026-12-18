@@ -1,9 +1,10 @@
 ---
 title: Strandamalerne Project
-order: 5
+order: 50
 year: 2020-2025
-materials: ...
-size: Dimensions variable
+kind: project
+materials: 
+size: 
 description: Strandamalerne, Self-taught Painters from Norway. Worldwide, Norway is known for its landscapes; less familiar is the Norwegian people’s relationship to nature. Rather than focusing on museal depictions of the landscape, our project Strandamalerne, Self-taught Painters from Norway looks at visions from the margins. 
 images:
   - /images/stranda-01.jpg

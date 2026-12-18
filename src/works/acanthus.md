@@ -1,9 +1,10 @@
 ---
 title: Acanthus Project
-order: 2
+order: 20
 year: 2020-
-materials: ...
-size: Dimensions variable
+kind: project
+materials: 
+size: 
 description: In the Acanthus Project, we trace the diasporic movements of a plant deemed a weed. We explore the acanthus germinating in ornaments and paintings—from Corinthian columns in Ancient Greece to Middle Eastern arabesques and Norwegian rosemaling—unfolding into the hybridity of grotesques, where plants, animals, and humans intertwine and metamorphose into each other. 
 images:
   - /images/acanthus-02.jpg

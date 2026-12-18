@@ -1,9 +1,10 @@
 ---
-title: Solo Exhibition Feralocene
-order: 3
-year: 2025, Nordnorsk Kunstnersenter, Svolvær, Norway
-materials: ...
-size: Dimensions variable
+title: Feralocene
+order: 30
+year: 2025
+kind: solo exhibition
+materials: 
+size: 
 description: Focusing on the feral, our Feralocene project researches new modes of attention, emerging amidst planetary crises and the digitalization of life. As anthropologist Anna Tsing puts it, “The term “feral” forces attention to what was once hidden in the gap between “wild” and “domestic.” Without the concept of the feral, it is too easy to fall into a dichotomy that only includes the wild and the domestic.” 
 images:
   - /images/feralocene-01.jpg

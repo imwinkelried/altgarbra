@@ -1,9 +1,10 @@
 ---
 title: Mimeograph Project
-order: 4
+order: 40
 year: 2015-
-materials: ...
-size: Dimensions variable
+kind: project
+materials: 
+size: 
 description: Ubiquitous throughout the 20th century, the mimeograph enabled countless poets, writers, and artists to print experimental works and publish radical literature—closely associated with political activism and clandestine publishing.Since 2014, we have been reinventing mimeograph printing and publishing in the 21st century. 
 images:
   - /images/mimeo-01.jpg
