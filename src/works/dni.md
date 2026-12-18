@@ -3,8 +3,8 @@ title: Den Norske Idealstaten Project
 order: 10
 year: 2017-2022
 kind: project
-materials: Mixed media, text, video
-size: Dimensions variable
+materials: 
+size: 
 description: A long-term project exploring national identity through relational and tangible elements.
 images: # NOTE TO SELF: To add a credit, use src: and credit: on separate lines. Leave blank if you want no credits
   - /images/2022-dni-01.jpg
@@ -13,6 +13,7 @@ images: # NOTE TO SELF: To add a credit, use src: and credit: on separate lines.
   - src: /images/2022-dni-03.jpg
     credit: "Courtesy of the <b>artists</b>"
 ---
+
 <!-- NOTES
 Images: 
 To add a credit, use src: and credit: on separate lines. Leave blank if you want no credits
