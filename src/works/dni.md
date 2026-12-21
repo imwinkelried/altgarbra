@@ -7,10 +7,10 @@ materials:
 size: 
 description: A long-term project exploring national identity through relational and tangible elements.
 images: # NOTE TO SELF: To add a credit, use src: and credit: on separate lines. Leave blank if you want no credits
-  - /images/2022-dni-01.jpg
-  - src: /images/2022-dni-02.jpg
+  - /images/dni-01.jpg
+  - src: /images/dni-02.jpg
     credit: "Photo: Kari Nordmann"
-  - src: /images/2022-dni-03.jpg
+  - src: /images/dni-03.jpg
     credit: "Courtesy of the <b>artists</b>"
 ---
 
