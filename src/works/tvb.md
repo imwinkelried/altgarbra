@@ -6,18 +6,16 @@ kind: project
 materials: 
 size: 
 description: Since the inception of our collective in 2015, we have been convening the series of talks Tout Va Bien with international guests in Bergen to discuss art and politics. 
-images: # NOTE TO SELF: To add a credit, use src: and credit: on separate lines. Leave blank if you want no credits
+images:
   - /images/tvb-01.jpg
 
+# NOTES
+# Images:
+# To add a credit, use src: and credit: on separate lines. Leave blank if you want no credits
+# Footnotes:
+# paste [^1]. ex: en contienne plusieurs.[^1]
+# Scroll to the very bottom of your Markdown file, and define the footnote using [^1].
 ---
-
-{% comment %}NOTES
-Images: 
-To add a credit, use src: and credit: on separate lines. Leave blank if you want no credits
-Footnotes:
-paste [^1]. ex: en contienne plusieurs.[^1]
-Scroll to the very bottom of your Markdown file (right before the closing </div> for the French text), and define the footnote using [^1]. ex: [^1]: This is where the text of your footnote
- {% endcomment %}
 
 From 2015 until 2018, we held the events at Bergen Kunsthall. We have also regularly organized study groups in connection with the series.
 
