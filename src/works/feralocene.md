@@ -15,13 +15,13 @@ images:
   - /images/feralocene-04.jpg
 ---
 
-<!-- NOTES
+{% comment %}NOTES
 Images: 
 To add a credit, use src: and credit: on separate lines. Leave blank if you want no credits
 Footnotes:
 paste [^1]. ex: en contienne plusieurs.[^1]
 Scroll to the very bottom of your Markdown file (right before the closing </div> for the French text), and define the footnote using [^1]. ex: [^1]: This is where the text of your footnote
- -->
+ {% endcomment %}
 
 Our interest in this material departs from our own experiences with the feral in our daily interactions with feral pigeons in urban contexts and with “wild” boars in the forest. Perceived as plagues in most environments, both species have been increasingly demonized, namely due to their interactions with humans and their infrastructures.
 

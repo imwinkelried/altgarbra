@@ -13,13 +13,13 @@ images:
   - /images/ranciere.jpg
 ---
 
-<!-- NOTES
+{% comment %}NOTES
 Images: 
 To add a credit, use src: and credit: on separate lines. Leave blank if you want no credits
 Footnotes:
 paste [^1]. ex: en contienne plusieurs.[^1]
 Scroll to the very bottom of your Markdown file (right before the closing </div> for the French text), and define the footnote using [^1]. ex: [^1]: This is where the text of your footnote
- -->
+ {% endcomment %}
 
 <div class="lang-content" lang="fr">
 
