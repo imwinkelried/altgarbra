@@ -7,7 +7,7 @@ titles:
   en: "Je suis strandamaler"
 authors:
   no: "Frode Sandvik"
-  en: "Frode Sandvikh"
+  en: "Frode Sandvik"
 publications:
   no: "<i>Strandamalerne, Norges mest populære malerier</i>, eds. Alt Går Bra, Museumsforlaget"
   en: "<i>Strandamalerne, Norway's Most Popular Paintings</i>, eds. Alt Går Bra, Museumsforlaget"
