@@ -61,24 +61,15 @@ isHome: true
         {% endif %}
       </div>
 
-      {# Line 1: title (primary) + language codes #}
-      <h3>
-        {{ card_title }}
-        {% if tlangs.length > 1 %}
-          <span class="lang-label">({{ tlangs | join(" / ") | upper }})</span>
-        {% endif %}
-      </h3>
+      <h3>{{ card_title }}</h3>
 
-      {# Line 2: author (primary) #}
-      {% if card_author %}
-        <p class="card-meta">{{ card_author }}</p>
-      {% endif %}
+      <div class="card-meta-block">
+        {% if card_author %}<p class="card-year">{{ card_author }}</p>{% endif %}
+        <p class="card-year">{% if tlangs.length > 1 %}{{ tlangs | join(" / ") }}{% endif %}</p>
+      </div>
 
-      {# Line 3: publication (primary) + year #}
       {% if card_pub or text.data.year %}
-        <p class="card-meta card-publication">
-          {{ card_pub | safe }}{% if card_pub and text.data.year %}, {% endif %}{{ text.data.year }}
-        </p>
+        <p>{{ card_pub | safe }}{% if card_pub and text.data.year %}, {% endif %}{{ text.data.year }}</p>
       {% endif %}
     </a>
   {% endfor %}
