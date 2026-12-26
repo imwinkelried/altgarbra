@@ -15,13 +15,7 @@ images:
   - /images/stranda-04.jpg
 ---
 
-<!-- NOTES
-Images: 
-To add a credit, use src: and credit: on separate lines. Leave blank if you want no credits
-Footnotes:
-paste [^1]. ex: en contienne plusieurs.[^1]
-Scroll to the very bottom of your Markdown file (right before the closing </div> for the French text), and define the footnote using [^1]. ex: [^1]: This is where the text of your footnote
- -->
+
 
 During the Postwar period until the 1970s, a dozen families of farmers in the rural site of Stranda in western Norway produced half a million paintings in two decades (1950-60s)—an unstudied phenomenon without ready-available sources. These self-declared artists gave a visual form to the nature that surrounded them. In their depictions, nature is home and inhabiting it is an act of balance—mountains, fjords, trees, little cabins, small fishing boats. Their iconic canvases decorated nearly every Norwegian home. We disassemble these paintings, overlooked by art and academic institutions, to investigate how those inside the landscape and outside the artworld depicted nature as home.
 

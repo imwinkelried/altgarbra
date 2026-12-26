@@ -15,13 +15,7 @@ images:
   - /images/mimeo-04.jpg
 ---
 
-<!-- NOTES
-Images: 
-To add a credit, use src: and credit: on separate lines. Leave blank if you want no credits
-Footnotes:
-paste [^1]. ex: en contienne plusieurs.[^1]
-Scroll to the very bottom of your Markdown file (right before the closing </div> for the French text), and define the footnote using [^1]. ex: [^1]: This is where the text of your footnote
- -->
+
 
 We scrutinized mimeograph practices in our *The Mimeograph, A Tool for Radical Art and Political Contestation*, the first book devoted to this revolutionary printing technology. At an international conference we convened at the University of Westminster, we sketched out some of the core theoretical elements of mimeograph printing. 
 

@@ -3,23 +3,23 @@ title: Den Norske Idealstaten Project
 order: 10
 year: 2017-2022
 kind: project
-materials: Mixed media, text, video
-size: Dimensions variable
+materials: 
+size: 
 description: A long-term project exploring national identity through relational and tangible elements.
 images: # NOTE TO SELF: To add a credit, use src: and credit: on separate lines. Leave blank if you want no credits
-  - /images/2022-dni-01.jpg
-  - src: /images/2022-dni-02.jpg
+  - /images/dni-01.jpg
+  - src: /images/dni-02.jpg
     credit: "Photo: Kari Nordmann"
-  - src: /images/2022-dni-03.jpg
+  - src: /images/dni-03.jpg
     credit: "Courtesy of the <b>artists</b>"
+
+# NOTES
+# Images: 
+# To add a credit, use src: and credit: on separate lines. Leave blank if you want no credits
+# Footnotes:
+# paste [^1]. ex: en contienne plusieurs.[^1]
+# Scroll to the very bottom of your Markdown file (right before the closing </div> for the French text), and define the footnote using [^1]. ex: [^1]: This is where the text of your footnote
 ---
-<!-- NOTES
-Images: 
-To add a credit, use src: and credit: on separate lines. Leave blank if you want no credits
-Footnotes:
-paste [^1]. ex: en contienne plusieurs.[^1]
-Scroll to the very bottom of your Markdown file (right before the closing </div> for the French text), and define the footnote using [^1]. ex: [^1]: This is where the text of your footnote
- -->
 
 Alt Går Bra produced Den Norske Idealstaten through 2017-2022 across Norway. Thirty-one artworks resulting from this project are in the permanent collection of [Nasjonalmuseet](https://www.nasjonalmuseet.no/en/collection/?query=Alt%2Bg%C3%A5r%2Bbra&tab=object), the National Museum of Norway.
 
