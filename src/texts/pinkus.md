@@ -5,7 +5,6 @@ primary: en
 titles:
   en: "Invasive/Species"
 authors:
-  no: "Karen Pinkus"
   en: "Karen Pinkus"
 publications:
   en: "<i>Acanthus Entanglements, Exhibition Catalogue</i>, Kristiansand Kunsthall"
