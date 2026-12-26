@@ -26,10 +26,11 @@ isHome: true
         {% set kindStr = "" %}
       {% endif %}
 
-      {% if item.data.year or kindStr %}
-        <p class="card-year"> {% if item.data.year or kindStr %}
-        <p class="card-year">{% if item.data.year %}{{ item.data.year }}{% endif %}{% if item.data.year and kindStr %}, {% endif %}{% if kindStr %}<span class="card-kind">{{ kindStr }}</span>{% endif %}</p>
-      {% endif %}</p>
+      {% if kindStr or item.data.year %}
+        <div class="card-meta-block">
+          {% if kindStr %}<p class="card-year card-kind">{{ kindStr }}</p>{% endif %}
+          {% if item.data.year %}<p class="card-year">{{ item.data.year }}</p>{% endif %}
+        </div>
       {% endif %}
 
       <p class="card-description">{{ item.data.description }}</p>
@@ -45,32 +46,40 @@ isHome: true
 
 <div id="texts-grid" class="featured-grid">
   {% for text in collections.text | sort(attribute='data.order') %}
+    {% set tlangs = text.data.languages | default([]) %}
+    {% if tlangs is string %}{% set tlangs = [] %}{% endif %}
+    {% set tprimary = text.data.primary if text.data.primary else (tlangs[0] if tlangs.length else "") %}
+    {% set card_title = (text.data.titles[tprimary] if (text.data.titles and tprimary) else "") or text.data.title %}
+    {% set card_author = (text.data.authors[tprimary] if (text.data.authors and tprimary) else "") or text.data.author %}
+    {% set card_pub = (text.data.publications[tprimary] if (text.data.publications and tprimary) else "") or text.data.publication %}
+
     <a href="{{ text.url | url }}" class="curtain-link featured-card {% if loop.index > 8 %}hidden{% endif %}">
 
       <div class="thumbnail-wrapper">
         {% if text.data.images and text.data.images.length > 0 %}
-          <img src="{{ text.data.images[0] }}" alt="{{ text.data.title }}" class="thumbnail" sizes="(min-width: 600px) 240px, 85vw">
+          <img src="{{ text.data.images[0] }}" alt="{{ card_title }}" class="thumbnail" sizes="(min-width: 600px) 240px, 85vw">
         {% endif %}
       </div>
 
+      {# Line 1: title (primary) + language codes #}
       <h3>
-        {{ text.data.title }}
-        {% if text.data.languages %}
-          <span class="lang-label">({{ text.data.languages }})</span>
+        {{ card_title }}
+        {% if tlangs.length > 1 %}
+          <span class="lang-label">({{ tlangs | join(" / ") | upper }})</span>
         {% endif %}
       </h3>
 
-      {% if text.data.author %}
-        <p class="card-meta">{{ text.data.author }}</p>
+      {# Line 2: author (primary) #}
+      {% if card_author %}
+        <p class="card-meta">{{ card_author }}</p>
       {% endif %}
 
-      {% if text.data.publication or text.data.year %}
+      {# Line 3: publication (primary) + year #}
+      {% if card_pub or text.data.year %}
         <p class="card-meta card-publication">
-          {{ text.data.publication | safe }}{% if text.data.publication and text.data.year %}, {% endif %}{{ text.data.year }}
+          {{ card_pub | safe }}{% if card_pub and text.data.year %}, {% endif %}{{ text.data.year }}
         </p>
       {% endif %}
-
-      <p class="card-description">{{ text.data.description }}</p>
     </a>
   {% endfor %}
 </div>

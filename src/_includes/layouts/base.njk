@@ -1,13 +1,17 @@
 {# ============================================================ #}
+{% set langs = languages | default([]) %}
+{% if langs is string %}{% set langs = [] %}{% endif %}
+{% set p = primary if primary else (langs[0] if langs.length else "") %}
+{% set primary_title = (titles[p] if (titles and p) else "") or title %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
-  <title>{% if title %}{{ title }} — {% endif %}Alt Går Bra</title>
+  <title>{% if primary_title %}{{ primary_title }} — {% endif %}Alt Går Bra</title>
   <meta name="description" content="{% if description %}{{ description }}{% else %}Alt Går Bra is a collective duo working across exhibitions, publishing, writing, talks, performances, and video.{% endif %}">
-  <meta property="og:title" content="{% if title %}{{ title }}{% else %}Alt Går Bra{% endif %}">
+  <meta property="og:title" content="{% if primary_title %}{{ primary_title }}{% else %}Alt Går Bra{% endif %}">
   <meta property="og:description" content="{% if description %}{{ description }}{% else %}Alt Går Bra is a collective duo working across exhibitions, publishing, writing, talks, performances, and video.{% endif %}">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://altgarbra.org{{ page.url }}">
@@ -15,7 +19,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
-  
   <link rel="stylesheet" href="{{ '/css/style.css' | url }}">
   <link rel="canonical" href="https://altgarbra.org{{ page.url }}">
 
@@ -42,9 +45,22 @@
   <main>
     {% if not isHome %}
       <h1>
-        <span id="page-title" data-fr="{{ title }}" data-en="{{ title_en | default(title) }}">{{ title }}</span>
-        {% if title_en %}
-          <button class="lang-toggle" id="lang-toggle" data-current="fr" onclick="toggleLang(this)">Eng</button>
+        {% if titles %}
+          {% for l, t in titles %}
+            <span class="lang-title" lang="{{ l }}"{% if l != p %} hidden{% endif %}>{{ t }}</span>
+          {% endfor %}
+          {% if langs.length > 1 %}
+            <span class="lang-toggle-group">
+              {% for l in langs %}
+                <button class="lang-toggle" data-lang="{{ l }}" onclick="showLang(this)"{% if l == p %} aria-current="true"{% endif %}>{{ l | upper }}</button>
+              {% endfor %}
+            </span>
+          {% endif %}
+        {% else %}
+          <span id="page-title" data-fr="{{ title }}" data-en="{{ title_en | default(title) }}">{{ title }}</span>
+          {% if title_en %}
+            <button class="lang-toggle" id="lang-toggle" data-current="fr" onclick="toggleLang(this)">Eng</button>
+          {% endif %}
         {% endif %}
       </h1>
     {% endif %}
@@ -79,21 +95,31 @@
   </div>
 
   <script>
-    // 1. Language Toggle Logic (Moved to top)
+    // 1a. Language toggle — new schema (language-keyed dicts; button group)
+    window.showLang = function(btn) {
+      const lang = btn.dataset.lang;
+      document.querySelectorAll('.lang-title').forEach(el => {
+        el.hidden = el.getAttribute('lang') !== lang;
+      });
+      document.querySelectorAll('.lang-content').forEach(el => {
+        const match = el.getAttribute('lang') === lang;
+        el.hidden = !match;
+        el.style.display = match ? '' : 'none';
+      });
+      document.querySelectorAll('.lang-toggle').forEach(b => {
+        if (b.dataset.lang) b.setAttribute('aria-current', b.dataset.lang === lang ? 'true' : 'false');
+      });
+    };
+
+    // 1b. Language toggle — legacy schema (title_en / data-fr / data-en)
     window.toggleLang = function(btn) {
       const isCurrentlyEn = btn.dataset.current === 'en';
       const nextLang = isCurrentlyEn ? 'fr' : 'en';
-      
-      // Toggle all elements with data-fr and data-en (Title, Author, etc.)
-            document.querySelectorAll('[data-fr]').forEach(el => {
-        el.innerHTML = el.dataset[nextLang]; // <--- USE innerHTML
+      document.querySelectorAll('[data-fr]').forEach(el => {
+        el.innerHTML = el.dataset[nextLang];
       });
-      
-      // Toggle the button text
       btn.textContent = isCurrentlyEn ? 'Eng' : 'Fra';
       btn.dataset.current = nextLang;
-      
-      // Toggle the body content divs
       document.querySelectorAll('.lang-content').forEach(el => {
         el.style.display = el.getAttribute('lang') === nextLang ? 'block' : 'none';
       });
@@ -124,7 +150,6 @@
         currentIndex = currentImages.indexOf(e.target);
         modalImg.src = getHighResSrc(e.target);
         modal.style.display = 'grid'; 
-        
         if (currentImages.length > 1) {
           prevBtn.style.display = 'flex';
           nextBtn.style.display = 'flex';
@@ -133,7 +158,6 @@
           nextBtn.style.display = 'none';
         }
       }
-      
       if (e.target === modal || e.target === closeBtn) {
         modal.style.display = 'none';
       }
@@ -157,7 +181,6 @@
       e.stopPropagation(); 
       showNextImage();
     });
-    
     document.getElementById('prev-modal').addEventListener('click', (e) => {
       e.stopPropagation();
       showPrevImage();

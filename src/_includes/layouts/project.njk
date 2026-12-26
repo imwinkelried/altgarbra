@@ -2,10 +2,22 @@
 layout: layouts/base.njk
 ---
 
+{% set langs = languages | default([]) %}
+{% set p = primary if primary else (langs[0] if langs.length else "") %}
+{% set primary_title = (titles[p] if (titles and p) else "") or title %}
+
 <div class="work-page">
 
-  <div class="work-text">
-    <p class="project-year">{{ year }}</p>
+    <div class="work-text">
+    {% set k = kind %}
+    {% if not k %}{% set k = kinds %}{% endif %}
+    {% if k %}
+      <p class="project-kinds">{% if k is string %}{{ k }}{% else %}{{ k | join(", ") }}{% endif %}</p>
+    {% endif %}
+
+    {% if year %}
+      <p class="project-year">{{ year }}</p>
+    {% endif %}
 
     {% if project %}
       <p class="project-parent">
@@ -18,18 +30,20 @@ layout: layouts/base.njk
       </p>
     {% endif %}
 
-    {% if author %}
-      <p class="project-author" data-fr="By {{ author }}" data-en="By {{ author_en | default(author) }}">By {{ author }}</p>
+    {% if authors %}
+      {% for l, a in authors %}
+        <p class="project-author lang-content" lang="{{ l }}"{% if l != p %} hidden{% endif %}>By {{ a }}</p>
+      {% endfor %}
+    {% elif author %}
+      <p class="project-author">By {{ author }}</p>
     {% endif %}
 
-    {% if publication %}
-      <p class="project-publication" data-fr="{{ publication }}" data-en="{{ publication_en | default(publication) }}">{{ publication | safe }}</p>
-    {% endif %}
-
-    {% set k = kind %}
-    {% if not k %}{% set k = kinds %}{% endif %}
-    {% if k %}
-      <p class="project-kinds">{% if k is string %}{{ k }}{% else %}{{ k | join(", ") }}{% endif %}</p>
+    {% if publications %}
+      {% for l, pub in publications %}
+        <p class="project-publication lang-content" lang="{{ l }}"{% if l != p %} hidden{% endif %}>{{ pub | safe }}</p>
+      {% endfor %}
+    {% elif publication %}
+      <p class="project-publication">{{ publication | safe }}</p>
     {% endif %}
 
     <p class="project-description">{{ description }}</p>
@@ -45,12 +59,12 @@ layout: layouts/base.njk
     {% for image in images %}
       <figure class="image-wrapper">
         {% if image.src %}
-          <img src="{{ image.src }}" alt="{{ title }}" class="zoomable" sizes="(min-width: 768px) 450px, 85vw">
+          <img src="{{ image.src }}" alt="{{ primary_title }}" class="zoomable" sizes="(min-width: 768px) 450px, 85vw">
           {% if image.credit %}
             <figcaption class="image-credit">{{ image.credit | safe }}</figcaption>
           {% endif %}
         {% else %}
-          <img src="{{ image }}" alt="{{ title }}" class="zoomable" sizes="(min-width: 768px) 450px, 85vw">
+          <img src="{{ image }}" alt="{{ primary_title }}" class="zoomable" sizes="(min-width: 768px) 450px, 85vw">
         {% endif %}
       </figure>
     {% endfor %}
@@ -61,7 +75,6 @@ layout: layouts/base.njk
 <script>
   const btn = document.getElementById('plus-btn');
   const body = document.getElementById('project-body');
-
   if (btn) {
     btn.addEventListener('click', () => {
       body.classList.remove('collapsed');
@@ -75,7 +88,7 @@ layout: layouts/base.njk
 {
   "@context": "https://schema.org",
   "@type": "VisualArtwork",
-  "name": "{{ title }}",
+  "name": "{{ primary_title }}",
   "dateCreated": "{{ year }}",
   "description": "{{ description }}",
   "artMedium": "{{ materials }}",

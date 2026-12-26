@@ -80,13 +80,9 @@ body.no-scroll { overflow: hidden; }
 .work-text .project-year,
 .work-text .project-kinds {
   font-size: 0.95rem;
-  margin-bottom: 0.5rem;
-  color: #555;
-}
-
-.work-text .project-year {
   font-weight: 600;
-  color: #1c1c1c; 
+  color: #555;
+  margin-bottom: 0.5rem;
 }
 
 /* The line separating the heading from the body text */
@@ -344,6 +340,15 @@ body.no-scroll { overflow: hidden; }
   margin: 0 0 0.3rem 0;
   font-size: 1rem;
   font-weight: 600;
+
+  /* Reserve two lines of space: 2 × 1.5 line-height × 1rem font */
+  min-height: 3rem;
+
+  /* Clamp longer titles at two lines with ellipsis */
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 /* --- The Year styling for the homepage cards --- */
@@ -925,11 +930,50 @@ header .site-name:hover { opacity: 0.7; }
 }
 
 /* =========================================
-   KIND LABELS — UPPERCASE
+   KIND LABELS — display only; data stays lowercase in YAML
    ========================================= */
 
 .card-kind,
 .project-kinds {
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
+  text-transform: capitalize;   /* solo exhibition → Solo Exhibition */
+  letter-spacing: normal;
+}
+
+/* =========================================
+   WORKS CARD META — KIND + YEAR STACKED
+   ========================================= */
+
+.featured-card .card-meta-block {
+  margin: -0.2rem 0 0.5rem 0; /* pulls up to the title, 0.5rem gap to description */
+}
+
+.featured-card .card-meta-block .card-year {
+  margin: 0;                    /* lines stack tight, no per-line margin */
+  line-height: 1.35;
+}
+
+/* =========================================
+   MULTILANGUAGE TOGGLE (new schema)
+   ========================================= */
+
+.lang-toggle-group {
+  display: inline-flex;
+  gap: 0.25rem;
+  margin-left: 0.5rem;
+  vertical-align: middle;
+}
+
+.lang-toggle-group .lang-toggle {
+  margin-left: 0;
+}
+
+.lang-toggle[aria-current="true"] {
+  background: #000;
+  color: #fff;
+  border-color: #000;
+}
+
+/* Safety: the hidden attribute always wins over author display rules */
+[hidden] {
+  display: none !important;
 }
