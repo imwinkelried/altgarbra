@@ -3,7 +3,7 @@ layout: layouts/base.njk
 title: Contact
 ---
 
-For enquiries, collaborations, or press:
+For enquiries, please write to:
 
 **altgarbra@gmail.com**
 
