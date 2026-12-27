@@ -60,7 +60,7 @@ Reproduksjonene av nasjonalromantiske skatter fungerer kanskje i tråd med Lands
 
 Landsbergs drøm korresponderer kanskje ikke direkte med prosjektet til Alt Går Bra, men jeg tror Alt Går Bra ser nettopp potensialet i et program som Norge Rundt, som et sted hvor etikk og politikk kan forenes. Alt Går Bra utfordrer stadig kunstfeltets verdistrukturer. Det betyr ikke at gruppas medlemmer står utenfor kunstfeltet, men at de tar aktivt del i det. De tar med seg anakronismer inn i sine prosjekter, sørger for flere nedslagsfelt, også utenfor kunstfeltets konvensjonelle steder. De søker også etter massemediale og alternative distribusjonskanaler for kunsten sin, og går ofte for steder hvor ingen annen kunstner ville trådd, som Norge Rundt og lokalnyhetene. Dermed er det duket for en interessant kamp om hva kunst kan være i samfunnet i dag og i morgen, om hvem som kan ta del i den, og med hvilke verktøy.
 
-**Litteratur**
+Litteratur
 
 Adorno, T. og Horkheimer, M. (1944). *The Culture Industry: Enlightenment as Mass Deception.* [<u>https://www.marxists.org/reference/archive/adorno/1944/culture-industry.htm lest 1.4.2024</u>](https://www.marxists.org/reference/archive/adorno/1944/culture-industry.htm%20lest%201.4.2024)
 
@@ -74,21 +74,22 @@ Alt Går Bra og Michelsen, M. (2018). *Tout Va Bien.* Alt Går Bra.
 
 [<u>https://www.kristiansandkunsthall.no/utstillinger/mari-slaattelid</u>](https://www.kristiansandkunsthall.no/utstillinger/mari-slaattelid) lest 27.3.2024.
 
-[^1]:  Bourdieu, P. (1993). *The Field of Cultural Production: Essays on Art and Literature. Columbia University Press, New York.*
+[^1]:  Bourdieu, P. (1993). The Field of Cultural Production: Essays on Art and Literature. Columbia University Press, New York.
 
 [^2]: https://snl.no/Pierre_Bourdieu, sist hentet 27. mars 2024.
 
 [^3]:  [<u>https://www.kristiansandkunsthall.no/utstillinger/mari-slaattelid</u>](https://www.kristiansandkunsthall.no/utstillinger/mari-slaattelid) Fra utstillingsteksten, sist hentet ut 27.3.2024.
 
-[^4]: Buchloh 1982, s. 30.
+[^4]: Buchloh 1982, s. 28-34
 
 [^5]: Alt Går Bra 2018.
 
 [^6]: Adorno og Horkheimer 1944.
 
-[^7]: Alt Går Bra (2018), s. 127.
+[^7]: Alt Går Bra (2018). The Mimeograph, Technology, and Labor, i Alt Går Bra og Michelsen, Magnus (red.) *Tout Va Bien* (s. 125-131). Bergen: Alt Går Bra.
 
 [^8]:  Landsberg 2004, s. 154–155.
+
 </div>
 
 <div class="lang-content" lang="en" hidden>
@@ -166,5 +167,6 @@ Alt Går Bra and Michelsen, M. (2018). *Tout Va Bien*. Alt Går Bra.
 [^7]: Alt Går Bra 2018, p. 127.
 
 [^8]: Landsberg 2004, p. 154–155.
+
 </div>
 
