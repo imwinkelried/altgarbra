@@ -229,7 +229,7 @@ Dans l’autre salle, il y aura d’anciennes tondeuses norvégiennes récupér�
 
 </div>
 
-<div class="lang-content" lang="en">
+<div class="lang-content" lang="en" hidden>
 
 **Public conversation between Alt Går Bra and Nicolas Surlapierre, Director of MAC VAL, Musée d'Art Contemporain du Val-de-Marne, Vitry-sur-Seine, 15 December 2024**
 

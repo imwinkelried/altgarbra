@@ -36,7 +36,7 @@ Mod et bagtæppe af intense symbolkampe hvor Black Lives Matter vælter statuer,
 
 </div>
 
-<div class="lang-content" lang="en">
+<div class="lang-content" lang="en" hidden>
 
 # The Friendly Interventionists
 
