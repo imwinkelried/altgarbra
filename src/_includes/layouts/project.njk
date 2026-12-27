@@ -32,10 +32,8 @@ layout: layouts/base.njk
 
     {% if authors %}
       {% for l, a in authors %}
-        <p class="project-author lang-content" lang="{{ l }}"{% if l != p %} hidden{% endif %}>By {{ a }}</p>
+        <p class="project-author lang-content" lang="{{ l }}"{% if l != p %} hidden{% endif %}>{{ a }}</p>
       {% endfor %}
-    {% elif author %}
-      <p class="project-author">By {{ author }}</p>
     {% endif %}
 
     {% if publications %}
