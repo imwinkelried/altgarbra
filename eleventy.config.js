@@ -15,6 +15,33 @@ export default function (eleventyConfig) {
   // NEW: Enable footnotes in Markdown
   eleventyConfig.amendLibrary("md", (mdLib) => mdLib.use(markdownItFootnote));
 
+  // NEW: Per-language footnote numbering — each `.lang-content` block
+  // gets its own docId so footnote IDs are unique across languages
+  // (fr: 1,2 … en: 1,2) instead of colliding as duplicate `fn1`.
+  eleventyConfig.amendLibrary("md", (md) => {
+    const originalRender = md.render.bind(md);
+    const LANG_BLOCK_RE =
+      /<div(\s+[^>]*\bclass=["'][^"']*\blang-content\b[^"']*["'][^>]*)>([\s\S]*?)^<\/div>/gm;
+
+    md.render = (src, env = {}) => {
+      if (!/<div\s+[^>]*\blang-content\b[^>]*>/i.test(src)) {
+        return originalRender(src, env);
+      }
+
+      const pagePrefix = env?.page?.fileSlug ? `${env.page.fileSlug}-` : "";
+
+      return src.replace(LANG_BLOCK_RE, (fullMatch, attrs, inner) => {
+        const langMatch = attrs.match(/\blang=["']([^"']+)["']/i);
+        const lang = langMatch ? langMatch[1] : "text";
+        const rendered = originalRender(inner.trim(), {
+          ...env,
+          docId: `${pagePrefix}${lang}`,
+        });
+        return `<div${attrs}>\n${rendered}\n</div>`;
+      });
+    };
+  });
+
   // ⚡ THE NEW PLUGIN CONFIGURATION
   eleventyConfig.addPlugin(eleventyImageTransformPlugin, {
     // Output modern formats first, with a JPEG fallback
