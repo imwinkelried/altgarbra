@@ -977,3 +977,9 @@ header .site-name:hover { opacity: 0.7; }
 [hidden] {
   display: none !important;
 }
+
+/* for Nicolas and other possible interviews */
+.speaker {
+  font-variant: small-caps;
+  font-weight: 600;
+}
