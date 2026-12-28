@@ -23,7 +23,7 @@ images:
 
 Transcription based on the recording of the public conversation. Punctuation and some formulations have been adjusted to improve readability; some repetitions and digressions have been condensed.
 
-<span class="speaker">Coast Contemporary :</span>
+﻿<span class="speaker">Coast Contemporary :</span>
 
 Alt Går Bra will talk for about ten minutes about their amazing projects. Timotheus is sick, so he will be joining us from Oslo. He is very sorry he couldn't be here. All the best. Thank you.
 
@@ -198,6 +198,7 @@ Questions? Any questions? Anybody?
 <span class="speaker">[Unidentified speaker] :</span>
 
 Thank you, Tim. All the best.
+
 
 
 </div>
