@@ -21,6 +21,8 @@ images:
 
 # Je suis strandamaler 
 
+Først publisert i *Strandamalerne, Norges mest populære malerier* by [Museumsforlaget](https://museumsforlaget.no/produkt/strandamalerne/)
+
 Siden etableringen i 2015 har kunstnerkollektivet Alt Går Bra (Agnes Nedregård og Branko Boero Imwinkelried) vært et forfriskende innslag på den norske kunstscenen. Kollektivet, som har base i Paris og Bergen, har som formål å krysse grenser: mellom det kunstnerdrevne og det institusjonelle, mellom kunstproduksjon og formidling, og mellom teori og praksis.[^1] Prosjektene viser et våkent blikk for hierarker, i kunstlivet så vel som i den større offentlige samtalen. Tilnærmingen er derfor ofte oppsøkende og dialogisk, slik som utstillings- og arrangementsserien «Den norske idealstaten» (2017–2022), omtalt som en «kollektiv refleksjon over vår delte framtid», hvor innholdet ble utviklet underveis gjennom møter med ulike lokalsamfunn. Utstillingen «The Mimeograph, Voice to Speech» på Kode (2021) tematiserte ytringsfrihetsspørsmål med utgangspunkt i mimeografen; en stensilmaskin opprinnelig laget til kontorbruk, men som også har blitt anvendt av kunstnere og politiske aktivister.
 
 Tilgjengelighet og intellektuell nysgjerrighet går hånd i hånd hos Alt Går Bra. Et viktig teoretisk fundament ble lagt med forelesningsrekken «Tout Va Bien» i Bergen Kunsthall i tidsrommet 2015–17, hvor ledende internasjonale tenkere og kunstnere som Chantal Mouffe, Thomas Hirschhorn og Jacques Rancière var invitert til å reflektere rundt koblingene mellom kunst og politikk. Kunstprosjektene til Alt Går Bra er prosessbaserte og kan strekke seg over flere år. Ofte kretser de rundt hverdagslige fenomener med stor kulturell rekkevidde, slik som akantusornamentet, krukken og stensilmaskinen, og belyser spørsmål om kunstens betydning og tilhørighet i samfunnet. Kan kunsten ha et radikalt potensial? Hvordan skape en felles samtale om kunst?[^2]
@@ -112,6 +114,8 @@ Ydstie, I. (1986). Kunstdebatt og kunstkritikk i 1880-årene. I M.I. Lange (red
 
 # Je suis strandamaler
 
+First published in *Strandamalerne, Norges mest populære malerier* by [Museumsforlaget](https://museumsforlaget.no/produkt/strandamalerne/)
+
 Since its establishment in 2015, the art collective Alt Går Bra (Agnes Nedregård and Branko Boero Imwinkelried) has been a refreshing presence on the Norwegian art scene. The collective, based in Paris and Bergen, aims to cross boundaries: between the artist-run and the institutional, between art production and dissemination, and between theory and practice.[^1] Its projects display an alert eye for hierarchies, both in the art world and in the wider public conversation. Its approach is therefore often exploratory and dialogical, as in the exhibition and event series *The Norwegian Ideal State* (2017–2022), described as a “collective reflection on our shared future”, in which the content was developed along the way through encounters with different local communities. The exhibition *The Mimeograph, Voice to Speech* at Kode (2021) addressed questions of freedom of expression through the mimeograph: a stencil duplicator originally designed for office use, but also employed by artists and political activists.
 
 Accessibility and intellectual curiosity go hand in hand in Alt Går Bra’s work. An important theoretical foundation was laid with the lecture series *Tout Va Bien* at Bergen Kunsthall in 2015–17, which invited leading international thinkers and artists such as Chantal Mouffe, Thomas Hirschhorn and Jacques Rancière to reflect on the connections between art and politics. Alt Går Bra’s art projects are process-based and can extend over several years. They often revolve around everyday phenomena with a wide cultural reach, such as the acanthus ornament, the jar and the stencil duplicator, and shed light on questions concerning the significance of art and its place in society. Can art have radical potential? How can a shared conversation about art be created?[^2]
@@ -197,4 +201,5 @@ Ydstie, I. (1986). Kunstdebatt og kunstkritikk i 1880-årene. In M.I. Lange (ed.
 [^20]: “Uglesett og snakka ned: Men fenomenet strekte seg over heile landet”, *Nordhordland*, 3 June 2023.
 
 [^21]: Nedregård and Imwinkelried 2023, p. 83.
+
 </div>

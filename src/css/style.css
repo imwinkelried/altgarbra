@@ -478,6 +478,7 @@ header .site-name:hover { opacity: 0.7; }
   text-decoration: none;
   color: inherit;
   font-size: 0.95rem;
+  font-weight: 600;
 }
 
 .footer-links a:hover { text-decoration: underline; }
@@ -489,13 +490,22 @@ header .site-name:hover { opacity: 0.7; }
   font-weight: 600;
 }
 
+.newsletter-note {
+  font-size: 0.8rem;
+  color: #777;
+  margin: -0.5rem 0 0.75rem 0;
+  max-width: 350px;
+}
+
 .newsletter-form {
   display: flex;
+  flex-wrap: wrap;
   gap: 0.5rem;
   max-width: 350px;
 }
 
-.newsletter-form input {
+/* scoped to the email input so the checkbox isn't stretched by flex: 1 */
+.newsletter-form input[type="email"] {
   padding: 0.5rem;
   border: 1px solid #ccc;
   font-family: inherit;
@@ -514,6 +524,22 @@ header .site-name:hover { opacity: 0.7; }
 }
 
 .newsletter-form button:hover { opacity: 0.8; }
+
+.newsletter-consent {
+  flex-basis: 100%;          /* drops onto its own line under input+button */
+  display: flex;
+  gap: 0.4rem;
+  align-items: flex-start;
+  font-size: 0.7rem;
+  line-height: 1.35;
+  color: #777;
+  cursor: pointer;
+}
+
+.newsletter-consent input[type="checkbox"] {
+  margin: 0.15rem 0 0 0;
+  flex: 0 0 auto;
+}
 
 .footer-bottom {
   font-size: 0.8rem;

@@ -17,6 +17,8 @@ images:
 
 # Institutional Critique from a Feral Point of View
 
+First published in *Alt Går Bra/Tout Va Bien* by [Silvana Editoriale](https://fr.silvanaeditoriale.it/libro/9788836662333)
+
 Visiting Alt Går Bra’s exhibition Feralocene (April 4 – May 25, 2025) at Nordnorsk Kunstnersenter in Svolvær, Northern Norway, one cannot help but notice the loud sound of a homing pigeons wingbeat upon entering the gallery space.[^1] I can almost feel the wind stirred by the pigeon’s wings brushing against my skin. Looking up at the ceiling, I notice the missing roof panels, which form black voids in the cold, brightly lit white cube. Paintings (oil and acrylic on canvas and wood panels) are mounted at varying heights and angles on the walls, while the room’s floor plan is marked with painted gaffer tape that extends throughout the space. With wires and cables accidentally spilling out of the voids, the exhibition draws attention to what is hidden or unseen—whether it’s the grid of a painting, the infrastructure of the gallery space or the art field itself. What would happen if the pigeons moved in, I wonder. What do art and art infrastructure look like from the perspective of a bird?
 
 **Practicing radical solidarity**

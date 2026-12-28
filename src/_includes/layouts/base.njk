@@ -75,9 +75,14 @@
       </div>
       <div class="footer-newsletter">
         <h3>Subscribe to our newsletter</h3>
-        <form action="#" method="POST" class="newsletter-form">
-          <input type="email" placeholder="Your email address" required>
+        <p class="newsletter-note">Receive occasional updates about Alt Går Bra's projects, exhibitions and publications.</p>
+        <form id="newsletter-form" class="newsletter-form">
+          <input type="email" id="newsletter-email" placeholder="Your email address" required>
           <button type="submit">Subscribe</button>
+          <label class="newsletter-consent">
+            <input type="checkbox" required>
+            <span>I agree to receive occasional newsletters from Alt Går Bra. I can unsubscribe at any time.</span>
+          </label>
         </form>
       </div>
     </div>
@@ -194,6 +199,21 @@
         if (e.key === 'Escape') modal.style.display = 'none';
       }
     });
+        // Newsletter — mailto: hand-off (no backend)
+    const newsletterForm = document.getElementById('newsletter-form');
+    if (newsletterForm) {
+      newsletterForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const email = document.getElementById('newsletter-email').value.trim();
+        if (!email) return;
+        const subject = encodeURIComponent('Newsletter subscription');
+        const body = encodeURIComponent(
+          'Please subscribe this address to the Alt Går Bra newsletter:\n\n' + email +
+          '\n\nConsent checkbox: ticked'
+        );
+        window.location.href = 'mailto:altgarbra@gmail.com?subject=' + subject + '&body=' + body;
+      });
+    }
   </script>
 </body>
 </html>

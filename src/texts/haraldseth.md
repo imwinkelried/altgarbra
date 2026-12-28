@@ -20,6 +20,8 @@ images:
 
 # Strandamalerne
 
+Først publisert i *Strandamalerne, Norges mest populære malerier* by [Museumsforlaget](https://museumsforlaget.no/produkt/strandamalerne/)
+
 Kunstnergruppa Alt Går Bra tar ofte i bruk anakronistiske virkemidler i sine kunstverk. Denne teksten går nærmere inn på hva slike virkemidler kan være og hva de kan medføre, samt hvordan gruppas kunstprosjekter skiller seg ut i samtidskunstfeltet i Norge.
 
 I kunstprosjektet «Strandamalerene» setter Alt Går Bra søkelyset på en gruppe norske malere som etter andre verdenskrig masseproduserte landskapsmalerier – nesten på samlebånd. Kunsthistorisk sett har disse maleriene ikke høy status, men de er å finne i tusenvis av hjem over hele landet. En del av prosjektet er å vise dem i kunstgallerier og museer i Norge. Her utfordrer gruppa visningen ved å flytte de enkelte maleriene fra private hjem til å vise dem samlet på et offentlig sted hvor kriteriene for å velge kunstverk til utstilling skiller seg fra kriteriene vi bruker for å velge det som skal henge over sofaen hjemme. Denne rekontekstualiseringen blir en del av gruppas kunstneriske prosjekt, men Alt Går Bra distribuerer også kunstprosjektet utenfor de konvensjonelle visningsstedene for kunst, og kobler seg på massemediale kanaler for å vise prosjektet. «Strandamalerne» har for eksempel blitt vist på Norge Rundt, et underholdningsprogram som produseres av NRKs regionale kontorer, samt blitt nevnt i flere nyhetssaker i aviser og TV. Dette ser kunstnergruppa på som noe mer enn bare omtale, men som en del av prosjektet.
@@ -95,6 +97,8 @@ Alt Går Bra og Michelsen, M. (2018). *Tout Va Bien.* Alt Går Bra.
 <div class="lang-content" lang="en" hidden>
 
 # The Stranda Painters
+
+First published in *Strandamalerne, Norges mest populære malerier* by [Museumsforlaget](https://museumsforlaget.no/produkt/strandamalerne/)
 
 The artist collective Alt Går Bra often employs anachronistic devices in their artworks. This text examines more closely what such devices might be and what they might entail, as well as how the collective's artistic projects distinguish themselves within the contemporary art field in Norway.
 
