@@ -26,6 +26,16 @@ Transcription based on the recording of the public conversation. Punctuation and
 
 <span class="speaker">Branko Boero Imwinkelried :</span>
 
+# Alt Går Bra in conversation with Timotheus Vermeulen
+
+**Public conversation between Alt Går Bra and Timotheus Vermeulen, Coast Contemporary, 16 October 2019**
+
+*Note on the transcription*
+
+Transcription based on the recording of the public conversation. Punctuation and some formulations have been adjusted to improve readability; some repetitions and digressions have been condensed.
+
+<span class="speaker">Branko Boero Imwinkelried :</span>
+
 We want to start by thanking Tania and the people at Coast Contemporary who have worked with her for inviting us here today.
 
 This event is unlike many of the other events we have in Norway. For those who don't know Norway, don't think that everything is like Coast Contemporary. This is a fantastic event. Thanks a lot, Tania. Even more so now that the topic is so interesting.
@@ -46,13 +56,9 @@ This brings us back to the mimeograph. Earlier this year, we organised a confere
 
 A little about our discursive events. We have been organising a series of talks at Bergen Kunsthall since 2015, with several guests, including philosophers and artists. One of them was Jacques Rancière. We also make books with our machines.
 
-For the last two years, we have taken part in the 17 May parade, the celebration of Norway's National Day, with our banners.
-
 <span class="speaker">Timotheus Vermeulen :</span>
 
-I can't really see you that well, but I can see you a little. I can't see Branko, which is, of course, a huge loss.
-
-I don't know exactly what I missed in your introduction, but I have a sense of what you might have been talking about, based on what we have discussed before. I thought I would follow up on some of those discussions, to illuminate and perhaps begin to think through some of the implications of your practice.
+I thought I would follow up on some of our previous discussions, to illuminate and perhaps begin to think through some of the implications of your practice.
 
 You are in a lovely place. I'm in an office bar in Oslo, so someone is losing out.
 
@@ -62,15 +68,15 @@ Perhaps, assuming that you have spoken about your practice as a whole, could you
 
 The first thing is perhaps that we work continuously, without stopping, and produce a lot. I think that's what we do. The different things we make are fed by the same theories and ideas.
 
-<span class="speaker">Alt Går Bra :</span>
+<span class="speaker">Agnes Nedregård :</span>
 
 For us, it is important that theory and practice feed into each other. You have a thought that manifests itself in a material piece, but through the process of working on that piece, it informs your thought again.
 
 <span class="speaker">Timotheus Vermeulen :</span>
 
-That is something most artists are familiar with to some extent. It is also something that seems to be made explicit in your work with the mimeograph. In your writing about the mimeograph, there seems to be a post-Heideggerian approach, or something along those lines, in which technics is important.
+That is something most artists are familiar with to some extent. It is also something that seems to be made explicit in your work with the mimeograph. In your writing about the mimeograph, there seems to be a post-Heideggerian approach, or something along those lines, in which technology is important.
 
-I would like to talk about the mimeograph, but first I have three questions about the project in which you are trying to rewrite Plato's *Republic* with the Norwegians. I'll ask them together, so that you can address them in one go.
+I would like to talk about the mimeograph, but first I have three questions about the project in which you are trying to rewrite Plato's *Republic* with the Norwegian people. I'll ask them together, so that you can address them in one go.
 
 The first question is: why return to Plato? Why not turn to another foundational text when it comes to ethics, community or governmentality?
 
@@ -155,8 +161,6 @@ Before the Norwegian flag was allowed to be used, while Norway was still in a un
 It was common for children to make these banners together with their teachers. This symbolised a kind of democracy and participation. Today, some school banners are more like branding for individual schools, almost like corporate logos.
 
 So the materiality of making a banner by hand, in a traditional manner, begins to engage with this whole history.
-
-<span class="speaker">Timotheus Vermeulen :</span>
 
 And, of course, there is also the role of women in making this kind of artwork, and the question of preservation.
 
