@@ -5,7 +5,7 @@ year: 2025
 kind: solo exhibition
 materials: 
 size: 
-description: Focusing on the feral, our Feralocene project researches new modes of attention, emerging amidst planetary crises and the digitalization of life. As anthropologist Anna Tsing puts it, "The term 'feral' forces attention to what was once hidden in the gap between 'wild' and 'domestic'. Without the concept of the feral, it is too easy to fall into a dichotomy that only includes the wild and the domestic."
+description: Focusing on the feral, we explore new modes of attention, emerging amidst planetary crises and the digitalization of life. As anthropologist Anna Tsing puts it, "The term 'feral' forces attention to what was once hidden in the gap between 'wild' and 'domestic'."
 images:
   - /images/feralocene-01.jpg
   - src: /images/feralocene-02.jpg
@@ -19,7 +19,7 @@ Our interest in this material departs from our own experiences with the feral in
 
 Our theoretical framework for this project brings together recent works by Anna Tsing (*Field Guide to the Patchy Anthropocene*) and art historian Claire Bishop (*Disordered Attention: How We Look at Art and Performance Today*).
 
-*Feralocene* aims to deepen our understanding of fragmented forms of attention to both confront environmental issues and make art relevant to the contemporary moment. We seek to engage scholars and the public to generate new insights into contemporary art’s evolving discourse, with the ambition of contributing to the ongoing decolonization of both art and attention.
+*Feralocene* aims for a shift in perspective – that of the feral – on the infrastructures of art, and on human-made infrastructures in general. In reflecting on more-than-human agency and the multispecialty of infrastructure, *Feralocene* seeks to contribute to the ongoing decolonization of both art and attention.
 
 ### INSTANTIATIONS (Selected)
 
