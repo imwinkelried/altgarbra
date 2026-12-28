@@ -15,7 +15,6 @@ images:
 
 <div class="lang-content" lang="en">
 
-
 # Alt Går Bra in conversation with Timotheus Vermeulen
 
 **Public conversation between Alt Går Bra and Timotheus Vermeulen, Coast Contemporary, 16 October 2019**
@@ -24,57 +23,45 @@ images:
 
 Transcription based on the recording of the public conversation. Punctuation and some formulations have been adjusted to improve readability; some repetitions and digressions have been condensed.
 
-<span class="speaker">Branko Boero Imwinkelried :</span>
+<span class="speaker">Coast Contemporary :</span>
 
-# Alt Går Bra in conversation with Timotheus Vermeulen
+Alt Går Bra will talk for about ten minutes about their amazing projects. Timotheus is sick, so he will be joining us from Oslo. He is very sorry he couldn't be here. All the best. Thank you.
 
-**Public conversation between Alt Går Bra and Timotheus Vermeulen, Coast Contemporary, 16 October 2019**
+<span class="speaker">Alt Går Bra :</span>
 
-*Note on the transcription*
+We are Alt Går Bra, an art group based in Bergen and Paris. We will briefly introduce our work with some slides.
 
-Transcription based on the recording of the public conversation. Punctuation and some formulations have been adjusted to improve readability; some repetitions and digressions have been condensed.
+What you see here is an installation. It includes a working mimeograph, a printing machine that we use to make our books and other printed matter. This is an installation we made for the Victoria and Albert Museum this year. It is 32.5 metres long.
 
-<span class="speaker">Branko Boero Imwinkelried :</span>
-
-We want to start by thanking Tania and the people at Coast Contemporary who have worked with her for inviting us here today.
-
-This event is unlike many of the other events we have in Norway. For those who don't know Norway, don't think that everything is like Coast Contemporary. This is a fantastic event. Thanks a lot, Tania. Even more so now that the topic is so interesting.
-
-<span class="speaker">Agnes Nedregård :</span>
-
-We are Alt Går Bra, an art group based in Bergen and Paris. We will take the first ten minutes to briefly introduce our work.
-
-What you see here is an installation. It includes a working mimeograph, a printing machine that we use to make our books and other printed matter. This is an installation we made at the Victoria and Albert Museum this year. It is 32.5 metres long.
-
-The next slide shows a different project, *Den norske idealstaten*. We worked on this project for the last two years. We travelled across Norway and talked to people about their dreams and visions for the future of society. We then created artworks based on the responses we received.
+The next slide shows a different project, *Den norske idealstaten*. We have been working on this project for the last two years. We travelled across Norway and talked to people about their dreams and visions for the future of society. We then created artworks based on the responses we received.
 
 We had to ask ourselves what kind of format would be appropriate for making artworks based on people's responses to such a question. We decided to work with coats of arms and banners, or *faner*, as we say in Norwegian.
 
-There is no nobility in Norway, so coats of arms are generally associated with the state, counties and municipalities. They are symbols of communal identity, you might say. These works are based on the conversations we had with people. They are painted in acrylic on aluminium.
+Unlike many other countries in Europe, there is no nobility in Norway, so coats of arms are generally associated with the state, counties and municipalities. They are symbols of communal identity, you might say. These works are based on the conversations we had with people. They are painted in acrylic on aluminium.
 
-This brings us back to the mimeograph. Earlier this year, we organised a conference about the machine at the University of Westminster. It was the first conference organised about this forgotten machine and its role in democratising printing.
+This brings us back to the mimeograph in a way. Earlier this year, we organised a conference about the machine at the University of Westminster. It was the first conference organised about this forgotten machine and its role in democratising printing.
 
-A little about our discursive events. We have been organising a series of talks at Bergen Kunsthall since 2015, with several guests, including philosophers and artists. One of them was Jacques Rancière. We also make books with our machines.
+A little about our discursive events. We have been organising a series of talks, Tout Va Bien, at Bergen Kunsthall since 2015, with several guests, including philosophers and artists. One of them was Jacques Rancière. We published a book about the series, made with our mimeograph machines.
 
 <span class="speaker">Timotheus Vermeulen :</span>
 
 I thought I would follow up on some of our previous discussions, to illuminate and perhaps begin to think through some of the implications of your practice.
 
-You are in a lovely place. I'm in an office bar in Oslo, so someone is losing out.
+You are in a lovely place. I'm in Oslo, so someone is losing out.
 
-Perhaps, assuming that you have spoken about your practice as a whole, could you talk about the relationships between its different aspects? Your work is quite varied. You do installations, talks and lectures, discussions, and you make fields, flags and banners. How do these different activities relate to one another? Is there a common approach or signature that we should recognise?
+Sorry not to be there. It seems that I missed part of your, no doubt, wonderful introduction. I have a hunch, though, of what you might have been talking about based on what we have  discussed before. Your work is quite multiplicitous. You do installations, talks and lectures, discussions, and you make fields, flags and banners. How do these different activities relate to one another? Is there a common approach or signature that we should recognise?
 
-<span class="speaker">Branko Boero Imwinkelried :</span>
+<span class="speaker">Alt Går Bra :</span>
 
-The first thing is perhaps that we work continuously, without stopping, and produce a lot. I think that's what we do. The different things we make are fed by the same theories and ideas.
+The first thing is perhaps that we work recklessly, without stopping, and produce a lot. I think that's what we do. The different things we make are fed by the same theories and ideas.
 
-<span class="speaker">Agnes Nedregård :</span>
+<span class="speaker">Alt Går Bra :</span>
 
-For us, it is important that theory and practice feed into each other. You have a thought that manifests itself in a material piece, but through the process of working on that piece, it informs your thought again.
+For us, it is important that theory and practice feed into each other. You have a thought that manifests itself in a material piece, but through the process of working on that piece, it informs your thought again. That is something most artists are familiar with to some extent.
 
 <span class="speaker">Timotheus Vermeulen :</span>
 
-That is something most artists are familiar with to some extent. It is also something that seems to be made explicit in your work with the mimeograph. In your writing about the mimeograph, there seems to be a post-Heideggerian approach, or something along those lines, in which technology is important.
+This seems to be made explicit in your work with the mimeograph. In your writing about the mimeograph, there seems to be a post-Heideggerian approach, or something along those lines, in which the concept of *techne* is important.
 
 I would like to talk about the mimeograph, but first I have three questions about the project in which you are trying to rewrite Plato's *Republic* with the Norwegian people. I'll ask them together, so that you can address them in one go.
 
@@ -92,19 +79,7 @@ I think the questions are interconnected, but we will try to answer them relativ
 
 First, Plato. Plato's *Republic* is the first book in the Western tradition to discuss what constitutes a good society. It is also, after the Bible and the Koran, the most widely read book in the world, if I'm not mistaken.
 
-It opens up many questions, and there are many things one can agree or disagree with. That is one reason we chose it. And I should say that *Idealstaten* is the Norwegian translation of Plato's concept of the ideal state. It is a familiar word and term in Norway.
-
-<span class="speaker">Timotheus Vermeulen :</span>
-
-I think you are familiar with the work of Eric Voegelin?
-
-<span class="speaker">Alt Går Bra :</span>
-
-Yes, quite well.
-
-<span class="speaker">Timotheus Vermeulen :</span>
-
-There are more things to be said about this, I think, because what happens is a movement out to the—
+The *Republic* opens up many questions, and there are many things one can agree or disagree with. That is one reason we chose it. And I should say that *Idealstaten* is the Norwegian translation of Plato's concept of the ideal state. It is a familiar word and term in Norway.
 
 <span class="speaker">Alt Går Bra :</span>
 
@@ -114,15 +89,9 @@ What is interesting is that in Norway there is not a very strong relationship to
 
 The *Republic* is written as a dialogue and is very easy to read. It can function as an introduction to philosophy and, in this way, as an opening of dialogue.
 
-<span class="speaker">Agnes Nedregård :</span>
-
 As for why Norway: I am Norwegian, and I think Norway is often put on a pedestal. There is a discourse about Norway as a country of dreams, or something like that. This makes it interesting, because it opens up many questions about the ideal state.
 
 Norway is also a small country, so it is easier to reach larger parts of the population if you want to enter into a dialogue.
-
-<span class="speaker">Alt Går Bra :</span>
-
-I remember that, in your written question, you suggested that the project might contribute to strengthening that stereotype. I would say that it does the opposite.
 
 <span class="speaker">Timotheus Vermeulen :</span>
 
@@ -138,13 +107,13 @@ Yes, that's important. Say something about that.
 
 <span class="speaker">Alt Går Bra :</span>
 
-As I mentioned in the presentation, in Norway coats of arms are associated with civic institutions, because there is no nobility. Banners are also associated with civic life, and particularly with schools. To a great extent, these are school banners, although they are also used by unions and in other contexts. They have a wider range of uses in the community.
+As we mentioned in the presentation, in Norway coats of arms are associated with civic institutions, because there is no nobility. Banners are also associated with civic life, and particularly with schools. To a great extent, these are school banners, although they are also used by unions and in other contexts. They have a wider range of uses in the community.
 
 There is an expression in Norwegian, *å gå bak en fane* — to walk behind a banner. It means that you stand behind something, that you support it.
 
-One of the questions we ask in the project is whether it is still possible to imagine a symbol that we can gather around today. Are we so dispersed into our different groups of interests that it has become difficult? Or can we actually agree on some things? Can we create symbols that many of us feel able to stand behind?
+So, the project asks questions about communal symbols. Can we gather around symbols today? Can we create symbols that many of us feel able to stand behind? Are communal symbols obsolete?
 
-There is also a political movement in Norway that has brought coats of arms onto the agenda. Many civic coats of arms are being changed at the moment, and many people are concerned about this. They feel that they are losing a symbol of their local identity, or that it is being replaced.
+There is a political movement in Norway that has brought coats of arms onto the agenda. Many civic coats of arms are being redesigned at the moment, and many people are worried about this. They feel that they are losing a symbol of their local identity, or that their symbols of identity are being replaced.
 
 <span class="speaker">Timotheus Vermeulen :</span>
 
@@ -158,11 +127,11 @@ I think the Norwegian context does play a role. During this project, we also wor
 
 Before the Norwegian flag was allowed to be used, while Norway was still in a union with Sweden, school banners used the Norwegian flag as a form of political protest in children's marches. They also reflected the nation-building project.
 
-It was common for children to make these banners together with their teachers. This symbolised a kind of democracy and participation. Today, some school banners are more like branding for individual schools, almost like corporate logos.
+It was common for children to make these banners together with their teachers. This symbolised democracy and participation. Today, some school banners are made by third-party professionals, and are more like branding for individual schools, almost like corporate logos.
 
 So the materiality of making a banner by hand, in a traditional manner, begins to engage with this whole history.
 
-And, of course, there is also the role of women in making this kind of artwork, and the question of preservation.
+And, of course, there is also the role of women in making this kind of artwork through Norwegian history, and the question of preservation.
 
 <span class="speaker">Timotheus Vermeulen :</span>
 
@@ -172,7 +141,7 @@ I was wondering about the mimeograph in relation to locality and the precision w
 
 <span class="speaker">Alt Går Bra :</span>
 
-It is interesting because the mimeograph is a global machine.
+It is interesting because the mimeograph is a global machine. The brand Gestetner that we use, which was the most popular, was the equivalent of today’s Apple computers. They had offices all over the world and were very aggressive or innovative, whichever you want, in their advertisement and machine designs.
 
 <span class="speaker">Timotheus Vermeulen :</span>
 
@@ -182,9 +151,9 @@ You have a project that seems very Norwegian, and then you open it up to the mim
 
 <span class="speaker">Alt Går Bra :</span>
 
-There is one thing that is local about it. Think about how information was disseminated before the internet. That kind of dissemination happened much more from hand to hand.
+There is one thing that is local about it. Think about how information was disseminated before the internet. That kind of dissemination happened much more from hand to hand or in person.
 
-The production process is also not a collaboration with somebody on the other side of the world. You need to be in the same room together to work with this machine. There is a certain sense of locality in that regard, a kind of presence in the process.
+The production process in mimeograph printing or publishing was not a collaboration with somebody on the other side of the world. You need to be in the same room together to work with this machine. There is a certain sense of locality in that regard, a kind of presence in the process.
 
 <span class="speaker">Timotheus Vermeulen :</span>
 
@@ -196,13 +165,11 @@ I'm not sure if it is about that, but perhaps it is about encounters between peo
 
 <span class="speaker">Timotheus Vermeulen :</span>
 
-To speak about those encounters, this is my last question. It concerns your lecture series.
+Speaking about encounters, this is my last question. It concerns your lecture series, the Tout Va Bien series of talks at Bergen Kunsthall.
 
-There is so much interesting material in your practice that we could discuss, but I thought it might be useful to return to Plato's *Republic* and to talk about the lecture series. You have created a very strong series, with some wonderful people coming to speak.
+There is so much interesting material in your practice that we could discuss, but I thought it might be useful to return to Plato's *Republic* and to talk about the lecture series. You have created a very strong series, with some wonderful people coming to speak. 
 
 If you organise a lecture series and invite continental philosophers, critical theorists and others, what is your aim? How does this connect to the other two projects? Who are you trying to reach, and what are you trying to offer that institutions such as the university, or governmental organisations, do not provide? What kind of space are you creating?
-
-As far as I understand, in the particular case of Bergen — and I hope I'm not misrepresenting anyone — people at the university tell us...
 
 <span class="speaker">[Recording / transcript] :</span>
 
@@ -212,11 +179,11 @@ The transcript contains no intelligible continuation of the discussion at this p
 
 Are we continuing?
 
-<span class="speaker">[Unidentified speaker] :</span>
+<span class="speaker">Alt Går Bra :</span>
 
-I'm looking at the boss.
+It looks like we are running out of time.
 
-<span class="speaker">[Unidentified speaker] :</span>
+<span class="speaker">Timotheus Vermeulen :</span>
 
 So this is it?
 
@@ -226,13 +193,12 @@ I think so, yes.
 
 <span class="speaker">[Unidentified speaker] :</span>
 
-Questions? The boss says we can ask if anybody has any questions. Any questions? Anybody?
+Questions? Any questions? Anybody?
 
-<span class="speaker">Alt Går Bra :</span>
+<span class="speaker">[Unidentified speaker] :</span>
 
-Thank you, Tim. Thank you so much.
-
-Thank you very much. All the best.
+Thank you, Tim. All the best.
 
 
 </div>
+
