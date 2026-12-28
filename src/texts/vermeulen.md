@@ -232,7 +232,7 @@ Questions? The boss says we can ask if anybody has any questions. Any questions?
 
 Thank you, Tim. Thank you so much.
 
-Thank you very much. All the best.
+Thank you very much. All the.
 
 
 </div>
