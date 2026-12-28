@@ -5,7 +5,7 @@ year: 2025-
 kind: project
 materials: 
 size: 
-description: We develop much of our work around our fictional and non-fictional writing. We publish our own texts and books through our mimeograph-based Alt Går Bra Press and other outlets.
+description: We develop much of our work around our ongoing writing practice. We publish our own texts and books through our mimeograph-based Alt Går Bra Press and other outlets.
 images:
   - /images/writing-publishing-01.jpg
 
@@ -17,13 +17,13 @@ images:
 # Scroll to the very bottom of your Markdown file, and define the footnote using [^1].
 ---
 
-We also write for journals, newspapers, and other outlets. Since 2021, we have been regular contributors to the Norwegian quarterly journal for the visual arts, *Billedkunst*, where we have our own column "Art & Society."
+We also write for journals, newspapers, and other outlets. From 2021 through 2025, we have been regular contributors to the Norwegian quarterly journal for the visual arts, *Billedkunst*, in our column "Art & Society."
 
 We have been exhibitors and speakers at book fairs, including Miss Read in Berlin, Ent'revues Salon de la Revue in Paris, and Frankfurter Buchmesse.
 
 ### ARTICLES (SELECTED):
 
-###### You can read most of the articles we write for *Billedkunst* on our [Academia page](https://independent.academia.edu/AltG%C3%A5rBra)
+###### See also our [Academia page](https://independent.academia.edu/AltG%C3%A5rBra)
 - Alt Går Bra. “Å kjøpe kunst som man kjøper spagetti.” *Billedkunst*, no. 1 (2024): 63-72.
 - Alt Går Bra. “Verdens mest berømte maleri.” *Billedkunst*, no. 4 (2023): 73-84.
 - Alt Går Bra. “Rykter, bobler og pressemeldinger: et formeksperiment.” *Billedkunst*, no. 3 (2023): 174-179.
@@ -54,9 +54,9 @@ Alt Går Bra. "Den norske idealstaten - et spørsmål om fremtidsvisjoner."*Ny t
 
 ### BOOKS AND PUBLICATIONS:
 
-Alt Går Bra will publish the first book dedicated to the Strandamalere, *Strandamalerne, Norges mest populære malerier*, with the publishing house Museumsforlaget in December 2024. A 300 page volume edited by Alt Går Bra, the book sheds light on the Strandamalere phenomenon and Alt Går Bra's journey of discovery. The publication features newly produced research by scholars, curators, and writers, together with photographs and material from Alt Går Bra's Strandamalere Archive. Book contributors include University of Bergen Tonje Haugland Sørensen and Hans Marius Hansteen, Sorbonne University Frédérique Toudoire-Surlapierre and Alessandra Ballotti, curators Geir Haraldseth (Nasjonalmuseet the National Museum of Norway) and Frode Sandvik (KODE Bergen Art Museum), art critic Susanne Christensen (Kunstkritikk), fiction writer Sandra Lillebø, Rutgers University Emeritus Professor Charles Russell (re-print of his article "Finding a Place for the Self-Taught in the Art World(s)"), and an introduction and article by Alt Går Bra.
+Alt Går Bra published the first book dedicated to the Strandamalere, *Strandamalerne, Norges mest populære malerier*, with the publishing house Museumsforlaget in December 2024. A 300 page volume edited by Alt Går Bra, the book sheds light on the Strandamalere phenomenon and Alt Går Bra's journey of discovery. The publication features newly produced research by scholars, curators, and writers, together with photographs and material from Alt Går Bra's Strandamalere Archive. Book contributors include University of Bergen Tonje Haugland Sørensen and Hans Marius Hansteen, Sorbonne University Frédérique Toudoire-Surlapierre and Alessandra Ballotti, curators Geir Haraldseth (Nasjonalmuseet the National Museum of Norway) and Frode Sandvik (KODE Bergen Art Museum), art critic Susanne Christensen (Kunstkritikk), fiction writer Sandra Lillebø, Rutgers University Emeritus Professor Charles Russell (re-print of his article "Finding a Place for the Self-Taught in the Art World(s)"), and an introduction and article by Alt Går Bra.
 
-Please visit Museumsforlaget website for a [book preview and pre-orders](https://museumsforlaget.no/produkt/strandamalerne/).
+The book can be found at bookshops in Norway or ordered online from [Museumsforlaget](https://museumsforlaget.no/produkt/strandamalerne/).
 
 ###### All the publications below were conceived, designed, handbound, printed on two-drum Gestetner mimeograph machines, and published by Alt Går Bra Publishing.
 
