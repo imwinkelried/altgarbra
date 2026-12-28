@@ -11,4 +11,4 @@ For enquiries, please write to: altgarbra@gmail.com
 
 **BERGEN**
 
-180 Strandgaten, 5400 Bergen, Norway
+Strandgaten 230, 5004 Bergen, Norway

@@ -23,7 +23,7 @@ We have been exhibitors and speakers at book fairs, including Miss Read in Berli
 
 ### ARTICLES (SELECTED):
 
-###### See also our [Academia page](https://independent.academia.edu/AltG%C3%A5rBra)
+See also our [Academia page](https://independent.academia.edu/AltG%C3%A5rBra)
 - Alt Går Bra. “Å kjøpe kunst som man kjøper spagetti.” *Billedkunst*, no. 1 (2024): 63-72.
 - Alt Går Bra. “Verdens mest berømte maleri.” *Billedkunst*, no. 4 (2023): 73-84.
 - Alt Går Bra. “Rykter, bobler og pressemeldinger: et formeksperiment.” *Billedkunst*, no. 3 (2023): 174-179.
