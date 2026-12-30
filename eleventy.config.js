@@ -7,6 +7,7 @@ export default function (eleventyConfig) {
   // Copy these folders into _site/ exactly as they are.
   eleventyConfig.addPassthroughCopy("src/css");
   eleventyConfig.addPassthroughCopy("src/llms.txt");
+  eleventyConfig.addPassthroughCopy("src/robots.txt");
 
   // Trigger rebuilds when these change.
   eleventyConfig.addWatchTarget("src/css/");
