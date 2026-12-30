@@ -13,8 +13,6 @@ images:
     credit: "Photo: Viti / Kristin Stoylen"
   - src: /images/triumf-02.jpg
     credit: 
-  - src: /images/triumf-06.jpg
-    credit: 
   - src: /images/triumf-08.jpg
     credit: 
 ---
