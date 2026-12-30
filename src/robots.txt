@@ -1,20 +1,30 @@
 User-agent: *
 Allow: /
 
-# AI crawlers — explicitly allowed
+# AI crawlers — explicitly welcome
+
+# Training / index
 User-agent: GPTBot
-Allow: /
-
 User-agent: ClaudeBot
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
 User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Meta-ExternalAgent
+User-agent: Bytespider
 Allow: /
 
-User-agent: Applebot-Extended
+# AI search — these are the ones that cite you
+User-agent: OAI-SearchBot
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Google-Agent
+User-agent: Bingbot
+Allow: /
+
+# User-triggered fetches
+User-agent: ChatGPT-User
+User-agent: Claude-User
+User-agent: Perplexity-User
 Allow: /
 
 Sitemap: https://altgarbra.org/sitemap.xml
