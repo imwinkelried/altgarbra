@@ -49,7 +49,7 @@ I thought I would follow up on some of our previous discussions, to illuminate a
 
 You are in a lovely place. I'm in Oslo, so someone is losing out.
 
-Sorry not to be there. It seems that I missed part of your, no doubt, wonderful introduction. I have a hunch, though, of what you might have been talking about based on what we have  discussed before. Your work is quite multiplicitous. You do installations, talks and lectures, discussions, and you make fields, flags and banners. How do these different activities relate to one another? Is there a common approach or signature that we should recognise?
+Sorry not to be there. It seems that I missed part of your, no doubt, wonderful introduction. I have a hunch, though, of what you might have been talking about based on what we have  discussed before. Your work is quite multiplicitous. You do installations, talks and lectures, discussions, and you make shields, flags and banners. How do these different activities relate to one another? Is there a common approach or signature that we should recognise?
 
 <span class="speaker">Alt Går Bra :</span>
 
@@ -89,7 +89,7 @@ What is interesting is that in Norway there is not a very strong relationship to
 
 The *Republic* is written as a dialogue and is very easy to read. It can function as an introduction to philosophy and, in this way, as an opening of dialogue.
 
-As for why Norway: I am Norwegian, and I think Norway is often put on a pedestal. There is a discourse about Norway as a country of dreams, or something like that. This makes it interesting, because it opens up many questions about the ideal state.
+As for why Norway: I am Norwegian, and I think Norway is often put on a pedestal. There is a discourse about Norway as a dream country, or something like that. This makes it interesting, because it opens up many questions about the ideal state.
 
 Norway is also a small country, so it is easier to reach larger parts of the population if you want to enter into a dialogue.
 
