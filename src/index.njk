@@ -30,7 +30,9 @@ isHome: true
         <div class="card-meta-block">
           {% if kindStr %}<p class="card-year card-kind">{{ kindStr }}</p>{% endif %}
           {% if item.data.year %}<p class="card-year">{{ item.data.year }}</p>{% endif %}
-        </div>
+          {% if item.data.place %}<p class="card-year card-place">{{ item.data.place }}</p>{% endif %}
+
+  </div>
       {% endif %}
 
       <p class="card-description">{{ item.data.description }}</p>

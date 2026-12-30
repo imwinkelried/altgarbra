@@ -1,11 +1,12 @@
 ---
 title: Strandamalerne
 order: 50
-year: 2020-2025
+year: 2019-2025
+place: Various locations
 kind: project
 materials: 
 size: 
-description: Strandamalerne, Self-taught Painters from Norway. Worldwide, Norway is known for its landscapes; less familiar is the Norwegian people’s relationship to nature. Rather than focusing on museal depictions of the landscape, we investigate how those inside the landscape and outside the art world depicted nature as home.
+description: Norway is known for its landscapes; less familiar is the Norwegians' relationship to nature. Rather than focusing on institutional depictions of landscape, we investigate how a group of self-taught painters from rural western Norway represented their surroundings as places of dwelling and belonging. Their paintings offer a view of landscape not simply as scenery, but as home.
 images:
   - /images/stranda-01.jpg
   - src: /images/stranda-02.jpg
@@ -15,15 +16,11 @@ images:
   - /images/stranda-04.jpg
 ---
 
-During the postwar period until the 1970s, a dozen families of farmers in the rural site of Stranda in western Norway produced half a million paintings in two decades (1950s–60s)—an unstudied phenomenon without readily available sources. These self-declared artists gave a visual form to the nature that surrounded them. In their depictions, nature is home, and inhabiting it is an act of balance—mountains, fjords, trees, little cabins, small fishing boats. Their iconic canvases decorated nearly every Norwegian home. We disassemble these paintings, overlooked by art and academic institutions, to investigate how those inside the landscape and outside the art world depicted nature as home.
+In the Postwar, a dozen farming families in Stranda, western Norway, produced approximately half a million paintings over two decades. These self-declared artists gave a visual form to the nature that surrounded them. In their depictions, nature is home and inhabiting it is an act of balance: mountains, fjords, trees, little cabins, small fishing boats. Their iconic canvases decorated nearly every Norwegian home, yet this phenomenon is absent from historical accounts and without archival sources.
 
-Since 2019, we have carried out research on the *Strandamalere* through oral history interviews, exhibitions, discursive events, performances, writing, and an embroidery contest, among others.
+Since 2019, we have been assembling an archive of the Strandamalere through oral history interviews, family collections, photographs and the collection and documentation of paintings. This ongoing research brings together personal memories and material traces to reconstruct a largely undocumented history. The archive is not only a means of preserving this material, but also a way of reconsidering how artistic practices enter history and acquire recognition. The paintings further raise questions about the boundaries between art and decoration, original and copy, individual authorship and serial production. In 2024, we brought this research together in *Strandamalerne, Norges mest populære malerier* (Strandamalerne, Norway's Most Popular Paintings), the first book devoted to the phenomenon, with contributions from scholars, curators and writers alongside material from our archive, [Museumsforlaget](https://museumsforlaget.no/produkt/strandamalerne/), 2024. 
 
-### Strandamalerne Book
-
-Alt Går Bra published the first book dedicated to the *Strandamalere*, *Strandamalerne, Norges mest populære malerier*, with the publishing house [Museumsforlaget](https://museumsforlaget.no/produkt/strandamalerne/) in December 2024. A 300-page volume edited by Alt Går Bra, the book sheds light on the *Strandamalere* phenomenon and Alt Går Bra's journey of discovery. The publication features newly produced research by scholars, curators, and writers, together with photographs and material from Alt Går Bra's *Strandamalere* Archive. Book contributors include University of Bergen's Tonje Haugland Sørensen and Hans Marius Hansteen, Sorbonne University's Frédérique Toudoire-Surlapierre and Alessandra Ballotti, curators Geir Haraldseth (Nasjonalmuseet, the National Museum of Norway) and Frode Sandvik (KODE Bergen Art Museum), art critic Susanne Christensen (Kunstkritikk), fiction writer Sandra Lillebø, Rutgers University Emeritus Professor Charles Russell (reprint of his article "Finding a Place for the Self-Taught in the Art World(s)"), and an introduction and article by Alt Går Bra.
-
-### INSTANTIATIONS (Selected)
+### Instantiations (Selected)
 
 - Book launch, *Strandamalerne, Norges mest populære malerier*, Kunstnernes Hus, Oslo, December 14, 2024
 - Book launch, *Strandamalerne, Norges mest populære malerier*, KODE Museum, Bergen, December 11, 2024
@@ -42,7 +39,7 @@ Alt Går Bra published the first book dedicated to the *Strandamalere*, *Stranda
 - Exhibition and events, *Kunst i de tusen hjem: Strandamalerne*, Alt Går Bra Lokale, Bergen, June–August 2023
 - Exhibition and events, *Kunst i de tusen hjem*, Alt Går Bra Lokale, Bergen, June–August 2020
 
-### RADIO AND TELEVISION COVERAGE (Selected)
+### Radio and Television (Selected)
 
 Alt Går Bra's *Strandamalere* Project was featured on the legendary national television program *Norge Rundt* in 2023 and 2024, as well as on regional radio and television news on the national network NRK. The online television art channel KUNZT dedicated an episode to Alt Går Bra's exhibition at SFKM.
 
@@ -55,7 +52,8 @@ Alt Går Bra's *Strandamalere* Project was featured on the legendary national te
 ### SUPPORT
 
 Project supported by:
-- Norwegian Arts Council Kulturråd Heritage, Visual Arts, and Visual Arts Publications Programs
+- Norwegian Arts Council Kulturråd Visual Arts Program
+- Norwegian Arts Council Kulturråd Heritage Program
 - Vestland County, KUP 3-year support
 - KORO Public Art Norway (LOK)
 - Bergen City Council

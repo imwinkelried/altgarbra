@@ -2,10 +2,11 @@
 title: Feralocene
 order: 30
 year: 2025
+place: Nordnorsk Kunstnersenter, Svolvær / Art Film School, Kabelvåg
 kind: solo exhibition
 materials: 
 size: 
-description: Focusing on the feral, we explore new modes of attention, emerging amidst planetary crises and the digitalization of life. As anthropologist Anna Tsing puts it, "The term 'feral' forces attention to what was once hidden in the gap between 'wild' and 'domestic'."
+description: Feralocene explores ferality as a way of reconsidering the boundaries between the wild and the domestic. Through encounters with animals commonly perceived as pests, the project investigates how human infrastructures and systems of classification shape our attention to other forms of life.
 images:
   - /images/feralocene-01.jpg
   - src: /images/feralocene-02.jpg
@@ -15,19 +16,19 @@ images:
   - /images/feralocene-04.jpg
 ---
 
-Our interest in this material departs from our own experiences with the feral in our daily interactions with feral pigeons in urban contexts and with "wild" boars in the forest. Perceived as plagues in most environments, both species have been increasingly demonized, namely due to their interactions with humans and their infrastructures.
+Our solo exhibition Feralocene at Nordnorsk Kunstnersenter departs from our everyday encounters with feral pigeons in urban environments and wild boars in the forest. Both are frequently regarded as nuisances and increasingly demonised, particularly in relation to their interactions with human settlements, activities and infrastructures. Their presence unsettles binary distinctions between nature and culture, wilderness and habitation.
 
-Our theoretical framework for this project brings together recent works by Anna Tsing (*Field Guide to the Patchy Anthropocene*) and art historian Claire Bishop (*Disordered Attention: How We Look at Art and Performance Today*).
+Drawing on anthropologist Anna Tsing's writings on feral ecologies and art historian Claire Bishop's work on attention and spectatorship, we consider ferality as a way of looking at the world beyond established categories and hierarchies. What do these animals make visible about the ways human activity reshapes the spaces we share with other species?
 
-*Feralocene* aims for a shift in perspective – that of the feral – on the infrastructures of art, and on human-made infrastructures in general. In reflecting on more-than-human agency and the multispecialty of infrastructure, *Feralocene* seeks to contribute to the ongoing decolonization of both art and attention.
+Through this perspective, Feralocene approaches attention as an ecological and political question, exploring how art might make room for overlooked relations between human and non-human life.
 
-### INSTANTIATIONS (Selected)
+### Instantiations (Selected)
 
 - Solo exhibition, Feralocene, Nordnorsk Kunstnersenter, Svolvær, Norway, April 5–May 25, 2025
 - Conversation, Feral Attention, a conversation between Anna Tsing and Claire Bishop convened by Alt Går Bra, online, Art Film School, Kabelvåg, Norway, April 3, 2025
 - Conversation with Professor Hanne Hammer Stien (UiT The Arctic University of Norway), Nordnorsk Kunstnersenter, Svolvær, Norway, April 5, 2025
 
-### SUPPORT
+### Support
 
 Project supported by:
-- Billedkunstnernes Vederlagsfond
+- Norwegian Visual Artists Fund Billedkunstnernes Vederlagsfond

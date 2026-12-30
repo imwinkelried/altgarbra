@@ -2,27 +2,20 @@
 title: Triumf
 order: 60
 year: 2025-2026
+place: Jugendstilsenteret and KUBE Art Museum / Ålesund Football Club, Ålesund, Norway
 kind: project
 materials: 
 size: 
-description: Public art project with Jugendstilsenteret and KUBE Contemporary Art Museum, in collaboration with Ålesund Football Club (AaFK), featuring relational processes, exhibitions, performances, and workshops.
+description: Public art project exploring the boundaries between football and fine art, and the cultural hierarchies that separate them. Developed in response to a local debate in Ålesund that opposed football to “fine culture”, the project brought together a football club and two art institutions in an exchange between different spaces, publics and forms of collective expression.
 images:
   - /images/triumf-01.jpg
-
-# NOTES FOR EDITING:
-# Images: To add a credit, use 'src:' and 'credit:' on separate lines. Leave blank if no credit is needed.
-# Footnotes: 
-#   1. Paste [^1] in the text. Example: en contienne plusieurs.[^1]
-#   2. Scroll to the very bottom of this file and define the footnote: [^1]: This is the footnote text.
 ---
 
-**Phase 1: Stadium**
+*Triumf* resonates with Jacques Rancière's thinking on the politics of aesthetics, particularly his concept of the distribution of the sensible: the ways in which social orders determine what can be seen, heard and recognised, and which practices are granted cultural value. The opposition between football and fine art reflects such a distribution, assigning different forms of legitimacy to popular and institutional culture. Rancière's notion of dissensus is also relevant to our approach: rather than seeking to reconcile two supposedly separate worlds, we were interested in disrupting the boundaries that make this separation appear natural.
 
-The football stadium is transformed into a museum with an exhibition of oil paintings through the stadium's concourses and walkways, alongside performances and workshops. Exhibition on view during matches and guided tours.
+The project unfolded in two movements. First, we brought the museum into the football stadium, transforming its concourses and walkways into exhibition spaces for paintings, alongside performances, workshops and guided tours. The stadium became a place where art could be encountered within the rhythms and rituals of football. In the second movement, football culture entered the museum through an exhibition combining paintings, textiles, video, sound and participatory installations, together with performances and workshops. This reciprocal displacement allowed each institution to encounter the practices, audiences and conventions of the other.
 
-**Phase 2: Museum**
-
-The world of football moves into the museum with a solo exhibition featuring artworks including paintings, textile, video, sound, and public-participatory installations, alongside performances and workshops.
+We were interested in how people might appropriate art and recognise it as something that belongs to them, while also considering football's own aesthetic languages, from supporter choreography and banners to collective rituals and forms of visual expression. Rather than treating these as practices to be elevated by art, *Triumf* approached the encounter as an exchange in which different forms of knowledge and aesthetic experience could transform one another.
 
 
 ### INSTANTIATIONS

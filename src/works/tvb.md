@@ -2,23 +2,20 @@
 title: Tout Va Bien Series
 order: 70
 year: 2015-2019
+place: Bergen Kunsthall / Others
 kind: project
 materials: 
 size: 
-description: Since the inception of our collective in 2015, we have been convening the series of talks Tout Va Bien with international guests in Bergen to discuss art and politics.
+description: Series of talks and study groups convened by Alt Går Bra in 2015, bringing international artists, philosophers and thinkers to Bergen to discuss the relationships between art and politics.
 images:
   - /images/tvb-01.jpg
-
-# NOTES FOR EDITING:
-# Images: To add a credit, use 'src:' and 'credit:' on separate lines. Leave blank if no credit is needed.
-# Footnotes: 
-#   1. Paste [^1] in the text. Example: en contienne plusieurs.[^1]
-#   2. Scroll to the very bottom of this file and define the footnote: [^1]: This is the footnote text.
 ---
 
-From 2015 until 2018, we held the events at Bergen Kunsthall. We have also regularly organized study groups in connection with the series.
+From 2015 to 2018, we convened the Tout Va Bien series at Bergen Kunsthall, inviting guests from different fields to share their work and ideas through public conversations. The programme brought artistic practices into dialogue with philosophical and political thought, creating a space for exchange across disciplines and perspectives. Alongside the public events, we regularly organised study groups, extending these encounters into collective readings and discussions. 
 
-In 2018, we published the book *Tout Va Bien* with articles by our guests to mark the third anniversary of the series.
+We also took Tout Va Bien beyond Bergen Kunsthall, convening public lectures at other venues in Bergen, including the University of Bergen (UiB). After 2018, the series continued more intermittently at different venues, including UiB and the Bergen Cinematheque, as well as online during the Covid-19 pandemic.
+
+In 2018, marking the third anniversary of the series, we published *Tout Va Bien*, a book bringing together texts by invited guests. The publication extended the conversations beyond the events themselves, creating a printed record of some of the ideas and positions that had shaped the series.
 
 ### Events (Selected)
 
@@ -37,3 +34,4 @@ Project supported by:
 - Norwegian Arts Council Kulturråd (Visual Arts Program)
 - Fritt Ord Foundation
 - Bergen City Council
+- Pro Helvetia

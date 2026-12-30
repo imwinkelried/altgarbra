@@ -78,7 +78,8 @@ body.no-scroll { overflow: hidden; }
 
 /* Make the metadata at the top look tight and editorial */
 .work-text .project-year,
-.work-text .project-kinds {
+.work-text .project-kinds 
+.work-text .project-place {
   font-size: 0.95rem;
   font-weight: 600;
   color: #555;

@@ -1,27 +1,23 @@
 ---
 title: Writing & Publishing
 order: 60
-year: 2025-
+year: 2015-
+place: Various locations
 kind: project
 materials: 
 size: 
-description: We develop much of our work around our ongoing writing practice. We publish our own texts and books through our mimeograph-based Alt Går Bra Press and other outlets.
+description: Our writing and publishing practice is an integral part of our artistic work. Moving between essays and experimental writing, we use texts to develop ideas, engage with other fields of knowledge and explore different ways of approaching art and society.
 images:
   - /images/writing-publishing-01.jpg
-
-# NOTES
-# Images:
-# To add a credit, use src: and credit: on separate lines. Leave blank if you want no credits
-# Footnotes:
-# paste [^1]. ex: en contienne plusieurs.[^1]
-# Scroll to the very bottom of your Markdown file, and define the footnote using [^1].
 ---
 
-We also write for journals, newspapers, and other outlets. From 2021 through 2025, we have been regular contributors to the Norwegian quarterly journal for the visual arts, *Billedkunst*, in our column "Art & Society."
+Our writing takes different forms, from theoretical essays and journalistic contributions to experimental and fictocritical texts, in which fiction and criticism intersect.  From 2021 through 2025, we had our regular column "Art & Society" in the Norwegian quarterly visual arts journal, *Billedkunst*.
 
-We have been exhibitors and speakers at book fairs, including Miss Read in Berlin, Ent'revues Salon de la Revue in Paris, and Frankfurter Buchmesse.
+Our need to print and circulate our own texts led us to investigate mimeograph printing and establish our mimeograph-based publishing house Alt Går Bra Press in 2016. Publishing is not simply a means of disseminating our work, but an integral part of our artistic practice.
 
-### ARTICLES (SELECTED):
+We have been exhibitors and speakers at book fairs, including Miss Read in Berlin, Ent'revues Salon de la Revue in Paris, and Frankfurt Book Fair.
+
+### Articles (Selected):
 
 See also our [Academia page](https://independent.academia.edu/AltG%C3%A5rBra)
 - Alt Går Bra. “Å kjøpe kunst som man kjøper spagetti.” *Billedkunst*, no. 1 (2024): 63-72.
@@ -52,13 +48,13 @@ Alt Går Bra. "Den norske idealstaten - et spørsmål om fremtidsvisjoner."*Ny t
 - Alt Går Bra. “Hva er kunstens egenverdi?” *Bergens Tidende*, print and online versions, December 6, 2017.
 - Alt Går Bra. “Den norske idealstaten.” *Røyst*, no. 8 (2017): 33-38.
 
-### BOOKS AND PUBLICATIONS:
+### Books and Publications:
 
 Alt Går Bra published the first book dedicated to the Strandamalere, *Strandamalerne, Norges mest populære malerier*, with the publishing house Museumsforlaget in December 2024. A 300 page volume edited by Alt Går Bra, the book sheds light on the Strandamalere phenomenon and Alt Går Bra's journey of discovery. The publication features newly produced research by scholars, curators, and writers, together with photographs and material from Alt Går Bra's Strandamalere Archive. Book contributors include University of Bergen Tonje Haugland Sørensen and Hans Marius Hansteen, Sorbonne University Frédérique Toudoire-Surlapierre and Alessandra Ballotti, curators Geir Haraldseth (Nasjonalmuseet the National Museum of Norway) and Frode Sandvik (KODE Bergen Art Museum), art critic Susanne Christensen (Kunstkritikk), fiction writer Sandra Lillebø, Rutgers University Emeritus Professor Charles Russell (re-print of his article "Finding a Place for the Self-Taught in the Art World(s)"), and an introduction and article by Alt Går Bra.
 
 The book can be found at bookshops in Norway or ordered online from [Museumsforlaget](https://museumsforlaget.no/produkt/strandamalerne/).
 
-###### All the publications below were conceived, designed, handbound, printed on two-drum Gestetner mimeograph machines, and published by Alt Går Bra Publishing.
+ All the publications below were conceived, designed, handbound, printed on two-drum Gestetner mimeograph machines, and published by Alt Går Bra Publishing.
 
 - Alt Går Bra, ed. *T.R.D.I., A Selection of Poems by Ellisif Wessel*. Bergen: Alt Går Bra, 2020.  
 Edition of 100, softcover, stapled, 21 x 29 cm., 30 pages.  

@@ -2,33 +2,28 @@
 title: Den Norske Idealstaten
 order: 10
 year: 2017-2022
+place: Various locations
 kind: project
 materials: 
 size: 
-description: A long-term project exploring collective visions for the future through relational processes and artistic expressions of collective identity.
+description: A long-term project exploring collective visions of the future, drawing on Plato's Republic and contemporary thinking around the commons and the collective production of worlds.
 images:
   - /images/dni-01.jpg
   - src: /images/dni-02.jpg
     credit: "Photo: Kari Nordmann"
   - src: /images/dni-03.jpg
     credit: "Courtesy of the <b>artists</b>"
-
-# NOTES FOR EDITING:
-# Images: To add a credit, use 'src:' and 'credit:' on separate lines. Leave blank if no credit is needed.
-# Footnotes: 
-#   1. Paste [^1] in the text. Example: en contienne plusieurs.[^1]
-#   2. Scroll to the very bottom of this file and define the footnote: [^1]: This is the footnote text.
 ---
 
-Alt Går Bra produced *Den Norske Idealstaten* through 2017–2022 across Norway. 
+From 2017 to 2022, we engaged individuals and communities across Norway in conversations about the society they wished to live in. Taking Plato's Republic as a point of departure, we approached the ideal state not as a fixed political model, but as an open question to be explored collectively.
 
-Thirty-one artworks resulting from this project are in the permanent collection of [Nasjonalmuseet](https://www.nasjonalmuseet.no/en/collection/?query=Alt%2Bg%C3%A5r%2Bbra&tab=object), the National Museum of Norway.
+The project resonates with theories of the commons, particularly the understanding of common life as something produced through shared practices rather than given in advance. It also draws on the idea of world-making: the capacity to imagine and bring into being different ways of living together. In this sense, the project was concerned not only with what people wanted their society to become, but with how collective visions could emerge through encounters, dialogue and negotiation.
 
-In conversation with various communities, *Den Norske Idealstaten* produced collective reflections on our shared future. In collaboration with art centers and institutions, we engaged individuals and organizations at libraries, community centers, *folkets hus*, youth clubs, elderly cafes, unions, bars, factories, schools, gyms, universities, and so forth. Conversations took the shape of tête-à-tête exchanges, individual and group surveys, round table discussions, workshops, assemblies, and theatrical or performative actions.
+Through surveys, conversations, workshops and assemblies, we translated ideas expressed by participants into material artworks. Using the communal visual languages of coats of arms and faner (banners), we explored how individual and collective aspirations might acquire shared symbolic forms. Rather than proposing a single ideal society, the project brought different visions into relation, asking whether common worlds could be imagined without requiring uniformity.
 
-Undoing the traditional principle of commissions, we produced material artwork rendering the ideas of the anonymous individuals and groups who participated in the conversations. We gave them form by deploying the communal formats and symbols of coats of arms and *fane* or banners.
+Thirty-one artworks produced through the project are now part of the permanent collection of [Nasjonalmuseet](https://www.nasjonalmuseet.no/en/collection/?query=Alt%2Bg%C3%A5r%2Bbra&tab=object), the National Museum of Norway.
 
-### INSTANTIATIONS (SELECTED):
+### Instantiations (Selected)
 
 - Group exhibition, *Jeg kaller det kunst*, Nasjonalmuseet (the National Museum of Norway), Oslo, June-September 2022
 
@@ -45,8 +40,6 @@ Undoing the traditional principle of commissions, we produced material artwork r
 - Solo exhibition, *Den Norske Idealstaten*, LevArt, Levanger, June-July, 2018
 
 - Solo exhibition and performance, *Den Norske Idealstaten*, Kunsthall 3.14 co-produced by BIT Teatergarasjen, Bergen, February, 2018
-
-<!-- -->
 
 - Artists talk, Oseana Kunst og Kultursenter, Os, September 2020
 
@@ -77,17 +70,18 @@ Undoing the traditional principle of commissions, we produced material artwork r
 - Paper presentation, Conférence Bien Juger: Du symbole aux actes, Institut des Études Avancées de Paris, Hôtel de Lauzun, Paris, November 2017
 
 
-### SUPPORT
+### Support
 
 Project supported by:
 
 - KORO Public Art Norway (URO)
-- The Norwegian Arts Council (Visual Arts and Performing Arts programs)
-- Billedkunstnernes Vederlagsfond
+- Norwegian Arts Council Kulturråd Visual Arts Program
+- Norwegian Arts Council Kulturråd Visual Arts Performing Arts Program
 - Fritt Ord Foundation
 - Vestland County
 - Bergen City Council Open Doors Program
 - Løten kommune
+- Norwegian Visual Artists Fund Billedkunstnernes Vederlagsfond
 - LevArt/PARK/Levanger City Council
 - BIT Teatergarasjen
 - Pikene på broen

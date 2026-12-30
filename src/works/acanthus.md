@@ -2,10 +2,11 @@
 title: Acanthus
 order: 20
 year: 2020-
+place: Various locations
 kind: project
 materials: 
 size: 
-description: In the Acanthus Project, we trace the diasporic movements of a plant deemed a weed. We explore the acanthus germinating in ornaments and paintings—from Corinthian columns in Ancient Greece to Middle Eastern arabesques and Norwegian rosemaling—unfolding into the hybridity of grotesques, where plants, animals, and humans intertwine and metamorphose into each other.
+description: The Acanthus Project traces the diasporic movements of a plant deemed a weed. We explore the acanthus germinating in ornaments and paintings—from Corinthian columns in Ancient Greece to Middle Eastern arabesques and Norwegian rosemaling—unfolding into the hybridity of grotesques, where plants, animals, and humans intertwine and metamorphose into each other. 
 images:
   - /images/acanthus-02.jpg
   - src: /images/acanthus-03.jpg
@@ -15,7 +16,12 @@ images:
   - /images/acanthus-05.jpg
 ---
 
-### INSTANTIATIONS (Selected)
+The project takes the acanthus as both a living plant and an ornamental motif. Native to the Mediterranean, it became prominent in ancient Greek architecture before travelling across cultures and visual traditions, eventually appearing in Norwegian folk art and rosemaling. We are interested in the parallel between the plant’s proliferation and the circulation of its image. As Gilles Deleuze once asked, what is a weed doing in the Greek temples?
+
+Our research has led us to the grotesque, where plants, animals, humans and objects intertwine and transform into one another. Situated at the margins of ordered compositions, these hybrid forms challenge established hierarchies and categories. Drawing on Jacques Derrida’s notion of the parergon, we consider the margins not simply as peripheral spaces, but as places where other forms and relations emerge. The grotesque also resonates with Donna Haraway’s and Anna Tsing’s thinking about interdependence and coexistence among species.
+
+
+ ### Instantiations (Selected)
 
 - Solo exhibition, Acanthus Entanglements, Kristiansand, Norway, January 25th – March 23rd 2025
 - Residency, MAC VAL - Val-de-Marne Contemporary Art Museum, Vitry-sur-Seine, France, November – December 2024
@@ -29,7 +35,7 @@ images:
 - Exhibition, Acanthus, Alt Går Bra Lokale, Bergen, November–December 2020
 - Video produced by Bergen City Council *Akantus Ekspedisjon*, 1 min., Norwegian, 2020.
 
-### SUPPORT
+### Support
 
 Project supported by:
 - Norwegian Arts Council Kulturråd Heritage Program

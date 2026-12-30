@@ -2,10 +2,11 @@
 title: Mimeograph
 order: 40
 year: 2015-
+place: Various locations
 kind: project
 materials: 
 size: 
-description: Ubiquitous throughout the 20th century, the mimeograph enabled countless poets, writers, and artists to print experimental works and publish radical literature—closely associated with political activism and clandestine publishing. Since 2014, we have been reinventing mimeograph printing and publishing in the 21st century.
+description: Ubiquitous throughout the twentieth century, the mimeograph enabled poets, writers and artists to produce and circulate experimental works, radical literature and political publications outside established publishing structures. Since 2014, we have been investigating and reinventing this printing technology as an artistic and publishing practice for the twenty-first century.
 images:
   - /images/mimeo-01.jpg
   - src: /images/mimeo-02.jpg
@@ -15,11 +16,15 @@ images:
   - /images/mimeo-04.jpg
 ---
 
-We scrutinized mimeograph practices in our *The Mimeograph, A Tool for Radical Art and Political Contestation*, the first book devoted to this revolutionary printing technology. At an international conference we convened at the University of Westminster, we sketched out some of the core theoretical elements of mimeograph printing.
+Our research examines the mimeograph's historical role in experimental literature, independent publishing and political movements, while exploring the relationships between reproduction, authorship, technical knowledge and the circulation of ideas. 
 
-We use the mimeograph to make experimental prints and installations, and also run mimeograph printing operations and our small publishing house, Alt Går Bra Press.
+In 2016, we published *The Mimeograph: A Tool for Radical Art and Political Contestation*, the first book devoted to this printing technology. The book emerged from our research and was further developed through an international conference we convened at the University of Westminster in 2019.
 
-### INSTANTIATIONS (Selected)
+We approach the mimeograph not simply as an obsolete machine but as a technology whose material processes continue to offer possibilities for artistic experimentation and collective publishing. The work of Ulises Carrión, in particular, provides a point of reference for considering the book and the act of publishing as artistic practices in their own right.
+
+We have developed our research through practical experimentation, publications, exhibitions and public discussions. We use mimeograph printing to produce installations and artists' books at our mimograph-based and independent publishing house, Alt Går Bra Press.
+
+### Instantiations (Selected)
 
 - KODE Bergen Art Museum purchases mimeograph installation *Ytringsfrihet*, 2022
 - Solo exhibition, *Alt Går Bra’s Mimeograph*, Library of Nasjonalmuseet, the National Museum of Norway, Oslo, June–September 2022
@@ -35,7 +40,7 @@ We use the mimeograph to make experimental prints and installations, and also ru
 - Talk, Tottenham Hotspur Football Club, Tottenham, July 2018
 - KORO Public Art Norway purchases *Stencil* (engraved stencil), 2017
 
-### SUPPORT
+### Support
 
 Project supported by:
 - Arts Council England
@@ -47,4 +52,4 @@ Project supported by:
 - Bergen City Council Theory and Critique Program
 - Bergen City Council Open Doors Program
 - Bergen City Council International Program
-- Norwegian Visual Artists Fund (BKV)
+- Norwegian Visual Artists Fund Billedkunstnernes Vederlagsfond

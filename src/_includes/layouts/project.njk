@@ -15,6 +15,10 @@ layout: layouts/base.njk
       <p class="project-kinds">{% if k is string %}{{ k }}{% else %}{{ k | join(", ") }}{% endif %}</p>
     {% endif %}
 
+    {% if place %}
+       <p class="project-place">{{ place }}</p>
+    {% endif %}
+
     {% if year %}
       <p class="project-year">{{ year }}</p>
     {% endif %}
