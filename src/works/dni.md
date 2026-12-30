@@ -9,10 +9,19 @@ size:
 description: A long-term project exploring collective visions of the future, drawing on Plato's Republic and contemporary thinking around the commons and the collective production of worlds.
 images:
   - /images/dni-01.jpg
-  - src: /images/dni-02.jpg
-    credit: "Photo: Kari Nordmann"
+  - src: /images/dni-13.jpg
+    credit: 
   - src: /images/dni-03.jpg
-    credit: "Courtesy of the <b>artists</b>"
+    credit: 
+  - src: /images/dni-11.jpg
+    credit: "Photo: Levart"
+  - src: /images/dni-08.jpg
+    credit: 
+  - src: /images/dni-14.jpg
+    credit: 
+  - src: /images/dni-09.jpg
+    credit: 
+  
 ---
 
 From 2017 to 2022, we engaged individuals and communities across Norway in conversations about the society they wished to live in. Taking Plato's Republic as a point of departure, we approached the ideal state not as a fixed political model, but as an open question to be explored collectively.
