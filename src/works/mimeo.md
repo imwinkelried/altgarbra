@@ -18,13 +18,20 @@ images:
   - /images/mimeo-05.jpg
 ---
 
-Our research examines the mimeograph's historical role in experimental literature, independent publishing and political movements, while exploring the relationships between reproduction, authorship, technical knowledge and the circulation of ideas. 
+Our *Mimeograph* project examines an obsolete printing machine through hands-on experiments and theoretical research. We have studied the mimeograph's historical role of this forgotten technology in experimental literature, independent publishing and political movements. This media archaeology project enabled us to question relationships between reproduction, authorship, collective production, and the circulation of ideas.
 
 In 2016, we published *The Mimeograph: A Tool for Radical Art and Political Contestation*, the first book devoted to this printing technology. The book emerged from our research and was further developed through an international conference we convened at the University of Westminster in 2019.
 
+Our solo exhibition *The Mimeograph, Voice to Speech* at KODE Bergen Art Museum in 2021 took over nearly 1,000 square meters of gallery space at the museum’s iconic Lysverket building. We made the artworks in situ through the five-month exhibition period.
+
 We approach the mimeograph not simply as an obsolete machine but as a technology whose material processes continue to offer possibilities for artistic experimentation and collective publishing. The work of Ulises Carrión, in particular, provides a point of reference for considering the book and the act of publishing as artistic practices in their own right.
 
-We have developed our research through practical experimentation, publications, exhibitions and public discussions. We use mimeograph printing to produce installations and artists' books at our mimograph-based and independent publishing house, Alt Går Bra Press.
+We have developed our research through practical experimentation, publications, exhibitions and public discussions. We use mimeograph printing to produce installations and artists' books at our mimograph-based and independent publishing house, Alt Går Bra Press—established in 2016.
+
+The Library of the National Museum of Norway Nasjonalmuseet holds all our books and publications in their collection and it held a solo exhibition of these works for the opening of the new building of the museum in Oslo, June-September 2022.
+
+We have been exhibitors and speakers at book fairs, including Miss Read in Berlin, Ent'revues Salon de la Revue in Paris, and Frankfurt Book Fair.
+
 
 ### Instantiations (Selected)
 
