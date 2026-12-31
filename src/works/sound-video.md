@@ -11,7 +11,9 @@ images:
   - /images/sound-video-02.jpg
   - src: /images/sound-video-01.jpg
     credit:
---- 
+  - src: /images/sound-video-04.jpg
+    credit:
+---
 
 In 2023, we devised a method for producing videos performatively, without post-production or editing. These Object Videos emerge from a combination of mechanical and performative procedures, bringing the process of making into the work itself. We approach the video apparatus as a set of technical and material conditions that can be rearranged and put to artistic use.
 
