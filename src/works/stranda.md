@@ -11,9 +11,17 @@ images:
   - /images/stranda-01.jpg
   - src: /images/stranda-02.jpg
     credit: 
+  - src: /images/stranda-11.jpg
+    credit: 
+  - src: /images/stranda-04.jpg
+    credit: 
   - src: /images/stranda-03.jpg
     credit: 
-  - /images/stranda-04.jpg
+  - src: /images/stranda-14.jpg
+    credit: 
+  - src: /images/stranda-13.jpg
+    credit:
+
 ---
 
 In the Postwar, a dozen farming families in Stranda, western Norway, produced approximately half a million paintings over two decades. These self-declared artists gave a visual form to the nature that surrounded them. In their depictions, nature is home and inhabiting it is an act of balance: mountains, fjords, trees, little cabins, small fishing boats. Their iconic canvases decorated nearly every Norwegian home, yet this phenomenon is absent from historical accounts and without archival sources.

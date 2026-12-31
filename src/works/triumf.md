@@ -8,13 +8,16 @@ materials:
 size: 
 description: Public art project exploring the boundaries between football and fine art, and the cultural hierarchies that separate them. Developed in response to a local debate in Ålesund that opposed football to “fine culture”, the project brought together a football club and two art institutions in an exchange between different spaces, publics and forms of collective expression.
 images:
-  - /images/triumf-01.jpg
+  - /images/triumf-10.jpg
   - src: /images/triumf-03.jpg
     credit: "Photo: Viti / Kristin Stoylen"
-  - src: /images/triumf-02.jpg
+  - src: /images/triumf-09.jpg
     credit: 
   - src: /images/triumf-08.jpg
     credit: 
+  - src: /images/triumf-11.jpg
+    credit: "Photo: Viti / Kristin Stoylen"
+
 ---
 
 *Triumf* resonates with Jacques Rancière's thinking on the politics of aesthetics, particularly his concept of the distribution of the sensible: the ways in which social orders determine what can be seen, heard and recognised, and which practices are granted cultural value. The opposition between football and fine art reflects such a distribution, assigning different forms of legitimacy to popular and institutional culture. Rancière's notion of dissensus is also relevant to our approach: rather than seeking to reconcile two supposedly separate worlds, we were interested in disrupting the boundaries that make this separation appear natural.

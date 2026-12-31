@@ -8,18 +8,18 @@ materials:
 size: 
 description: A long-term project exploring collective visions of the future, drawing on Plato's Republic and contemporary thinking around the commons and the collective production of worlds.
 images:
-  - /images/dni-01.jpg
-  - src: /images/dni-13.jpg
-    credit: 
+  - /images/dni-13.jpg
+  - src: /images/dni-01.jpg
+    credit: "Photo: Photo: Nasjonalmuseet / Ina Wesenberg / Annar Bjørgli"
   - src: /images/dni-03.jpg
+    credit: 
+  - src: /images/dni-05.jpg
     credit: 
   - src: /images/dni-11.jpg
     credit: "Photo: Levart"
-  - src: /images/dni-08.jpg
-    credit: 
   - src: /images/dni-14.jpg
     credit: 
-  - src: /images/dni-09.jpg
+  - src: /images/dni-16.jpg
     credit: 
   
 ---

@@ -8,14 +8,12 @@ materials:
 size: 
 description: The Acanthus Project traces the diasporic movements of a plant deemed a weed. We explore the acanthus germinating in ornaments and paintings—from Corinthian columns in Ancient Greece to Middle Eastern arabesques and Norwegian rosemaling—unfolding into the hybridity of grotesques, where plants, animals, and humans intertwine and metamorphose into each other. 
 images:
-  - /images/acanthus-04.jpg
-  - src: /images/acanthus-07.jpg
+  - /images/acanthus-09.jpg
+  - src: /images/acanthus-04.jpg
     credit:
-  - src: /images/acanthus_06.jpg
-    credit: 
-  - src: /images/acanthus-02.jpg
-    credit: 
   - src: /images/acanthus-05.jpg
+    credit: 
+  - src: /images/acanthus-07.jpg
     credit: 
   - src: /images/acanthus-03.jpg
     credit: 'Acanthus — <a href="https://akantus.no/">akantus.no</a>'

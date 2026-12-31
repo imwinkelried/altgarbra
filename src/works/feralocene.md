@@ -11,9 +11,11 @@ images:
   - /images/feralocene-01.jpg
   - src: /images/feralocene-02.jpg
     credit: 
+  - src: /images/feralocene-05.jpg
+    credit: 
   - src: /images/feralocene-03.jpg
     credit: 
-  - /images/feralocene-04.jpg
+  - /images/feralocene-06.jpg
 ---
 
 Our solo exhibition Feralocene at Nordnorsk Kunstnersenter departs from our everyday encounters with feral pigeons in urban environments and wild boars in the forest. Both are frequently regarded as nuisances and increasingly demonised, particularly in relation to their interactions with human settlements, activities and infrastructures. Their presence unsettles binary distinctions between nature and culture, wilderness and habitation.

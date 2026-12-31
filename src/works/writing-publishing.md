@@ -9,6 +9,7 @@ size:
 description: Our writing and publishing practice is an integral part of our artistic work. Moving between essays and experimental writing, we use texts to develop ideas, engage with other fields of knowledge and explore different ways of approaching art and society.
 images:
   - /images/writing-publishing-01.jpg
+  
 ---
 
 Our writing takes different forms, from theoretical essays and journalistic contributions to experimental and fictocritical texts, in which fiction and criticism intersect.  From 2021 through 2025, we had our regular column "Art & Society" in the Norwegian quarterly visual arts journal, *Billedkunst*.
