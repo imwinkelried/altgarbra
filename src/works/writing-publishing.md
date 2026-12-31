@@ -30,7 +30,9 @@ images:
 
 Our writing takes different forms, from theoretical essays and journalistic contributions to fiction, experimental and fictocritical texts, in which fiction and criticism intersect.  From 2021 through 2025, we had a regular column "Art & Society" in the Norwegian quarterly visual arts journal, *Billedkunst*.
 
-Our need to print and circulate our own texts led us to investigate mimeograph printing. In 2016, we established our mimeograph-based publishing house Alt Går Bra Press in 2016. We have been exhibitors and speakers at book fairs, including Miss Read in Berlin, Ent'revues Salon de la Revue in Paris, and Frankfurt Book Fair. The Library of the National Museum of Norway Nasjonalmuseet holds all our books and publications in their collection and it held a solo exhibition of these works for the opening of the new building of the museum in Oslo, June-September 2022.
+Our need to print and circulate our own texts led us to investigate mimeograph printing. In 2016, we established our mimeograph-based publishing house Alt Går Bra Press in 2016. 
+
+We have been exhibitors and speakers at book fairs, including Miss Read in Berlin, Ent'revues Salon de la Revue in Paris, and Frankfurt Book Fair. The Library of the National Museum of Norway Nasjonalmuseet holds all our books and publications in their collection and it held a solo exhibition of these works for the opening of the new building of the museum in Oslo, June-September 2022.
 
 ### Articles (Selected):
 

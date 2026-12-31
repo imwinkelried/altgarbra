@@ -33,6 +33,7 @@ The Library of the National Museum of Norway Nasjonalmuseet holds all our books 
 We have been exhibitors and speakers at book fairs, including Miss Read in Berlin, Ent'revues Salon de la Revue in Paris, and Frankfurt Book Fair.
 
 
+
 ### Instantiations (Selected)
 
 - KODE Bergen Art Museum purchases mimeograph installation *Ytringsfrihet*, 2022

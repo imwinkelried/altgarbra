@@ -26,6 +26,7 @@ The project unfolded in two movements. First, we brought the museum into the foo
 
 We were interested in how people might appropriate art and recognise it as something that belongs to them, while also considering football's own aesthetic languages, from supporter choreography and banners to collective rituals and forms of visual expression. *Triumf* approached the encounter as an exchange in which different forms of knowledge and aesthetic experience could transform one another.
 
+
 ### INSTANTIATIONS
 
 - Exhibition at the stadium, performances, guided tours, workshops, events: October 2–November 3, 2025, Color Line Stadium, Ålesund.

@@ -23,6 +23,7 @@ We also took Tout Va Bien beyond Bergen Kunsthall, convening public lectures at 
 
 In 2018, marking the third anniversary of the series, we published *Tout Va Bien*, a book bringing together texts by invited guests. The publication extended the conversations beyond the events themselves, creating a printed record of some of the ideas and positions that had shaped the series.
 
+
 ### Events (Selected)
 
 - Philosophers Frank Ruda and Agon Hamza, Bergen Kunsthall, Bergen, September 2017

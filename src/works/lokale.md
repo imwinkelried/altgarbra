@@ -25,6 +25,7 @@ Alt Går Bra Lokale was a 100-square-metre space in Nordnes, a residential neigh
 
 The conceptualization and development of the space took place in dialogue with urban sociologist Ray Oldenburg, whose concept of the “third place” describes informal spaces of social interaction beyond home and work. Our theoretical references also included Miwon Kwon's writing on site and community and Shannon Jackson's on socially engaged practice and its supporting infrastructures.
 
+
 ### Support:
 
 - Norwegian Arts Council Kulturråd Visual Arts Program

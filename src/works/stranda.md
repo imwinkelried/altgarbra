@@ -32,6 +32,7 @@ The paintings raise questions about the cultural status of things: how certain f
 
 In 2024, we brought this research together in *Strandamalerne, Norges mest populære malerier* (Strandamalerne, Norway's Most Popular Paintings), the first book devoted to the phenomenon, with contributions from scholars, curators and writers alongside material from our archive, [Museumsforlaget](https://museumsforlaget.no/produkt/strandamalerne/), 2024.
 
+
 ### Instantiations (Selected)
 
 - Book launch, *Strandamalerne, Norges mest populære malerier*, Kunstnernes Hus, Oslo, December 14, 2024

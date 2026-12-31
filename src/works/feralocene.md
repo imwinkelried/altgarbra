@@ -27,6 +27,7 @@ Through this perspective, *Feralocene* approached attention as an ecological and
 In *Feralocene*, we held a public conversation with Hanne Hammer Stien on this subject, as well as an online conversation with Anna Tsing and Claire Bishop, hosted in person at the Art Film School in Kabelvåg. 
 
 
+
 ### Instantiations (Selected)
 
 - Solo exhibition, Feralocene, Nordnorsk Kunstnersenter, Svolvær, Norway, April 5–May 25, 2025
