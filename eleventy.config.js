@@ -67,7 +67,7 @@ export default function (eleventyConfig) {
     // For the /test/ server: physical files go to _site/img/,
     // and the generated HTML points to /test/img/
     outputDir: "./_site/img/",
-    urlPath: "/test/img/",
+    urlPath: "/img/",
   });
 
   // Expose dev server on local Wi-Fi so both desks can preview live.
