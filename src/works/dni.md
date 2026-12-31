@@ -24,11 +24,14 @@ images:
   
 ---
 
-From 2017 to 2022, we engaged individuals and communities across Norway in conversations about the society they wished to live in. Taking Plato's Republic as a point of departure, we approached the ideal state not as a fixed political model, but as an open question to be explored collectively.
+From 2017 to 2022, we engaged individuals and communities across Norway in conversations about the society they actually wanted to live in. Taking Plato's *Republic* as a point of departure, we approached the ideal state not as a fixed political model, we treated the ideal state as an open, collective question.
 
-The project resonates with theories of the commons, particularly the understanding of common life as something produced through shared practices rather than given in advance. It also draws on the idea of world-making: the capacity to imagine and bring into being different ways of living together. In this sense, the project was concerned not only with what people wanted their society to become, but with how collective visions could emerge through encounters, dialogue and negotiation.
+Through surveys, conversations, workshops and assemblies, we created situations in which individual and collective aspirations could be articulated. We translated these ideas into material artworks, using the communal visual languages of coats of arms and banners to explore how different visions might acquire symbolic forms.
 
-Through surveys, conversations, workshops and assemblies, we translated ideas expressed by participants into material artworks. Using the communal visual languages of coats of arms and faner (banners), we explored how individual and collective aspirations might acquire shared symbolic forms. Rather than proposing a single ideal society, the project brought different visions into relation, asking whether common worlds could be imagined without requiring uniformity.
+ *Den Norske Idealstaten* resonated with theories of the commons, particularly the understanding of common life as something produced through shared practices. We also drew on the idea of world-making, ongoing processes through which different ways of living together can be imagined and brought into being. We were interested in the practical conditions that let collective visions surface and disrupt one another.
+
+Extending beyond established art institutions, *Den Norske Idealstaten* investigated how artistic and social infrastructures might support collective agency. Its itinerant format took us through nearly 50 spaces and some 200 events of varying scale. We engaged art institutions in processes of crosspollination, testing how institutions might become more permeable to new forms of hospitality, accessibility and care.
+
 
 Thirty-one artworks produced through the project are now part of the permanent collection of [Nasjonalmuseet](https://www.nasjonalmuseet.no/en/collection/?query=Alt%2Bg%C3%A5r%2Bbra&tab=object), the National Museum of Norway.
 

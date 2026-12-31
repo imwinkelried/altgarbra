@@ -17,7 +17,7 @@ images:
 
 ---
 
-From 2015 to 2018, we convened the Tout Va Bien series at Bergen Kunsthall, inviting guests from different fields to share their work and ideas through public conversations. The programme brought artistic practices into dialogue with philosophical and political thought, creating a space for exchange across disciplines and perspectives. Alongside the public events, we regularly organised study groups, extending these encounters into collective readings and discussions. 
+From 2015 to 2018, we convened the Tout Va Bien series at Bergen Kunsthall, inviting guests from different fields to share their work and ideas through public conversations. The series brought artistic practices into dialogue with philosophical and political thought, creating a space for exchange across disciplines and perspectives. We regularly organized study groups at different venues, extending these encounters into collective readings and discussions. 
 
 We also took Tout Va Bien beyond Bergen Kunsthall, convening public lectures at other venues in Bergen, including the University of Bergen (UiB). After 2018, the series continued more intermittently at different venues, including UiB and the Bergen Cinematheque, as well as online during the Covid-19 pandemic.
 
