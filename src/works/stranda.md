@@ -8,16 +8,16 @@ materials:
 size: 
 description: Norway is known for its landscapes; less familiar is the Norwegians' relationship to nature. Rather than focusing on institutional depictions of landscape, we investigate how a group of self-taught painters from rural western Norway represented their surroundings as places of dwelling and belonging. Their paintings offer a view of landscape not simply as scenery, but as home.
 images:
-  - /images/stranda-01.jpg
-  - src: /images/stranda-02.jpg
-    credit: 
-  - src: /images/stranda-11.jpg
+  - /images/stranda-14.jpg
+  - src: /images/stranda-06.jpg
     credit: 
   - src: /images/stranda-04.jpg
     credit: 
-  - src: /images/stranda-03.jpg
+  - src: /images/stranda-11.jpg
     credit: 
-  - src: /images/stranda-14.jpg
+  - src: /images/stranda-15.jpg
+    credit: 
+  - src: /images/stranda-02.jpg
     credit: 
   - src: /images/stranda-13.jpg
     credit:
