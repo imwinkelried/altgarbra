@@ -8,7 +8,9 @@ materials:
 size: 
 description: We produce experimental videos and sound pieces entangling the analog and the performative with artificial intelligence and digital technologies.
 images:
-  - /images/sound-video-01.jpg
+  - /images/sound-video-02.jpg
+  - src: /images/sound-video-01.jpg
+    credit:
 ---
 
 Our video and sound practice confronts the technologies behind these media with the materialities of objects and the ephemerality of performances. 
