@@ -9,6 +9,12 @@ size:
 description: Series of talks and study groups convened by Alt Går Bra in 2015, bringing international artists, philosophers and thinkers to Bergen to discuss the relationships between art and politics.
 images:
   - /images/tvb-01.jpg
+  - src: /images/tvb-03.jpg
+    credit: 
+  - src: /images/tvb-04.jpg
+    credit: 
+  - src: /images/tvb-05.JPG
+
 ---
 
 From 2015 to 2018, we convened the Tout Va Bien series at Bergen Kunsthall, inviting guests from different fields to share their work and ideas through public conversations. The programme brought artistic practices into dialogue with philosophical and political thought, creating a space for exchange across disciplines and perspectives. Alongside the public events, we regularly organised study groups, extending these encounters into collective readings and discussions. 

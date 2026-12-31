@@ -17,6 +17,14 @@ images:
     credit: 
   - src: /images/writing-publishing-05.jpg
     credit: 
+  - src: /images/writing-publishing-13.jpg
+    credit: 
+  - src: /images/writing-publishing-12.jpg
+    credit: 
+  - src: /images/writing-publishing-10.jpg
+    credit: 
+  - src: /images/writing-publishing-15.jpg
+    credit: 
 
 ---
 
