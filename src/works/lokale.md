@@ -13,6 +13,10 @@ images:
     credit: 
   - src: /images/lokale-03.jpg
     credit: 
+  - src: /images/lokale-04.jpg
+    credit: 
+  - src: /images/lokale-05.jpg
+    credit: 
 ---
 
 From 2019 to 2025, we ran Alt Går Bra Lokale in Bergen. The space combined our studio, which was open to the community, with a programme of activities including exhibitions, talks, reading groups, Kunst og Kaffe (Art and Coffee), gatherings around waffles and coffee, and other hybrid formats.
