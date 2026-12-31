@@ -13,14 +13,30 @@
    Save the file. Run `npm run start` to preview at localhost:8080.
    ============================================================ #}
 
+{% set heroImages = [
+  "/images/hero1-02.jpg",
+  "/images/hero1-03.jpg",
+  "/images/hero1-04.jpg"
+] %}
+
 <section class="hero-1">
-  <img src="/images/hero1-05.jpg" alt="Alt Går Bra" class="hero-bg" sizes="100vw">
-  
+  {% for img in heroImages %}
+    <img src="{{ img }}" alt="Alt Går Bra" class="hero-bg" sizes="100vw"{% if not loop.first %} hidden{% endif %}>
+  {% endfor %}
+
+  <script>
+    (function () {
+      var imgs = document.querySelectorAll('.hero-1 .hero-bg');
+      var pick = imgs[Math.floor(Math.random() * imgs.length)];
+      imgs.forEach(function (img) { img.hidden = img !== pick; });
+    })();
+  </script>
+
   <div class="hero-top">
     <h1>Alt Går Bra</h1>
     <h2>Art collective duo</h2>
   </div>
-  
+
   <div class="hero-bottom">
     <p>Alt Går Bra is a contemporary art collective duo working across exhibitions, public and relational art, discursivity, publishing, writing.</p>
   </div>

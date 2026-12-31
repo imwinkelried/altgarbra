@@ -20,9 +20,11 @@ images:
 
 ---
 
-The project takes the acanthus as both a living plant and an ornamental motif. Native to the Mediterranean, it became prominent in ancient Greek architecture before travelling across cultures and visual traditions, eventually appearing in Norwegian folk art and rosemaling. We are interested in the parallel between the plant’s proliferation and the circulation of its image. As Gilles Deleuze once asked, what is a weed doing in the Greek temples?
+The project treats the acanthus as both a living plant, thought to be a weed, and an ornamental motif. This Mediterranean plant became prominent in ancient Greek architecture, travelling across cultures and visual traditions, eventually appearing in Norwegian folk art and rosemaling. We are interested in the parallel between the plant’s proliferation and the circulation of its image. As Gilles Deleuze once asked, what is a weed doing in the Greek temples?
 
-Our research has led us to the grotesque, where plants, animals, humans and objects intertwine and transform into one another. Situated at the margins of ordered compositions, these hybrid forms challenge established hierarchies and categories. Drawing on Jacques Derrida’s notion of the parergon, we consider the margins not simply as peripheral spaces, but as places where other forms and relations emerge. The grotesque also resonates with Donna Haraway’s and Anna Tsing’s thinking about interdependence and coexistence among species.
+We became fascinated with what has apparently been a battle of the plants, staged around ornamental depictions of plants such as acanthus and the palmette. We observed how the resilience of a weed, transformed into an ornamental device, has oscillated between margins and centrality through history.
+
+Our research has led us to the grotesque, where the acanthus is omnipresent, intertwining and transforming into animals, humans and objects. Situated at the margins of ordered compositions, these hybrid forms challenge established hierarchies and categories. If we think with Jacques Derrida’s parergon, the margins stop being just a frame. They become a place where other kinds of relationships take place, echoing Donna Haraway’s and Anna Tsing’s work on how species live together and depend on one another. 
 
 
  ### Instantiations (Selected)
