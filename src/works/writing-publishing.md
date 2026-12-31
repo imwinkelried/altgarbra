@@ -6,7 +6,7 @@ place: Various locations
 kind: project
 materials: 
 size: 
-description: Our writing and publishing practice is an integral part of our artistic work. Moving between essays and experimental writing, we use texts to develop ideas, engage with other fields of knowledge and imagine possible ways of existing for art in society.
+description: Writing and publishing are an integral part of our artistic practice. Moving between essays and experimental writing, we use texts to develop ideas, engage with other fields of knowledge and imagine possible ways of existing for art in society.
 images:
   - /images/writing-publishing-06.jpg
   - src: /images/writing-publishing-01.jpg
