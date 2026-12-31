@@ -11,6 +11,8 @@ images:
   - /images/sound-video-02.jpg
   - src: /images/sound-video-01.jpg
     credit:
+  - src: /images/sound-video-04.jpg
+    credit:
 ---
 
 Our video and sound practice confronts the technologies behind these media with the materialities of objects and the ephemerality of performances. 
