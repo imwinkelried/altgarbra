@@ -11,6 +11,7 @@ images:
   - /images/acanthus-09.jpg
   - src: /images/acanthus-04.jpg
     alt: "Engraved aluminium shield with a stylised acanthus leaf pattern"
+    caption: "Engraved aluminium shield with a stylised acanthus leaf pattern"
     credit:
   - src: /images/acanthus-05.jpg
     credit: 
