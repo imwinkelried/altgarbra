@@ -1,30 +1,34 @@
 // scaffold-image-fields.mjs
-// Adds empty alt:/caption:/credit: to every images: entry across works + texts.
-// Plain strings get converted to dict form. Existing fields are left untouched.
+// Makes every image entry in src/works/*.md and src/texts/*.md uniform:
+//   - src: <path>   (converts plain-string entries to dict form)
+//   - alt:          (adds if missing, empty)
+//   - caption:      (adds if missing, empty)
+//   - credit:       (adds if missing, empty; keeps existing value)
+// Order preserved: src → alt → caption → credit. Idempotent.
 import fs from 'fs';
 import path from 'path';
 
 function processFile(file) {
-  const src = fs.readFileSync(file, 'utf8');
+  const original = fs.readFileSync(file, 'utf8');
+  const eol = original.includes('\r\n') ? '\r\n' : '\n';
+  const src = original.replace(/\r\n/g, '\n');
 
-  const imgStart = src.search(/^images:/m);
-  if (imgStart === -1) return 0;
+  const m = src.match(/^images:[ \t]*\n/m);
+  if (!m) return { changed: 0 };
+  const blockStart = m.index + m[0].length;
 
-  const headerEnd = src.indexOf('\n', imgStart);
-  if (headerEnd === -1) return 0;
-
-  // block ends at first non-indented line (next key, or --- terminator)
-  let blockEnd = headerEnd + 1;
+  let blockEnd = blockStart;
   while (blockEnd < src.length) {
-    const lineEnd = src.indexOf('\n', blockEnd);
-    const line = src.slice(blockEnd, lineEnd === -1 ? src.length : lineEnd);
-    if (line === '' || line[0] !== ' ') break;
-    if (lineEnd === -1) { blockEnd = src.length; break; }
-    blockEnd = lineEnd + 1;
+    const nl = src.indexOf('\n', blockEnd);
+    const line = src.slice(blockEnd, nl === -1 ? src.length : nl);
+    if (line.length === 0 || line[0] !== ' ') break;
+    if (nl === -1) { blockEnd = src.length; break; }
+    blockEnd = nl + 1;
   }
 
-  const block = src.slice(headerEnd + 1, blockEnd);
-  const lines = block.split('\n').filter(l => l.length > 0);
+  const block = src.slice(blockStart, blockEnd);
+  const lines = block.split('\n');
+  while (lines.length && lines[lines.length - 1] === '') lines.pop();
 
   const entries = [];
   let cur = null;
@@ -32,26 +36,34 @@ function processFile(file) {
     if (line.startsWith('  - ')) {
       if (cur) entries.push(cur);
       cur = { first: line.slice(4), rest: [] };
-    } else if (cur && line.startsWith('    ')) {
+    } else if (cur) {
       cur.rest.push(line);
     }
   }
   if (cur) entries.push(cur);
 
   let changed = 0;
-  const newEntries = entries.map(e => {
+  const out = entries.map(e => {
     if (e.first.startsWith('src:')) {
-      const has = f => e.rest.some(l => l.trim().startsWith(f + ':'));
-      const add = [];
-      if (!has('alt'))     add.push('    alt:');
-      if (!has('caption')) add.push('    caption:');
-      if (!has('credit'))  add.push('    credit:');
-      if (add.length) changed++;
-      return ['  - ' + e.first, ...add, ...e.rest].join('\n');
+      const has = k => e.rest.some(l => l.trimStart().startsWith(k + ':'));
+      const missing = [];
+      if (!has('alt'))     missing.push('alt:');
+      if (!has('caption')) missing.push('caption:');
+      if (!has('credit'))  missing.push('credit:');
+      if (missing.length === 0) {
+        return ['  - ' + e.first, ...e.rest].join('\n');
+      }
+      changed++;
+      const creditIdx = e.rest.findIndex(l => l.trimStart().startsWith('credit:'));
+      const newRest = [...e.rest];
+      const inserts = missing.map(k => '    ' + k);
+      if (creditIdx === -1) newRest.push(...inserts);
+      else newRest.splice(creditIdx, 0, ...inserts);
+      return ['  - ' + e.first, ...newRest].join('\n');
     } else {
       changed++;
       return [
-        '  - src: ' + e.first.trim(),
+        '  - src: ' + e.first,
         '    alt:',
         '    caption:',
         '    credit:',
@@ -59,26 +71,26 @@ function processFile(file) {
     }
   });
 
-  if (changed === 0) return 0;
+  if (changed === 0) return { changed: 0 };
 
-  const newBlock = newEntries.join('\n') + '\n';
-  const newSrc = src.slice(0, headerEnd + 1) + newBlock + src.slice(blockEnd);
-  fs.writeFileSync(file, newSrc);
-  return changed;
+  const newBlock = out.join('\n') + '\n';
+  const newSrc = src.slice(0, blockStart) + newBlock + src.slice(blockEnd);
+  const finalSrc = eol === '\r\n' ? newSrc.replace(/\n/g, '\r\n') : newSrc;
+  fs.writeFileSync(file, finalSrc);
+  return { changed };
 }
 
 const dirs = ['src/works', 'src/texts'];
-let totalFiles = 0, totalEntries = 0;
+let files = 0, entries = 0;
 for (const dir of dirs) {
-  for (const f of fs.readdirSync(dir)) {
+  for (const f of fs.readdirSync(dir).sort()) {
     if (!f.endsWith('.md')) continue;
     const file = path.join(dir, f);
-    const n = processFile(file);
-    if (n) {
-      console.log(`${file}: ${n} entry(ies) updated`);
-      totalFiles++;
-      totalEntries += n;
+    const r = processFile(file);
+    if (r.changed) {
+      console.log(`${file}: ${r.changed} entr${r.changed === 1 ? 'y' : 'ies'} updated`);
+      files++; entries += r.changed;
     }
   }
 }
-console.log(`\n${totalFiles} file(s), ${totalEntries} entry(ies) updated`);
+console.log(`\n${files} file(s), ${entries} entr${entries === 1 ? 'y' : 'ies'} updated`);

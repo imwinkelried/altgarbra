@@ -10,7 +10,10 @@ publications:
   en: "<i>Alt Går Bra / Tout Va Bien</i>, eds. N. Surlapierre, F. Toudoire-Surlapierre, A. Ballotti, Silvana Editoriale"
 year: 2025
 images:
-  - /images/stien.jpg
+  - src: /images/stien.jpg
+    alt:
+    caption:
+    credit:
 ---
 
 <div class="lang-content" lang="en">

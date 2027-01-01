@@ -12,7 +12,10 @@ publications:
   en: "MAC VAL, Contemporary Art Museum of Val-de-Marne, Vitry-sur-Seine"
 year: 2024
 images:
-  - /images/surlapierre.jpg
+  - src: /images/surlapierre.jpg
+    alt:
+    caption:
+    credit:
 ---
 
 <div class="lang-content" lang="fr">

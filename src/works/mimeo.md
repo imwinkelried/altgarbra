@@ -8,14 +8,26 @@ materials:
 size: 
 description: Ubiquitous throughout the twentieth century, the mimeograph enabled poets, writers and artists to produce and circulate experimental works, radical literature and political publications outside established publishing structures. Since 2014, we have been investigating and reinventing this printing technology as an artistic and publishing practice for the twenty-first century.
 images:
-  - /images/mimeo-01.jpg
+  - src: /images/mimeo-01.jpg
+    alt:
+    caption:
+    credit:
   - src: /images/mimeo-03.jpg
+    alt:
+    caption:
     credit: 
   - src: /images/mimeo-10.jpg
+    alt:
+    caption:
     credit: "Photo: Hubert Renard"
   - src: /images/mimeo-06.jpg
+    alt:
+    caption:
     credit: 
-  - /images/mimeo-05.jpg
+  - src: /images/mimeo-05.jpg
+    alt:
+    caption:
+    credit:
 ---
 
 Our *Mimeograph* project examines an obsolete printing machine through hands-on experiments and theoretical research. We have studied the mimeograph's historical role of this forgotten technology in experimental literature, independent publishing and political movements. This media archaeology project enabled us to question relationships between reproduction, authorship, collective production, and the circulation of ideas.

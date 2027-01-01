@@ -8,14 +8,26 @@ materials:
 size: 
 description: Feralocene explores ferality as a way of reconsidering the boundaries between the wild and the domestic. Through encounters with animals commonly perceived as pests, the project investigates how human infrastructures and systems of classification shape our attention to other forms of life.
 images:
-  - /images/feralocene-01.jpg
+  - src: /images/feralocene-01.jpg
+    alt:
+    caption:
+    credit:
   - src: /images/feralocene-02.jpg
+    alt:
+    caption:
     credit: 
   - src: /images/feralocene-05.jpg
+    alt:
+    caption:
     credit: 
   - src: /images/feralocene-03.jpg
+    alt:
+    caption:
     credit: 
-  - /images/feralocene-06.jpg
+  - src: /images/feralocene-06.jpg
+    alt:
+    caption:
+    credit:
 ---
 
 Our solo exhibition *Feralocene* at Nordnorsk Kunstnersenter started from our everyday encounters with feral pigeons in urban environments and “wild” boars in the forest. These species are frequently regarded as nuisances and increasingly demonised, particularly in relation to their interactions with human activities and infrastructures. Their presence unsettles binary distinctions between nature and culture, wilderness and habitation.

@@ -8,14 +8,25 @@ materials:
 size: 
 description: Public art project exploring the boundaries between football and fine art, and the cultural hierarchies that separate them. Developed in response to a local debate in Ålesund that opposed football to “fine culture”, the project brought together a football club and two art institutions in an exchange between different spaces, publics and forms of collective expression.
 images:
-  - /images/triumf-03.jpg
+  - src: /images/triumf-03.jpg
+    alt:
+    caption:
+    credit:
   - src: /images/triumf-10.jpg
+    alt:
+    caption:
     credit:
   - src: /images/triumf-09.jpg
+    alt:
+    caption:
     credit: 
   - src: /images/triumf-08.jpg
+    alt:
+    caption:
     credit: 
   - src: /images/triumf-11.jpg
+    alt:
+    caption:
     credit: "Photo: Viti / Kristin Stoylen"
 
 ---

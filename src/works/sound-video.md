@@ -8,10 +8,17 @@ materials:
 size: 
 description: Our video and sound practice confronts the technologies behind these media with the materialities of objects and the ephemerality of performances.
 images:
-  - /images/sound-video-02.jpg
+  - src: /images/sound-video-02.jpg
+    alt:
+    caption:
+    credit:
   - src: /images/sound-video-01.jpg
+    alt:
+    caption:
     credit:
   - src: /images/sound-video-04.jpg
+    alt:
+    caption:
     credit:
 ---
 

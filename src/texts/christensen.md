@@ -13,7 +13,10 @@ publications:
   en: "<i>Kunstkritikk</i>"
 year: 2020
 images:
-  - /images/christensen-02.jpg
+  - src: /images/christensen-02.jpg
+    alt:
+    caption:
+    credit:
 ---
 
 <div class="lang-content" lang="da">

@@ -8,22 +8,41 @@ materials:
 size: 
 description: Writing and publishing are an integral part of our artistic practice. Moving between essays and experimental writing, we use texts to develop ideas, engage with other fields of knowledge and imagine possible ways of existing for art in society.
 images:
-  - /images/writing-publishing-06.jpg
+  - src: /images/writing-publishing-06.jpg
+    alt:
+    caption:
+    credit:
   - src: /images/writing-publishing-01.jpg
+    alt:
+    caption:
     credit: 
   - src: /images/writing-publishing-07.jpg
+    alt:
+    caption:
     credit: 
   - src: /images/writing-publishing-03.jpg
+    alt:
+    caption:
     credit: 
   - src: /images/writing-publishing-05.jpg
+    alt:
+    caption:
     credit: 
   - src: /images/writing-publishing-13.jpg
+    alt:
+    caption:
     credit: 
   - src: /images/writing-publishing-12.jpg
+    alt:
+    caption:
     credit: 
   - src: /images/writing-publishing-10.jpg
+    alt:
+    caption:
     credit: 
   - src: /images/writing-publishing-15.jpg
+    alt:
+    caption:
     credit: 
 
 ---

@@ -14,7 +14,10 @@ publications:
 year: 2019
 description: How do we negotiate our relationship to obsolete technology amidst a consumer culture of planned obsolescence? Who decided that the discarded technology was not wanted any longer, and do we accept that these useful, working machines should be committed to the graveyard of history? What if we were to resuscitate these machines for our contemporary needs and adapt them? What stories can they tell about capitalism, labor, and social life?
 images:
-  - /images/gilbert-01.jpg
+  - src: /images/gilbert-01.jpg
+    alt:
+    caption:
+    credit:
 ---
 
 <div class="lang-content" lang="fr">

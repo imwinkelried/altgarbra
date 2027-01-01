@@ -17,10 +17,16 @@ images:
     caption: "Engraved aluminium shield with a stylised acanthus leaf pattern"
     credit:
   - src: /images/acanthus-05.jpg
+    alt:
+    caption:
     credit: 
   - src: /images/acanthus-07.jpg
+    alt:
+    caption:
     credit: 
   - src: /images/acanthus-03.jpg
+    alt:
+    caption:
     credit: 'Acanthus — <a href="https://akantus.no/">akantus.no</a>'
 
 ---

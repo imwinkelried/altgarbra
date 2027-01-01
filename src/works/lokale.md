@@ -8,14 +8,25 @@ materials:
 size: 
 description: Alt Går Bra Lokale was an experiment in hospitality, care and accessibility, exploring how an independent, artist-run space could function as a shared cultural and social infrastructure. We approached the space as a shared resource, where artistic production, knowledge exchange and social interaction could take place alongside one another.
 images:
-  - /images/lokale-01.jpg
+  - src: /images/lokale-01.jpg
+    alt:
+    caption:
+    credit:
   - src: /images/lokale-02.jpg
+    alt:
+    caption:
     credit: 
   - src: /images/lokale-03.jpg
+    alt:
+    caption:
     credit: 
   - src: /images/lokale-04.jpg
+    alt:
+    caption:
     credit: 
   - src: /images/lokale-05.jpg
+    alt:
+    caption:
     credit: 
 ---
 

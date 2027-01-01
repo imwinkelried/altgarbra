@@ -10,7 +10,10 @@ publications:
   en: "<i>Acanthus Entanglements, Exhibition Catalogue</i>, Kristiansand Kunsthall"
 year: 2025
 images:
-  - /images/pinkus.jpg
+  - src: /images/pinkus.jpg
+    alt:
+    caption:
+    credit:
 ---
 
 <div class="lang-content" lang="en">

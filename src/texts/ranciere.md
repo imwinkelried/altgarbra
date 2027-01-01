@@ -13,7 +13,10 @@ publications:
   en: "<i>Alt Går Bra / Tout Va Bien</i>, eds. N. Surlapierre, F. Toudoire-Surlapierre, A. Ballotti, Silvana Editoriale"
 year: 2025
 images:
-  - /images/ranciere.jpg
+  - src: /images/ranciere.jpg
+    alt:
+    caption:
+    credit:
 ---
 
 <div class="lang-content" lang="fr">

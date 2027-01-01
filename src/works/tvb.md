@@ -8,12 +8,22 @@ materials:
 size: 
 description: Series of talks and study groups convened by Alt Går Bra in 2015, bringing international artists, philosophers and thinkers to Bergen to discuss the relationships between art and politics.
 images:
-  - /images/tvb-01.jpg
+  - src: /images/tvb-01.jpg
+    alt:
+    caption:
+    credit:
   - src: /images/tvb-03.jpg
+    alt:
+    caption:
     credit: 
   - src: /images/tvb-04.jpg
+    alt:
+    caption:
     credit: 
   - src: /images/tvb-05.JPG
+    alt:
+    caption:
+    credit:
 
 ---
 

@@ -13,7 +13,10 @@ publications:
   en: "<i>Strandamalerne, Norway's Most Popular Paintings</i>, eds. Alt Går Bra, Museumsforlaget"
 year: 2024
 images:
-  - /images/stranda-03.jpg
+  - src: /images/stranda-03.jpg
+    alt:
+    caption:
+    credit:
 ---
 
 <div class="lang-content" lang="no">

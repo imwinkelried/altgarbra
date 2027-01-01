@@ -10,7 +10,10 @@ publications:
   en: "Coast Contemporary, Håholmen"
 year: 2019
 images:
-  - /images/vermeulen.jpg
+  - src: /images/vermeulen.jpg
+    alt:
+    caption:
+    credit:
 ---
 
 <div class="lang-content" lang="en">
