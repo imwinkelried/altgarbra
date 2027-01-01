@@ -62,8 +62,11 @@ layout: layouts/base.njk
       <figure class="image-wrapper">
         {% if image.src %}
           <img src="{{ image.src }}" alt="{{ image.alt or primary_title }}" class="zoomable" sizes="(min-width: 768px) 450px, 85vw">
-          {% if image.credit %}
-            <figcaption class="image-credit">{{ image.credit | safe }}</figcaption>
+          {% if image.caption or image.credit %}
+            <figcaption class="image-caption">
+              {% if image.caption %}<span class="image-caption-text">{{ image.caption | safe }}</span>{% endif %}
+              {% if image.credit %}<span class="image-credit">{{ image.credit | safe }}</span>{% endif %}
+            </figcaption>
           {% endif %}
         {% else %}
           <img src="{{ image }}" alt="{{ primary_title }}" class="zoomable" sizes="(min-width: 768px) 450px, 85vw">
