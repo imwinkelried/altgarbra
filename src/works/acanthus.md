@@ -9,23 +9,23 @@ size:
 description: The Acanthus Project traces the diasporic movements of a plant deemed a weed. We explore the acanthus germinating in ornaments and paintings—from Corinthian columns in Ancient Greece to Middle Eastern arabesques and Norwegian rosemaling—unfolding into the hybridity of grotesques, where plants, animals, and humans intertwine and metamorphose into each other. 
 images:
   - src: /images/acanthus-09.jpg
-    alt: "Engraved aluminium shield with a stylised acanthus leaf pattern"
-    caption: "Engraved aluminium shield with a stylised acanthus leaf pattern"
+    alt: "Stolon by Alt Går Bra, 2024, oil painting on canvas depicting crawling green acanthus plant stem against a crimson sky-like backround."
+    caption: "<i>Stolon</i>, 2024, oil on canvas, 55 x 46 cm."
     credit:
   - src: /images/acanthus-04.jpg
-    alt: "Engraved aluminium shield with a stylised acanthus leaf pattern"
-    caption: "Engraved aluminium shield with a stylised acanthus leaf pattern"
+    alt: "photograph showing an acanthus plant leaf"
+    caption:
     credit:
   - src: /images/acanthus-05.jpg
-    alt:
+    alt: "diagram showing drawings of the corinthian capital with acanthus ornaments"
     caption:
     credit: 
   - src: /images/acanthus-07.jpg
-    alt:
-    caption:
+    alt: "Installation view of Acanthus Entanglements by Alt Går Bra at Kristiansand Kunsthall, Norway, 2025, showing oil paintings on the walls and a kinetic sculpture in the foreground made from an obsolete walk-behind sickle-bar mower, tubes, and water-filled buckets."
+    caption: "<i>Hydra</i>, kinetic scupture, 2025. Exhibition view, <i>Acanthus Entanglements</i>, solo exhibition, Kristiansand Kunsthall, Kristiansand, 2025."
     credit: 
   - src: /images/acanthus-03.jpg
-    alt:
+    alt: "Screenshot of an interactive map of Bergen, Norway, with markers showing acanthus facade ornaments, from the web art project akantus.no by Alt Går Bra."
     caption:
     credit: 'Acanthus — <a href="https://akantus.no/">akantus.no</a>'
 
