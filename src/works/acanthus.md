@@ -10,6 +10,7 @@ description: The Acanthus Project traces the diasporic movements of a plant deem
 images:
   - /images/acanthus-09.jpg
   - src: /images/acanthus-04.jpg
+    alt: "Engraved aluminium shield with a stylised acanthus leaf pattern"
     credit:
   - src: /images/acanthus-05.jpg
     credit: 
