@@ -23,6 +23,8 @@ Alt Går Bra has presented its work in more than 200 venues, ranging from indepe
 
 Works and publications by Alt Går Bra are held in public and institutional collections, including those of Nasjonalmuseet, KODE Art Museums, Sogn og Fjordane Kunstmuseum, KORO (Public Art Norway), Trondheim Municipality, Tate Archives and Library, and the John Flaxman Library at the School of the Art Institute of Chicago.
 
+The bilingual book *Alt Går Bra, An Adage for Contemporary Art* / *Alt Går Bra, Un adage pour l’art contemporain* surveys the practice of our collective. Edited by Nicolas Surlapierre, Frédérique Toudoire-Surlapierre, Alessandra Ballotti, with a preface by Jacques Rancière, published by [Silvana Editoriale](https://en.silvanaeditoriale.it/libro/9788836662333)
+
 **PARIS**
 
 7bis rue Melingue, 75019 Paris, France

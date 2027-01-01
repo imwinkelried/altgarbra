@@ -1,5 +1,5 @@
 ---
-order: 1
+order: 3
 languages: [fr, en]
 primary: fr
 titles:
@@ -9,8 +9,8 @@ authors:
   fr: "Jacques Rancière"
   en: "Jacques Rancière"
 publications:
-  fr: "<i>Alt Går Bra / Tout Va Bien</i>, eds. N. Surlapierre, F. Toudoire-Surlapierre, A. Ballotti, Silvana Editoriale"
-  en: "<i>Alt Går Bra / Tout Va Bien</i>, eds. N. Surlapierre, F. Toudoire-Surlapierre, A. Ballotti, Silvana Editoriale"
+  fr: "<i>Alt Går Bra</i>, eds. N. Surlapierre, F. Toudoire-Surlapierre, A. Ballotti, Silvana Editoriale"
+  en: "<i>Alt Går Bra</i>, eds. N. Surlapierre, F. Toudoire-Surlapierre, A. Ballotti, Silvana Editoriale"
 year: 2025
 images:
   - src: /images/ranciere.jpg
@@ -54,7 +54,7 @@ Jacques Rancière
 
 # A Popular Art?
 
-First published in *Alt Går Bra/Tout Va Bien* by [Silvana Editoriale](https://fr.silvanaeditoriale.it/libro/9788836662333)
+First published in *Alt Går Bra/Tout Va Bien* by [Silvana Editoriale](https://en.silvanaeditoriale.it/libro/9788836662333)
 
 A question sometimes contains several questions within it. This is exemplary of the question posed by the Alt Går Bra collective in its research and exhibition project devoted to the Stranda painters. These men from a remote village in western Norway, none of whom was a professional artist, managed, over a period of some twenty years after the Second World War, to produce and distribute hundreds of thousands of landscape paintings, which found their way into homes throughout the country. Is it art? ask the two artists of the collective, recalling that not only did the professionals of the art world at the time, marked by the hegemony of abstract painting and modernist ideology, stigmatise these works, but their makers themselves readily asserted that this 'quick painting' was not art. But the whole question lies in what is meant by this negation. There are several reasons why a painting might be judged not to be art. One might judge it so because its execution is too imperfect and the result too devoid of beauty. But this criterion of intrinsic perfection has rarely been sufficient to settle whether or not a production is artistic. For art does not exist in itself. It is always defined within a particular regime of identification, which brings into play specific criteria of judgement concerning the value of the subject represented by a work, the manner in which it is represented, the status of its author or the purpose for which the work is intended.
 

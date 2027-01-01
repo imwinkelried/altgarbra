@@ -21,7 +21,7 @@ images:
     caption:
     credit: 
   - src: /images/acanthus-07.jpg
-    alt: "Installation view of Acanthus Entanglements by Alt Går Bra at Kristiansand Kunsthall, Norway, 2025, showing oil paintings on the walls and a kinetic sculpture in the foreground made from an obsolete walk-behind sickle-bar mower, tubes, and water-filled buckets."
+    alt: "Installation view of Acanthus Entanglements by Alt Går Bra, Kristiansand Kunsthall, Norway, 2025, showing oil paintings on the walls and a kinetic sculpture in the foreground made from an obsolete walk-behind sickle-bar mower, tubes, and water-filled buckets."
     caption: "<i>Hydra</i>, kinetic scupture, 2025. Exhibition view, <i>Acanthus Entanglements</i>, solo exhibition, Kristiansand Kunsthall, Kristiansand, 2025."
     credit: 
   - src: /images/acanthus-03.jpg

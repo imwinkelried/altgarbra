@@ -37,6 +37,8 @@ AGB er smarte interventionister, men vælger at fremstå med en vis naivitet. De
 
 Mod et bagtæppe af intense symbolkampe hvor Black Lives Matter vælter statuer, hvor den nordiske modstandsbevægelse vifter med sine opkastgrønne faner, hvor Pepe the Frog er blevet til et ironisk nyfascistisk ikon og hvor Trumps slogan «Make America Great Again» udløser en eksplosion af subversive omskrivninger, sysler AGB altså med sine projekter. Man får en følelse af at AGBs aktiviteter hænger sammen med disse begivenheder, men hvordan er endnu lidt uklart. ABG ville nok helst være en folkebevægelse, men forholdene har ikke været ideelle. Længere nede ad gaden findes et regnbuefyldt vindue med ordene «Alt blir bra» – dette er Bergens børn som reagerer på coronakrisen i solidaritet med italienske børn som har postet regnbuer online under #andratuttobene. På alle måder må vi ønske folket god bedring.
 
+*Kunstkritikk's* [site](https://kunstkritikk.dk/de-venlige-interventionister/)
+
 </div>
 
 <div class="lang-content" lang="en" hidden>
