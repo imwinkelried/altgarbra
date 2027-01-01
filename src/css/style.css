@@ -348,6 +348,7 @@ body.no-scroll { overflow: hidden; }
   /* Clamp longer titles at two lines with ellipsis */
   display: -webkit-box;
   -webkit-line-clamp: 2;
+  line-clamp: 2; 
   -webkit-box-orient: vertical;
   overflow: hidden;
 }

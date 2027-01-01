@@ -8,7 +8,10 @@ materials:
 size: 
 description: The Acanthus Project traces the diasporic movements of a plant deemed a weed. We explore the acanthus germinating in ornaments and paintings—from Corinthian columns in Ancient Greece to Middle Eastern arabesques and Norwegian rosemaling—unfolding into the hybridity of grotesques, where plants, animals, and humans intertwine and metamorphose into each other. 
 images:
-  - /images/acanthus-09.jpg
+  - src: /images/acanthus-09.jpg
+    alt: "Engraved aluminium shield with a stylised acanthus leaf pattern"
+    caption: "Engraved aluminium shield with a stylised acanthus leaf pattern"
+    credit:
   - src: /images/acanthus-04.jpg
     alt: "Engraved aluminium shield with a stylised acanthus leaf pattern"
     caption: "Engraved aluminium shield with a stylised acanthus leaf pattern"

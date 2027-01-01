@@ -13,7 +13,8 @@ isHome: true
   {% for item in collections.work | sort(attribute='data.order') %}
     <a href="{{ item.url | url }}" class="curtain-link featured-card {% if loop.index > 8 %}hidden{% endif %}">
       {% if item.data.images and item.data.images.length > 0 %}
-        <img src="{{ item.data.images[0] }}" alt="{{ item.data.title }}" class="thumbnail" sizes="(min-width: 600px) 240px, 85vw">
+        {% set cardImg = item.data.images[0] %}
+        <img src="{{ cardImg.src or cardImg }}" alt="{{ cardImg.alt or item.data.title }}" class="thumbnail" sizes="(min-width: 600px) 240px, 85vw">
       {% endif %}
 
       <h3>{{ item.data.title }}</h3>
@@ -59,7 +60,8 @@ isHome: true
 
       <div class="thumbnail-wrapper">
         {% if text.data.images and text.data.images.length > 0 %}
-          <img src="{{ text.data.images[0] }}" alt="{{ card_title }}" class="thumbnail" sizes="(min-width: 600px) 240px, 85vw">
+          {% set cardImg = text.data.images[0] %}
+          <img src="{{ cardImg.src or cardImg }}" alt="{{ cardImg.alt or card_title }}" class="thumbnail" sizes="(min-width: 600px) 240px, 85vw">
         {% endif %}
       </div>
 
