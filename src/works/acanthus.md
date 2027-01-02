@@ -41,17 +41,20 @@ In our latest project, the exhibition *Acanthus Entanglements*, we went back to 
 
  ### Instantiations (Selected)
 
-- Solo exhibition, Acanthus Entanglements, Kristiansand, Norway, January 25th – March 23rd 2025
+- Solo exhibition, *Acanthus Entanglements*, Kristiansand Kunsthall, Kristiansand, Norway, January 25th – March 23rd 2025. [Venue](https://kristiansandkunsthall.no/utstillinger/akantus-forviklinger)
 - Residency, MAC VAL - Val-de-Marne Contemporary Art Museum, Vitry-sur-Seine, France, November – December 2024
-- Conversation with MAC VAL's director Nicolas Surlapierre, Vitry-sur-Seine, France, December 2024
-- Sound piece, *Acanthus par Deleuze*, with the voice of Gilles Deleuze from his Lecture 5, *Painting and the Question of Concepts*, 2024
-- [Online database](https://www.akantus.no/), mapping acanthus ornaments on the facades of over 400 buildings in the city of Bergen. The Bergen City Archive Byarkiv has permanently archived the database with its nearly 4,000 photographs documenting the ornaments in their architectural settings, 2020–2023
+- Conversation with MAC VAL's director Nicolas Surlapierre, Vitry-sur-Seine, France, December 2024. [Venue](https://www.macval.fr/Rencontre-avec-le-collectif-d-artistes-Alt-Gar-Bra) - [Read the text (fr-en)](/texts/surlapierre/)
+- Sound piece, *Acanthus par Deleuze*, with the voice of Gilles Deleuze from his Lecture 5, *Painting and the Question of Concepts*, 2024. [Listen](https://www.youtube.com/watch?v=8yc-mxmRlRU)
+- Residency, *Acanthus Project*, Circolo Scandinavo / Skandinavisk Forening i Rom, Rome, December 2021-February 2022. [Venue](https://www.circoloscandinavo.it/)
+- Online database [www.akantus.no](https://www.akantus.no/), mapping acanthus ornaments on the facades of over 400 buildings in the city of Bergen. The Bergen City Archive Byarkiv has permanently archived the database with its nearly 4,000 photographs documenting the ornaments in their architectural settings, 2020–2023
+- Residency, *Acanthus Project*, Circolo Scandinavo / Skandinavisk Forening i Rom, Rome, January-February 2021. [Venue](https://www.circoloscandinavo.it/)
 - City walks through 2020, Bergen, Norway
-- Talk, Piksel Festival, Bergen, November 20th, 2020
-- Talk, Kunsthall 3.14, Bergen, March 7th, 2020
-- Talk, Norwegian Institute in Rome, Rome, Italy, February 25th, 2020
-- Exhibition, Acanthus, Alt Går Bra Lokale, Bergen, November–December 2020
+- Talk, Piksel Festival, Bergen, November 20th, 2020. [Venue](http://20.piksel.no/2020/11/20/acanthus-project/)
+- Talk, Kunsthall 3.14, Bergen, March 7th, 2020. [Venue](https://www.kunsthall314.art/acanthus)
+- Talk, co-organized by the Norwegian and Finnish Institutes in Rome, Norwegian Institute in Rome,Rome, Italy, February 25th, 2020. [Venue](https://www.hf.uio.no/dnir/)
+- Exhibition, *Acanthus*, Alt Går Bra Lokale, Bergen, November–December 2020
 - Video produced by Bergen City Council *Akantus Ekspedisjon*, 1 min., Norwegian, 2020.
+- Residency, *Acanthus Project*, Circolo Scandinavo / Skandinavisk Forening i Rom, Rome, January-February 2020. [Venue](https://www.circoloscandinavo.it/)
 
 ### Support
 
@@ -62,3 +65,9 @@ Project supported by:
 - Bergen City Council
 - Production Funds from Bildende Kunstneres Hjelpefond (BKH)
 - City of Bergen 400-year Anniversary Fund
+
+### Press
+
+- Forsgren, Frida. “Fra ugress til teori.” *Fædrelandsvennen*, February 11, 2025. [Source](https://www.fvn.no/kultur/n/LMX8aR/fra-ugress-til-teori)
+- Aas, Tarald Reinholt. “Da de begynte å lete, fant de det overalt.” *KRS - Avisen Kristiansand*, January 24, 2025. [Source](https://www.krs.no/da-de-begynte-a-lete-fant-de-det-overalt/s/5-157-362188)
+- Christensen, Susanne. “De venlige interventionister,” *Kunstkritikk*, July 20, 2020. [Source](https://kunstkritikk.dk/de-venlige-interventionister/)
