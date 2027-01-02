@@ -12,18 +12,22 @@ images:
     alt: "Stolon by Alt Går Bra, 2024, oil painting on canvas depicting crawling green acanthus plant stem against a crimson sky-like backround."
     caption: "<cite>Stolon</cite>, 2024, oil on canvas, 55 x 46 cm"
     credit:
-  - src: /images/acanthus-04.jpg
-    alt: "photograph showing an acanthus plant leaf"
-    caption: "Photograph showing an acanthus plant leaf"
+  - src: /images/acanthus-11.jpg
+    alt: "photograph showing an acanthus plant"
+    caption: "Photograph showing an acanthus plant"
     credit:
-  - src: /images/acanthus-05.jpg
-    alt: "Diagram showing drawings of the Corinthian capital with acanthus ornaments"
-    caption: "\"Evolution of the Corinthian Capital\" by Sir Banister Fletcher. This diagram traces the origins, botanical inspirations, and historical development of the Corinthian column capital across ancient Greece and Rome"
+  - src: /images/acanthus-16.jpg
+    alt: "Drawing from 1819 showing a man on a ladder inspecting a giant Corinthian capital with acanthus ornaments"
+    caption: "\"Student Measuring the Temple of Castor and Pollux in Rome\" by Henry Parke, 1819"
     credit: 
-  - src: /images/acanthus-07.jpg
-    alt: "Installation view of <cite>Acanthus Entanglements</cite> by Alt Går Bra, Kristiansand Kunsthall, Norway, 2025, showing oil paintings on the walls and a kinetic sculpture in the foreground made from an obsolete walk-behind sickle-bar mower, tubes, and water-filled buckets"
-    caption: "<cite>Hydra</cite>, kinetic scupture, 2025. Exhibition view, <i>Acanthus Entanglements</i>, solo exhibition, Kristiansand Kunsthall, Kristiansand, 2025"
+  - src: /images/acanthus-01.jpg
+    alt: "Installation view of <cite>Acanthus Entanglements</cite> by Alt Går Bra, Kristiansand Kunsthall, Norway, 2025, showing oil paintings on the walls and upended pianos and video projectors in the space"
+    caption: "Installation view, <i>Acanthus Entanglements</i>, solo exhibition, Kristiansand Kunsthall, Kristiansand, 2025"
     credit: 
+  - src: /images/acanthus-15.jpg
+    alt: "Deflexa by Alt Går Bra, 2024, oil painting on canvas depicting a bending yellow acanthus plant stem against a dark sky-like backround"
+    caption: "<cite>Deflexa</cite>, 2024, oil on canvas, 210 x 140 cm"
+    credit: "Photo: Tor S. Ulstein"
   - src: /images/acanthus-03.jpg
     alt: "Screenshot of an interactive map of Bergen, Norway, with markers showing acanthus facade ornaments, from the web art project akantus.no by Alt Går Bra."
     caption: '<cite>Akantus</cite>, an interactive mapping of buildings with acanthus ornamentation on their façades in Bergen — <a href="https://akantus.no">www.akantus.no</a>, permanently archived at the Bergen City Archive Bergen Byarkiv'
