@@ -2,7 +2,7 @@
 title: Alt Går Bra Lokale
 order: 90
 year: 2019-2026
-place: Bergen
+place: Bergen, Norway
 kind: project
 materials: 
 size: 

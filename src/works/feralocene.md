@@ -2,11 +2,11 @@
 title: Feralocene
 order: 30
 year: 2025
-place: Nordnorsk Kunstnersenter, Svolvær / Art Film School, Kabelvåg
+place: Nordnorsk Kunstnersenter, Svolvær / Art Film School, Kabelvåg, Norway
 kind: solo exhibition
 materials: 
 size: 
-description: Feralocene explores ferality as a way of reconsidering the boundaries between the wild and the domestic. Through encounters with animals commonly perceived as pests, the project investigates how human infrastructures and systems of classification shape our attention to other forms of life.
+description: <cite>Feralocene</cite> explores ferality as a way of reconsidering the boundaries between the wild and the domestic. Through encounters with animals commonly perceived as pests, the project investigates how human infrastructures and systems of classification shape our attention to other forms of life.
 images:
   - src: /images/feralocene-01.jpg
     alt:

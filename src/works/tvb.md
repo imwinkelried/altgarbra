@@ -2,7 +2,7 @@
 title: Tout Va Bien Series
 order: 70
 year: 2015-2019
-place: Bergen Kunsthall / Others
+place: Bergen Kunsthall / Others, Norway
 kind: project
 materials: 
 size: 

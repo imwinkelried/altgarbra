@@ -43,20 +43,20 @@ In our latest project, the exhibition *Acanthus Entanglements*, we went back to 
 
  ### Instantiations (Selected)
 
-- Solo exhibition, *Acanthus Entanglements*, Kristiansand Kunsthall, Kristiansand, Norway, January 25th – March 23rd 2025. [Venue](https://kristiansandkunsthall.no/utstillinger/akantus-forviklinger)
+- Solo exhibition, *Acanthus Entanglements*, [Kristiansand Kunsthall](https://kristiansandkunsthall.no/utstillinger/akantus-forviklinger), Kristiansand, Norway, January 25th – March 23rd 2025
 - Residency, MAC VAL - Val-de-Marne Contemporary Art Museum, Vitry-sur-Seine, France, November – December 2024
-- Conversation with MAC VAL's director Nicolas Surlapierre, Vitry-sur-Seine, France, December 2024. [Venue](https://www.macval.fr/Rencontre-avec-le-collectif-d-artistes-Alt-Gar-Bra) - [Read the text (fr-en)](/texts/surlapierre/)
+- Conversation with MAC VAL's director Nicolas Surlapierre, [MAC VAL Museum of Contemporary Art Val de Marne](https://www.macval.fr/Rencontre-avec-le-collectif-d-artistes-Alt-Gar-Bra), Vitry-sur-Seine, France, December 2024. - [Read the text (fr-en)](/texts/surlapierre/)
 - Sound piece, *Acanthus par Deleuze*, with the voice of Gilles Deleuze from his Lecture 5, *Painting and the Question of Concepts*, 2024. [Listen](https://www.youtube.com/watch?v=8yc-mxmRlRU)
-- Residency, *Acanthus Project*, Circolo Scandinavo / Skandinavisk Forening i Rom, Rome, December 2021-February 2022. [Venue](https://www.circoloscandinavo.it/)
+- Residency, *Acanthus Project*, [Circolo Scandinavo / Skandinavisk Forening i Rom](https://www.circoloscandinavo.it/), Rome, December 2021-February 2022
 - Online database [www.akantus.no](https://www.akantus.no/), mapping acanthus ornaments on the facades of over 400 buildings in the city of Bergen. The Bergen City Archive Byarkiv has permanently archived the database with its nearly 4,000 photographs documenting the ornaments in their architectural settings, 2020–2023
-- Residency, *Acanthus Project*, Circolo Scandinavo / Skandinavisk Forening i Rom, Rome, January-February 2021. [Venue](https://www.circoloscandinavo.it/)
+- Residency, *Acanthus Project*, [Circolo Scandinavo / Skandinavisk Forening i Rom](https://www.circoloscandinavo.it/), Rome, January-February 2021
 - City walks through 2020, Bergen, Norway
-- Talk, Piksel Festival, Bergen, November 20th, 2020. [Venue](http://20.piksel.no/2020/11/20/acanthus-project/)
-- Talk, Kunsthall 3.14, Bergen, March 7th, 2020. [Venue](https://www.kunsthall314.art/acanthus)
-- Talk, co-organized by the Norwegian and Finnish Institutes in Rome, Norwegian Institute in Rome,Rome, Italy, February 25th, 2020. [Venue](https://www.hf.uio.no/dnir/)
+- Talk, [Piksel Festival](http://20.piksel.no/2020/11/20/acanthus-project/), Bergen, November 20th, 2020
+- Talk, [Kunsthall 3.14](https://www.kunsthall314.art/acanthus), Bergen, March 7th, 2020
+- Talk, co-organized by the Norwegian and Finnish Institutes in Rome, [Norwegian Institute in Rome](https://www.hf.uio.no/dnir/),Rome, Italy, February 25th, 2020
 - Exhibition, *Acanthus*, Alt Går Bra Lokale, Bergen, November–December 2020
 - Video produced by Bergen City Council *Akantus Ekspedisjon*, 1 min., Norwegian, 2020.
-- Residency, *Acanthus Project*, Circolo Scandinavo / Skandinavisk Forening i Rom, Rome, January-February 2020. [Venue](https://www.circoloscandinavo.it/)
+- Residency, *Acanthus Project*, [Circolo Scandinavo / Skandinavisk Forening i Rom](https://www.circoloscandinavo.it/), Rome, January-February 2020. 
 
 ### Support
 
@@ -66,7 +66,7 @@ Project supported by:
 - Vestland County
 - Bergen City Council
 - Production Funds from Bildende Kunstneres Hjelpefond (BKH)
-- City of Bergen 400-year Anniversary Fund
+- City of Bergen 950-year Anniversary Fund
 
 ### Press
 
