@@ -26,8 +26,8 @@ images:
     credit: 
   - src: /images/acanthus-03.jpg
     alt: "Screenshot of an interactive map of Bergen, Norway, with markers showing acanthus facade ornaments, from the web art project akantus.no by Alt Går Bra."
-    caption:
-    credit: 'Acanthus — <a href="https://akantus.no/">akantus.no</a>'
+    caption: 'Acanthus — <a href="https://akantus.no/">akantus.no</a>'
+    credit: 
 
 ---
 
