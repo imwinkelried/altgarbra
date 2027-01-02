@@ -6,23 +6,23 @@ place: Various locations
 kind: project
 materials: 
 size: 
-description: This project traces the diasporic movements of a plant deemed a weed. We explore the acanthus germinating in ornaments and paintings—from Corinthian columns in Ancient Greece to Middle Eastern arabesques and Norwegian rosemaling—unfolding into the hybridity of grotesques, where plants, animals, and humans intertwine and metamorphose into each other.
+description: The <i>Acanthus</i> project traces the diasporic movements of a plant deemed a weed. We explore the acanthus germinating in ornaments and paintings—from Corinthian columns in Ancient Greece to Middle Eastern arabesques and Norwegian rosemaling—unfolding into the hybridity of grotesques, where plants, animals, and humans intertwine and metamorphose into each other.
 images:
   - src: /images/acanthus-09.jpg
     alt: "Stolon by Alt Går Bra, 2024, oil painting on canvas depicting crawling green acanthus plant stem against a crimson sky-like backround."
-    caption: "<i>Stolon</i>, 2024, oil on canvas, 55 x 46 cm."
+    caption: "<i>Stolon</i>, 2024, oil on canvas, 55 x 46 cm"
     credit:
   - src: /images/acanthus-04.jpg
     alt: "photograph showing an acanthus plant leaf"
-    caption:
+    caption: "Photograph showing an acanthus plant leaf"
     credit:
   - src: /images/acanthus-05.jpg
-    alt: "diagram showing drawings of the corinthian capital with acanthus ornaments"
-    caption:
+    alt: "Diagram showing drawings of the Corinthian capital with acanthus ornaments"
+    caption: "\"Evolution of the Corinthian Capital\" by Sir Banister Fletcher. This diagram traces the origins, botanical inspirations, and historical development of the Corinthian column capital across ancient Greece and Rome"
     credit: 
   - src: /images/acanthus-07.jpg
-    alt: "Installation view of Acanthus Entanglements by Alt Går Bra, Kristiansand Kunsthall, Norway, 2025, showing oil paintings on the walls and a kinetic sculpture in the foreground made from an obsolete walk-behind sickle-bar mower, tubes, and water-filled buckets."
-    caption: "<i>Hydra</i>, kinetic scupture, 2025. Exhibition view, <i>Acanthus Entanglements</i>, solo exhibition, Kristiansand Kunsthall, Kristiansand, 2025."
+    alt: "Installation view of Acanthus Entanglements by Alt Går Bra, Kristiansand Kunsthall, Norway, 2025, showing oil paintings on the walls and a kinetic sculpture in the foreground made from an obsolete walk-behind sickle-bar mower, tubes, and water-filled buckets"
+    caption: "<i>Hydra</i>, kinetic scupture, 2025. Exhibition view, <i>Acanthus Entanglements</i>, solo exhibition, Kristiansand Kunsthall, Kristiansand, 2025"
     credit: 
   - src: /images/acanthus-03.jpg
     alt: "Screenshot of an interactive map of Bergen, Norway, with markers showing acanthus facade ornaments, from the web art project akantus.no by Alt Går Bra."
