@@ -53,7 +53,7 @@ In our latest project, the exhibition *Acanthus Entanglements*, we went back to 
 - City walks through 2020, Bergen, Norway
 - Talk, [Piksel Festival](http://20.piksel.no/2020/11/20/acanthus-project/), Bergen, November 20th, 2020
 - Talk, [Kunsthall 3.14](https://www.kunsthall314.art/acanthus), Bergen, March 7th, 2020
-- Talk, co-organized by the Norwegian and Finnish Institutes in Rome, [Norwegian Institute in Rome](https://www.hf.uio.no/dnir/),Rome, Italy, February 25th, 2020
+- Talk, co-organized by the Norwegian and Finnish Institutes in Rome, [Norwegian Institute in Rome](https://www.hf.uio.no/dnir/), Rome, Italy, February 25th, 2020
 - Exhibition, *Acanthus*, Alt Går Bra Lokale, Bergen, November–December 2020
 - Video produced by Bergen City Council *Akantus Ekspedisjon*, 1 min., Norwegian, 2020.
 - Residency, *Acanthus Project*, [Circolo Scandinavo / Skandinavisk Forening i Rom](https://www.circoloscandinavo.it/), Rome, January-February 2020. 

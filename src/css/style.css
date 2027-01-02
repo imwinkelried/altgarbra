@@ -26,6 +26,20 @@ h1 {
 
 body.no-scroll { overflow: hidden; }
 
+/* Global links — muted grey, soft underline */
+a {
+  color: #555;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+  text-decoration-color: #999;
+}
+
+a:hover {
+  color: #1c1c1c;
+  text-decoration-color: #1c1c1c;
+}
+
 /* =========================================
    THE SPLIT WORK PAGE (TYPOGRAPHY FIX)
    ========================================= */
@@ -81,7 +95,7 @@ body.no-scroll { overflow: hidden; }
 
 /* Make the metadata at the top look tight and editorial */
 .work-text .project-year,
-.work-text .project-kinds 
+.work-text .project-kinds,
 .work-text .project-place {
   font-size: 0.95rem;
   font-weight: 600;
