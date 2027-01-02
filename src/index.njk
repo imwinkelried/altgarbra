@@ -36,7 +36,7 @@ isHome: true
   </div>
       {% endif %}
 
-      <p class="card-description">{{ item.data.description }}</p>
+      <p class="card-description">{{ item.data.description | safe}}</p>
     </a>
   {% endfor %}
 </div>
