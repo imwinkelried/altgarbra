@@ -6,7 +6,7 @@ place: Various locations
 kind: project
 materials: 
 size: 
-description: A long-term project exploring collective visions of the future, drawing on Plato's Republic and contemporary thinking around the commons and the collective production of worlds.
+description: A long-term project exploring collective visions of the future, drawing on Plato's <i>Republic</i> and contemporary thinking around the commons and the collective production of worlds.
 images:
   - src: /images/dni-13.jpg
     alt:

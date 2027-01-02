@@ -6,7 +6,7 @@ place: Various locations
 kind: project
 materials: 
 size: 
-description: The <i>Acanthus</i> project traces the diasporic movements of a plant deemed a weed. We explore the acanthus germinating in ornaments and paintings—from Corinthian columns in Ancient Greece to Middle Eastern arabesques and Norwegian rosemaling—unfolding into the hybridity of grotesques, where plants, animals, and humans intertwine and metamorphose into each other.
+description: "The <i>Acanthus</i> project traces the diasporic movements of a plant deemed a weed. We explore the acanthus germinating in ornaments and paintings—from Corinthian columns in Ancient Greece to Middle Eastern arabesques and Norwegian rosemaling—unfolding into the hybridity of grotesques, where plants, animals, and humans intertwine and metamorphose into each other."
 images:
   - src: /images/acanthus-09.jpg
     alt: "Stolon by Alt Går Bra, 2024, oil painting on canvas depicting crawling green acanthus plant stem against a crimson sky-like backround."
