@@ -70,6 +70,6 @@ Project supported by:
 
 ### Press
 
-- Forsgren, Frida. “Fra ugress til teori.” *Fædrelandsvennen*, February 11, 2025. [Source](https://www.fvn.no/kultur/n/LMX8aR/fra-ugress-til-teori)
-- Aas, Tarald Reinholt. “Da de begynte å lete, fant de det overalt.” *KRS - Avisen Kristiansand*, January 24, 2025. [Source](https://www.krs.no/da-de-begynte-a-lete-fant-de-det-overalt/s/5-157-362188)
-- Christensen, Susanne. “De venlige interventionister,” *Kunstkritikk*, July 20, 2020. [Source](https://kunstkritikk.dk/de-venlige-interventionister/)
+- Forsgren, Frida. “[Fra ugress til teori](https://www.fvn.no/kultur/n/LMX8aR/fra-ugress-til-teori).” *Fædrelandsvennen*, February 11, 2025.
+- Aas, Tarald Reinholt. “[Da de begynte å lete, fant de det overalt](https://www.krs.no/da-de-begynte-a-lete-fant-de-det-overalt/s/5-157-362188).” *KRS - Avisen Kristiansand*, January 24, 2025.
+- Christensen, Susanne. “[De venlige interventionister](https://kunstkritikk.dk/de-venlige-interventionister/),” *Kunstkritikk*, July 20, 2020.
