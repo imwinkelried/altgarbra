@@ -6,7 +6,7 @@ place: Various locations
 kind: project
 materials: 
 size: 
-description: The Acanthus Project traces the diasporic movements of a plant deemed a weed. We explore the acanthus germinating in ornaments and paintings—from Corinthian columns in Ancient Greece to Middle Eastern arabesques and Norwegian rosemaling—unfolding into the hybridity of grotesques, where plants, animals, and humans intertwine and metamorphose into each other. 
+description: This project traces the diasporic movements of a plant deemed a weed. We explore the acanthus germinating in ornaments and paintings—from Corinthian columns in Ancient Greece to Middle Eastern arabesques and Norwegian rosemaling—unfolding into the hybridity of grotesques, where plants, animals, and humans intertwine and metamorphose into each other.
 images:
   - src: /images/acanthus-09.jpg
     alt: "Stolon by Alt Går Bra, 2024, oil painting on canvas depicting crawling green acanthus plant stem against a crimson sky-like backround."
@@ -31,12 +31,13 @@ images:
 
 ---
 
-The project treats the acanthus as both a living plant, thought to be a weed, and an ornamental motif. This Mediterranean plant became prominent in ancient Greek architecture, travelling across cultures and visual traditions, eventually appearing in Norwegian folk art and rosemaling. We are interested in the parallel between the plant’s proliferation and the circulation of its image. As Gilles Deleuze once asked, what is a weed doing in the Greek temples?
+During a residency in Rome, we discovered a plant growing in gardens and parks, one that we began to recognize everywhere: depicted in countless frescoes and paintings, carved into the capitals of columns, and reproduced as an ornamental motif on building façades, fountains, interior architectural features and pieces of furniture. 
+This was back in 2020. We kept going back to the Circolo Scandinavo for a few more residencies. At the same, we discovered that in Norway too the acanthus was in coins, façades, ships, and that it actually had become the quintessential vernacular ornament of Norway: rosemaling. We made an exhibition of rosemaling with local painters and a project mapping acanthus ornaments in the city of Bergen.
+We are interested in the acanthus as both a living plant, thought to be a weed, and an ornamental motif, and the parallel between the plant’s proliferation and the circulation of its image. We somehow followed a question that Gilles Deleuze once asked: what is a weed doing in the Greek temples?
 
-We became fascinated with what has apparently been a battle of the plants, staged around ornamental depictions of plants such as acanthus and the palmette. We observed how the resilience of a weed, transformed into an ornamental device, has oscillated between margins and centrality through history.
+We became fascinated with what we like to call a battle of the plants, staged around ornamental depictions of plants such as the acanthus and the palmette. In these battles, plants fight for positions in ornamental compositions, low-high or central-peripheral, and they keep replacing each other through history. The acanthus is still fighting its battle today not only in the decoration of things, but also human bodies in the form of tattoos. 
 
-Our research has led us to the grotesque, where the acanthus is omnipresent, intertwining and transforming into animals, humans and objects. Situated at the margins of ordered compositions, these hybrid forms challenge established hierarchies and categories. If we think with Jacques Derrida’s parergon, the margins stop being just a frame. They become a place where other kinds of relationships take place, echoing Donna Haraway’s and Anna Tsing’s work on how species live together and depend on one another. 
-
+In our latest project, the exhibition *Acanthus Entanglements*, we went back to what had captivated us in the first place back in Rome: the grotesques. These decorative systems often have acanthus as their structural component and are characterized by hybrid, impossible, and metamorphic forms. These compositions blend foliage, animals and human bodies with objects and spindly architecture in playful defiance of gravity. Situated at the margins of ordered compositions, these hybrid forms challenge established hierarchies and categories. If we think with Jacques Derrida’s parergon, the margins stop being just a frame. They become a place to stage other kinds of relationships, echoing Donna Haraway’s and Anna Tsing’s work on how species live together and depend on one another. 
 
  ### Instantiations (Selected)
 
