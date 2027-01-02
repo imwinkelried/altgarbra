@@ -72,4 +72,5 @@ Project supported by:
 
 - Forsgren, Frida. “[Fra ugress til teori](https://www.fvn.no/kultur/n/LMX8aR/fra-ugress-til-teori).” *Fædrelandsvennen*, February 11, 2025.
 - Aas, Tarald Reinholt. “[Da de begynte å lete, fant de det overalt](https://www.krs.no/da-de-begynte-a-lete-fant-de-det-overalt/s/5-157-362188).” *KRS - Avisen Kristiansand*, January 24, 2025.
+- Rivedal, Renate. "[Alt går bra til slutt. Før det kan du nyte raus kunst for krevjande tider](https://www.bt.no/kultur/i/86G8oW/alt-gaar-bra-til-slutt-foer-det-kan-du-nyte-raus-kunst-for-krevjande-tider)." *Bergens Tidende*, November 26, 2020. 
 - Christensen, Susanne. “[De venlige interventionister](https://kunstkritikk.dk/de-venlige-interventionister/),” *Kunstkritikk*, July 20, 2020.
