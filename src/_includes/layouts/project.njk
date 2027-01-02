@@ -48,8 +48,7 @@ layout: layouts/base.njk
       <p class="project-publication">{{ publication | safe }}</p>
     {% endif %}
 
-    <p class="project-description">{{ description }}</p>
-
+      <p class="project-description">{{ description | safe }}</p>
     <div class="project-body collapsed" id="project-body">
       {{ content | safe }}
     </div>
